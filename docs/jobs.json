@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-30T10:26:17.374Z",
+  "generatedAt": "2026-11-30T12:24:18.485Z",
   "profile": "Regulatory Analyst — chemical / pharma",
   "resumeLoaded": false,
   "candidate": null,
   "counts": {
-    "total": 7,
-    "goal": 3,
+    "total": 40,
+    "goal": 1,
     "target": 0,
-    "below": 4,
+    "below": 39,
     "overseas": 0,
-    "new": 7,
+    "new": 40,
     "strong": 0,
     "stretch": 0,
     "reach": 0
@@ -18,228 +18,50 @@
   "jobs": [
     {
       "source": "Workday",
-      "company": "Ashland",
-      "domain": "specialty chemical",
-      "title": "Senior Associate/Analyst- GL Accounting",
-      "location": "IN-HYDERABAD-DIVYASHREE",
-      "postedText": "Posted 3 Days Ago",
-      "externalPath": "/job/IN-HYDERABAD-DIVYASHREE/Senior-Associate-Analyst--GL-Accounting_2026-0686",
-      "reqId": "2026 - 0686",
-      "url": "https://ashland.wd12.myworkdayjobs.com/en-US/AshlandCareers1/job/IN-HYDERABAD-DIVYASHREE/Senior-Associate-Analyst--GL-Accounting_2026-0686",
-      "applyUrl": "https://ashland.wd12.myworkdayjobs.com/en-US/AshlandCareers1/job/IN-HYDERABAD-DIVYASHREE/Senior-Associate-Analyst--GL-Accounting_2026-0686",
-      "description": "ISP India Private Limited \n \n Job Description –  Sr.Associate/Analyst- GL Accounting \n Are you the kind of person that is always thinking, sketching, seeking, and adjusting? Who needs to understand how things work and then figure out how they can work better? Are you a passionate, tenacious, solver who loves to work with others who share your drive? Are you positive, constructive, and ingenious?\n Are you always solving?\n Then we’d like to meet you and bet you’d like to meet us, Are you always solving?\n Ashland has an exciting opportunity for a GL Accounting to join our Hyderabad office. This is a very visible, significant role within the Company and the Finance division. This position will report to Sr. Manager Accounting. \n Shift: US shift \n Timings: ( 5 PM to 2 AM IST) \n Roles & Responsibilities \n The general ledger accountants responsible for compliance with US GAAP and internal reporting requirements include, but are not limited to:\n Closing Activities \n Responsible for all accounting tasks for the nominated entities in accordance with US GAAP requirements and Ashland accounting policies\n Posting of revenue recognition related accruals, e.g., shipped not billed, Contract related, Deferred Revenue etc.\n Posting of standard entries as part of the month/quarter/year end closing\n Posting of profit center and cost center reclassifications requested by business analysts and accounting\n  Perform regular checks on the hygiene of the Financial Statements (BS, P&L, Cost Center Trends etc.) and take adequate action\n  Preparation of reports for analysis by controllers, SOX trends, Allocation schedules etc.\n Preparation of Balance Sheet Accounts reconciliations over Blackline\n Any ad-hoc reports to be used by the controllers for statistical and/or statutory reporting\n Posting Fiscal Stat Adjustments per Local GAAP as recommended by Local Accounting\n   External / Internal Reporting \n Preparation of Government Forms for BEA reporting (Group Task)\n Preparation of the external and internal audit documentation (reconciliation, G/L account breakdown, supporting documentation);\n Identify any Internal controls risks\n Update Tax Provision and Deferred Tax Provision along with Quarterly Forecasts on One Source\n   Other Tasks \n Ensure compliance with US GAAP / SOX\n Participate in special (ad-hoc) projects\n Liaise with other departments such as Treasury, Account Payable, etc.\n Provide adequate support for the Internal and Stat Audits\n  Co-ordinate with Local Compliance partners\n Candidate Requirements \n Hands on experience of 3-5 years in General Ledger Accounting \n Experience working on LATAM Countries would be a plus\n Professional level of knowledge of modern accounting practices\n Understanding of US GAAP/ SOX reporting requirement\n Proficient in the use of any modern ERP tool (preferably SAP)\n Good understanding of the use and application of other I.T. (Excel, Word)\n Pro-active, hands-on mentality, convincing, motivated and team player\n Fluent in English (both verbal and written)\n Ready to work in the Night shift (5 PM to 2 AM) \n  \n \n \n In more than 100 countries, the people of Ashland LLC. (NYSE: ASH) provide the specialty chemicals, technologies and insights to help customers create new and improved products for today and sustainable solutions for tomorrow. Our chemistry is at work every day in a wide variety of markets and applications, including architectural coatings, automotive, construction, energy, personal care and pharmaceutical. Visit www.ashland.com to see the innovations we offer. At Ashland our vision is to be a leading, global specialty chemicals company whose inspired and engaged employees add value to all we touch. In fact our people, employees, customers and vendors define who we are. They are the driving force behind everything we do. Not only do we value our customers but we value our employees, and we work to offer them a dynamic and challenging environment. We hold ourselves to high standards at Ashland, and we value integrity and honesty. Ashland has a history of attracting the best people and keeping them. The reasons are simple: industry competitive salary and benefits, pay-for-performance incentive plans and a diverse work environment where employees feel challenged and valued. People come to Ashland and stay. As a growing Fortune 500 specialty chemicals company, we offer opportunities for development and advancement throughout our global organization. Our values define who we are and what we care about as a company. If you are looking for a relationship with a company instead of simply a job, this may be a great fit. \n Ashland is proud to be an Equal Opportunity Employer Minorities/Women/Veterans/Disabled/Gender Identity/Sexual Orientation. \n \n All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, gender identity, sexual orientation, national origin, or protected veteran status and will not be discriminated against on the basis of disability. NOTE: We do not accept resumes from external staffing agencies or independent recruiters for any of our openings unless we have a signed recruiting agreement in place to fill a specific position.",
-      "skills": [
-        "compliance",
-        "documentation",
-        "SAP",
-        "Excel",
-        "audit"
-      ],
-      "experience": "3–5 yrs",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 77,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T10:26:17.353Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Senior Specialist - Ingredient Compliance",
-      "location": "Mumbai, India",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "AML Regulatory Compliance Supervisor",
+      "location": "",
       "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
-      "reqId": "R22376",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
-      "description": "Job Summary \nLooking for a role that challenges you while making an impact on products people use every day? \n \n IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products.\n Taste: Crafting unique, technology-enabled flavor designs that define the identity of food and beverage brands, shape trends in flavor building and fuel market success.\n The role is based in Mumbai, India (Remote role). Be part of a motivated, passionate, and open-minded team where together we can achieve greatness and make a real impact. Your potential is our inspiration.\n Where You’ll Make a Difference \n Perform regulatory compliance reviews of raw materials used in flavor industry.\n Determine the approval status of raw materials based on review of vendor documentation, current company practices, and knowledge of the regulations.\n Collaborate with R&D, Creative, Quality Assurance, Production and cross-functional teams to address and resolve regulatory issues/tasks.\n Maintain and update regulatory databases to ensure data accuracy, consistency, and compliance.\n Review and interpret global regulations to allow for proper implementation within the company.\n Support regulatory initiatives and projects as needed.\n Collaborate closely with R&D teams to accurately assess, document, and maintain the regulatory status of newly developed reactions, ingredients, and formulations.\n What Makes You the Right Fit \n Master’s or Bachelor’s degree in Chemistry or any other relevant discipline. \n Minimum 3-5 years of experience in Regulatory Compliance preferably within the flavors, food or chemical industry.\n Good Knowledge in legal and safety aspects of flavors.\n Ability to work with defined timelines, priorities and meet demanding deadlines.\n Perform responsibilities with a positive attitude and an ability to work autonomously.\n Strong interpersonal, communication and networking skills.\n Multi-tasker who can manage different priorities while maintaining a high level of service.\n How Would You Stand Out? \n Strong knowledge of global food / flavor regulation.\n Skilled at project management.\n Ability to solve problems and think creatively.\n Why Choose Us? \n Multinational and supporting environment \n Health insurance \n Training opportunities \n Learning and development programs \n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
-      "skills": [
-        "compliance",
-        "quality assurance",
-        "documentation"
-      ],
-      "experience": "3–5 yrs",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 73,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T10:26:17.356Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Senior Analyst - Statutory Audit",
-      "location": "Hyderabad GBS, India",
-      "postedText": "Posted 28 Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Senior-Analyst--Accounting_R22323",
-      "reqId": "R22323",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst--Accounting_R22323",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst--Accounting_R22323",
-      "description": "Job Summary \nAre you passionate about service excellence? Would you love to work for a global organization that is doing more good for people and planet? \n \n IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products.\n Global Business Services: Delivering streamlined, scalable support—enhancing efficiency, compliance and service excellence across the company.\n The role is based in Hyderabad, India(hybrid role). Be part of a creative, solution-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration.\n Where You’ll Make a Difference \n Prepare final accounts in accordance with local Statutory GAAP requirements for multiple countries.\n Coordinate with local statutory auditors (mainly PwC) to meet requirements and resolve queries.\n Collaborate with various functions and business teams to address audit-related questions.\n Prepare all schedules required under local statutory regulations.\n Ensure compliance with local Companies Act and GAAP, including physical verification of assets and inventory.\n Complete tax schedules related to accounting information for local tax filings and provide data for tax assessments.\n Coordinate with tax teams for submissions such as tax bulletins and deferred tax templates.\n Assist country controllers and project teams during M&A projects and support R2R vertical teams as needed.\n Handle ad-hoc requirements related to statutory accounts and provide information to stakeholders as requested.\n What Makes You the Right Fit \n Qualified Accountants with minimum 4 years of experience in Stat Audit\n Must be strong in accounting and analytical skills.\n Working knowledge of US GAAP & IFRS \n Sound knowledge in preparation of financial statements.\n Communicates effectively with stakeholders through clear written and verbal communication.\n How Would You Stand Out? \n Positive attitude with zeal to learn new things and ability to handle heavy or varied workload.\n Multitasks, ability to navigate between different complex matters to quickly identify investigation and resolution paths.\n Why Choose Us? \n Hybrid model(3 days/week).\n Two-way transportation.\n Learning and development programs.\n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
-      "skills": [
-        "compliance",
-        "audit"
-      ],
-      "experience": "4+ yrs",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 56,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T10:26:17.358Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Analyst",
-      "location": "Hyderabad GBS, India",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Analyst_R12063",
-      "reqId": "R12063",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst_R12063",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst_R12063",
-      "description": "Job Summary \nAre you passionate about service excellence? Would you love to work for a global organization that is doing more good for people and planet? \n \n IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products.\n \n Global Business Services: Delivering streamlined, scalable support—enhancing efficiency, compliance and service excellence across the company.\n \n The role is based in Hyderabad, India(hybrid role). Be part of a creative, solution-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration.\n \n Where You’ll Make a Difference \n Perform daily GR-IR account reconciliations using SAP and Blackline, ensuring timely resolution of open items.\n Monitor GR-IR balances, review aged items, and collaborate with Procurement, Accounts Payable, and Receiving teams to resolve mismatches.\n Prepare and maintain reconciliation documentation for audits, ensuring compliance with internal controls and accounting standards.\n Support internal and external audits by providing reports, explanations, and acting as the focal point for auditor communications.\n Review account reconciliations in Blackline, analyze trends, complete fluctuation analysis, and manage process metrics for transparency.\n Organize monthly briefings with GPOs, implement policy updates, and participate in process improvement initiatives to enhance efficiency.\n Identify and escalate reconciliation issues, perform root cause analysis, and assist in implementing corrective actions.\n Act as the focal point for external financial and statutory filings, ensuring compliance with US GAAP, local accounting principles, and legal requirements.\n Propose and implement practical solutions and new ideas to improve work processes, reduce complexity, and drive continuous improvement.\n \n What Makes You the Right Fit \n Qualified Accountant (CA, CMA, CPA, CIMA, ACCA) with a bachelor’s degree in commerce.\n 0–2 years of experience in GL reconciliation with strong technical accounting skills.\n Proficient in Excel (including basic Macros), Blackline, and Microsoft Office Suite (Excel, Word, PowerPoint).\n Working knowledge of US GAAP, IFRS, and sound understanding of SAP FICO.\n Strong analytical ability to summarize processes and information clearly and concisely.\n Excellent communication skills, both verbal and written, with clarity in thought process.\n Ability to share knowledge and collaborate professionally across teams.\n Demonstrates initiative and adaptability to work in a fast-paced environment during peak periods.\n Proactive in proposing ideas and solutions to improve processes and drive efficiency.\n \n How Would You Stand Out? \n Positive attitude with zeal to learn new things and ability to handle heavy or varied workload.\n Strong in accounting and analytical skills.\n Capable to challenge status quo for process improvement.\n \n Why Choose Us? \n Hybrid model(3 days/week).\n Two-way transportation.\n Learning and development programs.\n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
-      "skills": [
-        "compliance",
-        "documentation",
-        "SAP",
-        "Excel"
-      ],
-      "experience": "0–2 yrs",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 49,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T10:26:17.357Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Financial Cost Analyst – Corporate Functions (SG&A)",
-      "location": "Hyderabad GBS, India",
-      "postedText": "Posted 11 Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Financial-Cost-Analyst---Corporate-Functions--SG-A-_R23433",
-      "reqId": "R23433",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Financial-Cost-Analyst---Corporate-Functions--SG-A-_R23433",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Financial-Cost-Analyst---Corporate-Functions--SG-A-_R23433",
-      "description": "Job Summary \nAre you ready to turn financial data into meaningful insights while partnering with senior leaders to drive cost visibility and financial discipline across a global organization? \n \n IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences. We deliver sustainable innovations that elevate everyday products. \n \n Global Business Services: Delivering streamlined, scalable support, enhancing efficiency, compliance and service excellence across the company. \n \n The role is based in Hyderabad, India ( hybrid role ). Be part of a collaborative, analytical and results-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration. \n \n Where You ll Make a Difference \n Monitor and analyze Selling, General & Administrative (SG&A) costs across corporate functions, leveraging SAP, CFIN, and related financial systems to ensure accurate and reliable financial information.\n Reconcile actual results against budget and forecast, investigating key cost drivers, significant variances, and financial discrepancies.\n Support month-end close activities by reviewing spend, validating financial data, and ensuring costs are accurately recorded and classified.\n Support budgeting and forecasting cycles by incorporating actual results, business assumptions, and updated financial inputs.\n Partner with corporate functions to provide visibility into spending, address cost-related inquiries, and ensure alignment between financial records and business activities.\n Translate financial data into clear and actionable insights for senior stakeholders, highlighting trends, risks, and areas requiring attention.\n Support compliance with financial policies, internal controls, and approval processes, ensuring consistent and disciplined cost management practices.\n Proactively identify, investigate, and escalate issues or discrepancies while coordinating with stakeholders to drive timely resolution.\n Contribute to process improvement and reporting simplification initiatives, enhancing data quality, consistency, and operational efficiency across finance processes.\n \n What Makes You the Right Fit \n Qualified accounting professional with a recognized certification such as CA, CMA, CPA, CIMA, or ACCA.\n 5-7 years of experience in finance, accounting, financial planning, or related business functions.\n Strong understanding of accounting concepts including accruals, prepayments, expense management, and SG&A cost structures.\n Proficient in financial systems and tools such as SAP, CFIN, and advanced Microsoft Excel.\n Skilled in performing financial reconciliations and ensuring consistency of data across multiple reports and systems.\n Experienced in analyzing actual results against budgets and forecasts, identifying variances, and determining underlying business drivers.\n Ability to translate financial findings into clear, actionable insights for senior stakeholders and business leaders.\n Demonstrates a proactive approach to issue identification, risk escalation, and resolution tracking to support timely decision-making.\n Builds effective partnerships across functions, fostering collaboration and ensuring successful delivery of financial objectives.\n \n How Would You Stand Out? \n Previous experience supporting SG&A or corporate functions within a multinational organization. \n Experience working within Global Business Services (GBS), shared services or a corporate Finance environment. \n Experience with Central Finance (CFIN) or similar financial reporting and consolidation environments. \n \n Why Choose Us? \n Gain exposure to corporate Finance and senior leadership within a global organization. \n Build expertise across cost management, budgeting, forecasting and financial analysis. \n Partner with diverse corporate functions and develop strong Finance business partnering capabilities. \n Contribute to projects that improve financial visibility, reporting quality and operational efficiency. \n Access learning and development opportunities that can support future growth into FP&A, cost management or broader Finance roles. \n Join a collaborative and inclusive environment where your insights and ideas can make an impact. \n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
-      "skills": [
-        "compliance",
-        "SAP",
-        "Excel"
-      ],
-      "experience": "5–7 yrs",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 47,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T10:26:17.359Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Quality Analyst",
-      "location": "Hyderabad GBS, India",
-      "postedText": "Posted 26 Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Senior-Process-Coordinator_R21490",
-      "reqId": "R21490",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Process-Coordinator_R21490",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Process-Coordinator_R21490",
-      "description": "Job Summary \nAre you passionate about service excellence? Would you love to work for a global organization that is doing more good for people and planet? IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products. Global Business Services: Delivering streamlined, scalable support—enhancing efficiency, compliance and service excellence across the company. The role is based in Hyderabad, India(hybrid role). Be part of a creative, solution-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration. \n \n IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products.\n  \n Global Business Services: Delivering streamlined, scalable support—enhancing efficiency, compliance and service excellence across the company.\n  \n The role is based in Hyderabad, India(hybrid role). Be part of a creative, solution-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration.\n  \n Where You’ll Make a Difference \n Ensure end‑to‑end quality and compliance across operational processes\n Identify risks early and prevent repeat defects\n Strengthen controls through data‑driven insights\n Support audit readiness and process stability\n Drive continuous improvement and standardization\n What Makes You the Right Fit \n Strong experience in Quality Assurance, Audit, or Controls\n Hands‑on expertise in Quality Reviews, RCA & CAPA\n Solid understanding of SOPs, risk, compliance, and controls\n High attention to detail with analytical mindset\n Ability to collaborate and challenge constructively\n How Would You Stand Out? \n Proven success in reducing error and rework rates\n Experience managing quality dashboards and audit trackers\n Exposure to process transitions, SOP validations, or control testing\n Certifications like Six Sigma / Quality Frameworks\n Proactive mindset toward continuous improvement\n  \n Why Choose Us? \n Opportunity to work with a global, purpose‑driven organization\n Strong focus on quality, governance, and operational excellence\n Collaborative, inclusive, and growth‑oriented culture\n Exposure to cross‑functional stakeholders and global processes\n Platform to make a measurable impact\n   IFF is an Equal Opportunity Employer. \n   \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability. Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more \n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
-      "skills": [
-        "compliance",
-        "quality assurance",
-        "audit"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 47,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T10:26:17.358Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Flavor Analyst",
-      "location": "Sri City, India",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Sri-City-India/Flavor-Analyst_R22052",
-      "reqId": "R22052",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Sri-City-India/Flavor-Analyst_R22052",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Sri-City-India/Flavor-Analyst_R22052",
+      "externalPath": "/job/Taguig/AML-Regulatory-Compliance-Supervisor_R00348883",
+      "reqId": "R00348883",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Taguig/AML-Regulatory-Compliance-Supervisor_R00348883",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Taguig/AML-Regulatory-Compliance-Supervisor_R00348883",
       "description": null,
-      "skills": [],
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹8–14 LPA",
+        "minLPA": 8,
+        "maxLPA": 14,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 51,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.464Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Regulatory Compliance Analyst",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Chennai/Regulatory-Compliance-Analyst_AIOC-S01661150-1",
+      "reqId": "AIOC-S01661150",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Regulatory-Compliance-Analyst_AIOC-S01661150-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Regulatory-Compliance-Analyst_AIOC-S01661150-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
       "experience": "—",
       "salary": {
         "display": "Expected ₹9–16 LPA",
@@ -248,14 +70,1192 @@
         "actual": false,
         "note": "estimated from seniority + India market"
       },
-      "score": 41,
+      "score": 51,
       "tier": "below",
       "reasons": [
-        "partial title match",
-        "India"
+        "title match"
       ],
       "isNew": true,
-      "firstSeen": "2026-11-30T10:26:17.355Z"
+      "firstSeen": "2026-11-30T12:24:18.463Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Regulatory Compliance Analyst",
+      "location": "",
+      "postedText": "Posted 24 Days Ago",
+      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673986-1",
+      "reqId": "AIOC-S01673986",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673986-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673986-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 51,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.463Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Regulatory Compliance Analyst",
+      "location": "",
+      "postedText": "Posted 24 Days Ago",
+      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673984-1",
+      "reqId": "AIOC-S01673984",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673984-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673984-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 51,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.463Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Regulatory Compliance Analyst",
+      "location": "",
+      "postedText": "Posted 24 Days Ago",
+      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673990-1",
+      "reqId": "AIOC-S01673990",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673990-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673990-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 51,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.464Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Regulatory Compliance Analyst",
+      "location": "",
+      "postedText": "Posted 24 Days Ago",
+      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673985-1",
+      "reqId": "AIOC-S01673985",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673985-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673985-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 51,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.464Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Regulatory Compliance Associate",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Bengaluru-BDC9A/Regulatory-Compliance-Associate_AIOC-S01668688-1",
+      "reqId": "AIOC-S01668688",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Regulatory-Compliance-Associate_AIOC-S01668688-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Regulatory-Compliance-Associate_AIOC-S01668688-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 51,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.463Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Regulatory Compliance Associate",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01670291-1",
+      "reqId": "AIOC-S01670291",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01670291-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01670291-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 51,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.463Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Regulatory Compliance Associate",
+      "location": "",
+      "postedText": "Posted 24 Days Ago",
+      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01674001-1",
+      "reqId": "AIOC-S01674001",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01674001-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01674001-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 51,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.463Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Regulatory Compliance Associate",
+      "location": "",
+      "postedText": "Posted 24 Days Ago",
+      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673994-1",
+      "reqId": "AIOC-S01673994",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673994-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673994-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 51,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.464Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Regulatory Compliance Associate",
+      "location": "",
+      "postedText": "Posted 24 Days Ago",
+      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01674002-1",
+      "reqId": "AIOC-S01674002",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01674002-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01674002-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 51,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.464Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Regulatory Compliance Associate",
+      "location": "",
+      "postedText": "Posted 24 Days Ago",
+      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673995-1",
+      "reqId": "AIOC-S01673995",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673995-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673995-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 51,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.464Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Regulatory Compliance Associate",
+      "location": "",
+      "postedText": "Posted 24 Days Ago",
+      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673996-1",
+      "reqId": "AIOC-S01673996",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673996-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673996-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 51,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.464Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Regulatory Compliance Associate",
+      "location": "",
+      "postedText": "Posted 10 Days Ago",
+      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673987-1",
+      "reqId": "AIOC-S01673987",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673987-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673987-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 51,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.464Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Regulatory Compliance Associate",
+      "location": "",
+      "postedText": "Posted 24 Days Ago",
+      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01674000-1",
+      "reqId": "AIOC-S01674000",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01674000-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01674000-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 51,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.464Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Regulatory Compliance Associate",
+      "location": "",
+      "postedText": "Posted 10 Days Ago",
+      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673988-1",
+      "reqId": "AIOC-S01673988",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673988-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673988-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 51,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.464Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Regulatory Compliance Associate",
+      "location": "",
+      "postedText": "Posted 24 Days Ago",
+      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673998-1",
+      "reqId": "AIOC-S01673998",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673998-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673998-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 51,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.464Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Regulatory Compliance Associate",
+      "location": "",
+      "postedText": "Posted 24 Days Ago",
+      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673997-1",
+      "reqId": "AIOC-S01673997",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673997-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673997-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 51,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.464Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Risk and Compliance Analyst",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Chennai/Risk-and-Compliance-Analyst_AIOC-S01647838-1",
+      "reqId": "AIOC-S01647838",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Risk-and-Compliance-Analyst_AIOC-S01647838-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Risk-and-Compliance-Analyst_AIOC-S01647838-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 51,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.464Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Risk and Compliance Analyst",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Chennai/Risk-and-Compliance-Analyst_AIOC-S01647836-1",
+      "reqId": "AIOC-S01647836",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Risk-and-Compliance-Analyst_AIOC-S01647836-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Risk-and-Compliance-Analyst_AIOC-S01647836-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 51,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.464Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Risk and Compliance Analyst",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Gurugram/Risk-and-Compliance-Analyst_AIOC-S01660494-1",
+      "reqId": "AIOC-S01660494",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Risk-and-Compliance-Analyst_AIOC-S01660494-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Risk-and-Compliance-Analyst_AIOC-S01660494-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 51,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.465Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Risk and Compliance Analyst",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Bengaluru/Risk-and-Compliance-Analyst_AIOC-S01660772-1",
+      "reqId": "AIOC-S01660772",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Risk-and-Compliance-Analyst_AIOC-S01660772-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Risk-and-Compliance-Analyst_AIOC-S01660772-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 51,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.465Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Risk and Compliance Analyst",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Gurugram/Risk-and-Compliance-Analyst_AIOC-S01660961-1",
+      "reqId": "AIOC-S01660961",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Risk-and-Compliance-Analyst_AIOC-S01660961-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Risk-and-Compliance-Analyst_AIOC-S01660961-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 51,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.465Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Finance, Risk and Compliance Compliance Senior Manager",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Brussels/Finance--Risk-and-Compliance-Compliance-Senior-Manager_R00354232",
+      "reqId": "R00354232",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Brussels/Finance--Risk-and-Compliance-Compliance-Senior-Manager_R00354232",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Brussels/Finance--Risk-and-Compliance-Compliance-Senior-Manager_R00354232",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 39,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.461Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Compliance & Ethics Counsel Specialist",
+      "location": "",
+      "postedText": "Posted 19 Days Ago",
+      "externalPath": "/job/Mandaluyong/Compliance---Ethics-Counsel-Specialist_R00356338-1",
+      "reqId": "R00356338",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mandaluyong/Compliance---Ethics-Counsel-Specialist_R00356338-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mandaluyong/Compliance---Ethics-Counsel-Specialist_R00356338-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 28,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.465Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Financial Crime Compliance Associate",
+      "location": "",
+      "postedText": "Posted 7 Days Ago",
+      "externalPath": "/job/Lisbon-Exeo-Lumnia/Financial-Crime-Compliance-Associate_R00353630",
+      "reqId": "R00353630",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Lisbon-Exeo-Lumnia/Financial-Crime-Compliance-Associate_R00353630",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Lisbon-Exeo-Lumnia/Financial-Crime-Compliance-Associate_R00353630",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 28,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.465Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Int Controls & Compliance Associate",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Chennai/Int-Controls---Compliance-Associate_AIOC-S01668053-1",
+      "reqId": "AIOC-S01668053",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Int-Controls---Compliance-Associate_AIOC-S01668053-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Int-Controls---Compliance-Associate_AIOC-S01668053-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 28,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.465Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Int Controls & Compliance Associate",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Chennai/Int-Controls---Compliance-Associate_AIOC-S01668496-1",
+      "reqId": "AIOC-S01668496",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Int-Controls---Compliance-Associate_AIOC-S01668496-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Int-Controls---Compliance-Associate_AIOC-S01668496-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 28,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.465Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Risk & Compliance Executive",
+      "location": "",
+      "postedText": "Posted 12 Days Ago",
+      "externalPath": "/job/Milano/Digital-Risk---Compliance-Transformation-Expert_R00318287",
+      "reqId": "R00318287",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Milano/Digital-Risk---Compliance-Transformation-Expert_R00318287",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Milano/Digital-Risk---Compliance-Transformation-Expert_R00318287",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 28,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.463Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Risk and Compliance Associate",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Chennai/Risk-and-Compliance-Associate_AIOC-S01639191-1",
+      "reqId": "AIOC-S01639191",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Risk-and-Compliance-Associate_AIOC-S01639191-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Risk-and-Compliance-Associate_AIOC-S01639191-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 28,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.464Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Risk and Compliance Associate",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Gurugram/Risk-and-Compliance-Associate_AIOC-S01661706-1",
+      "reqId": "AIOC-S01661706",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Risk-and-Compliance-Associate_AIOC-S01661706-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Risk-and-Compliance-Associate_AIOC-S01661706-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 28,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.465Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Risk and Compliance Associate",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Chennai/Risk-and-Compliance-Associate_AIOC-S01668689-1",
+      "reqId": "AIOC-S01668689",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Risk-and-Compliance-Associate_AIOC-S01668689-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Risk-and-Compliance-Associate_AIOC-S01668689-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 28,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.465Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Risk and Compliance Associate",
+      "location": "",
+      "postedText": "Posted 19 Days Ago",
+      "externalPath": "/job/Bengaluru/Risk-and-Compliance-Associate_R00360660",
+      "reqId": "R00360660",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Risk-and-Compliance-Associate_R00360660",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Risk-and-Compliance-Associate_R00360660",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 28,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.465Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Risk and Compliance Representative",
+      "location": "",
+      "postedText": "Posted 21 Days Ago",
+      "externalPath": "/job/Chennai/Risk-and-Compliance-Representative_ATCI-5625768-S2029706-1",
+      "reqId": "ATCI-5625768-S2029706",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Risk-and-Compliance-Representative_ATCI-5625768-S2029706-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Risk-and-Compliance-Representative_ATCI-5625768-S2029706-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹8–14 LPA",
+        "minLPA": 8,
+        "maxLPA": 14,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 28,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.464Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Risk and Compliance Representative",
+      "location": "",
+      "postedText": "Posted 12 Days Ago",
+      "externalPath": "/job/Bengaluru/Risk-and-Compliance-Representative_ATCI-5625770-S2029704-1",
+      "reqId": "ATCI-5625770-S2029704",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Risk-and-Compliance-Representative_ATCI-5625770-S2029704-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Risk-and-Compliance-Representative_ATCI-5625770-S2029704-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹8–14 LPA",
+        "minLPA": 8,
+        "maxLPA": 14,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 28,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.464Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Risk and Compliance Representative",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Bengaluru/Risk-and-Compliance-Representative_14418655",
+      "reqId": "14418655",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Risk-and-Compliance-Representative_14418655",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Risk-and-Compliance-Representative_14418655",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹8–14 LPA",
+        "minLPA": 8,
+        "maxLPA": 14,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 28,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.464Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Risk and Compliance Specialist",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Bengaluru-BDC9A/Risk-and-Compliance-Specialist_AIOC-S01668698-1",
+      "reqId": "AIOC-S01668698",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Risk-and-Compliance-Specialist_AIOC-S01668698-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Risk-and-Compliance-Specialist_AIOC-S01668698-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 28,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.465Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Risk and Compliance Specialist",
+      "location": "",
+      "postedText": "Posted 25 Days Ago",
+      "externalPath": "/job/Gurugram/Risk-and-Compliance-Specialist_AIOC-S01670280-1",
+      "reqId": "AIOC-S01670280",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Risk-and-Compliance-Specialist_AIOC-S01670280-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Risk-and-Compliance-Specialist_AIOC-S01670280-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 28,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.465Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Risk and Compliance Specialist",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Gurugram/Risk-and-Compliance-Specialist_AIOC-S01672452-1",
+      "reqId": "AIOC-S01672452",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Risk-and-Compliance-Specialist_AIOC-S01672452-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Risk-and-Compliance-Specialist_AIOC-S01672452-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 28,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.465Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Risk and Compliance Specialist",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Gurugram/Risk-and-Compliance-Specialist_AIOC-S01672451-1",
+      "reqId": "AIOC-S01672451",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Risk-and-Compliance-Specialist_AIOC-S01672451-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Risk-and-Compliance-Specialist_AIOC-S01672451-1",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 28,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-11-30T12:24:18.466Z"
     }
   ]
 }
