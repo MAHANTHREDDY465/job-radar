@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-30T12:24:18.485Z",
+  "generatedAt": "2026-12-01T17:58:15.288Z",
   "profile": "Regulatory Analyst — chemical / pharma",
   "resumeLoaded": false,
   "candidate": null,
   "counts": {
-    "total": 40,
-    "goal": 1,
+    "total": 4,
+    "goal": 2,
     "target": 0,
-    "below": 39,
+    "below": 2,
     "overseas": 0,
-    "new": 40,
+    "new": 4,
     "strong": 0,
     "stretch": 0,
     "reach": 0
@@ -18,826 +18,81 @@
   "jobs": [
     {
       "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "AML Regulatory Compliance Supervisor",
-      "location": "",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Taguig/AML-Regulatory-Compliance-Supervisor_R00348883",
-      "reqId": "R00348883",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Taguig/AML-Regulatory-Compliance-Supervisor_R00348883",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Taguig/AML-Regulatory-Compliance-Supervisor_R00348883",
+      "company": "AstraZeneca",
+      "domain": "pharma",
+      "title": "Senior Analyst - Forecasting",
+      "location": "India - Bangalore",
+      "postedText": "Posted Today",
+      "externalPath": "/job/India---Bangalore/Senior-Analyst---Forecasting_R-265111",
+      "reqId": "R-265111",
+      "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/India---Bangalore/Senior-Analyst---Forecasting_R-265111",
+      "applyUrl": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/India---Bangalore/Senior-Analyst---Forecasting_R-265111",
       "description": null,
-      "skills": [
-        "compliance"
-      ],
+      "skills": [],
       "experience": "—",
       "salary": {
-        "display": "Expected ₹8–14 LPA",
-        "minLPA": 8,
-        "maxLPA": 14,
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
         "actual": false,
         "note": "estimated from seniority + India market"
       },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.464Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Regulatory Compliance Analyst",
-      "location": "",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Chennai/Regulatory-Compliance-Analyst_AIOC-S01661150-1",
-      "reqId": "AIOC-S01661150",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Regulatory-Compliance-Analyst_AIOC-S01661150-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Regulatory-Compliance-Analyst_AIOC-S01661150-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.463Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Regulatory Compliance Analyst",
-      "location": "",
-      "postedText": "Posted 24 Days Ago",
-      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673986-1",
-      "reqId": "AIOC-S01673986",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673986-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673986-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.463Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Regulatory Compliance Analyst",
-      "location": "",
-      "postedText": "Posted 24 Days Ago",
-      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673984-1",
-      "reqId": "AIOC-S01673984",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673984-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673984-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.463Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Regulatory Compliance Analyst",
-      "location": "",
-      "postedText": "Posted 24 Days Ago",
-      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673990-1",
-      "reqId": "AIOC-S01673990",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673990-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673990-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.464Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Regulatory Compliance Analyst",
-      "location": "",
-      "postedText": "Posted 24 Days Ago",
-      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673985-1",
-      "reqId": "AIOC-S01673985",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673985-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673985-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.464Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Regulatory Compliance Associate",
-      "location": "",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Bengaluru-BDC9A/Regulatory-Compliance-Associate_AIOC-S01668688-1",
-      "reqId": "AIOC-S01668688",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Regulatory-Compliance-Associate_AIOC-S01668688-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Regulatory-Compliance-Associate_AIOC-S01668688-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.463Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Regulatory Compliance Associate",
-      "location": "",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01670291-1",
-      "reqId": "AIOC-S01670291",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01670291-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01670291-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.463Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Regulatory Compliance Associate",
-      "location": "",
-      "postedText": "Posted 24 Days Ago",
-      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01674001-1",
-      "reqId": "AIOC-S01674001",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01674001-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01674001-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.463Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Regulatory Compliance Associate",
-      "location": "",
-      "postedText": "Posted 24 Days Ago",
-      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673994-1",
-      "reqId": "AIOC-S01673994",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673994-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673994-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.464Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Regulatory Compliance Associate",
-      "location": "",
-      "postedText": "Posted 24 Days Ago",
-      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01674002-1",
-      "reqId": "AIOC-S01674002",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01674002-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01674002-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.464Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Regulatory Compliance Associate",
-      "location": "",
-      "postedText": "Posted 24 Days Ago",
-      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673995-1",
-      "reqId": "AIOC-S01673995",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673995-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673995-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.464Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Regulatory Compliance Associate",
-      "location": "",
-      "postedText": "Posted 24 Days Ago",
-      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673996-1",
-      "reqId": "AIOC-S01673996",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673996-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673996-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.464Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Regulatory Compliance Associate",
-      "location": "",
-      "postedText": "Posted 10 Days Ago",
-      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673987-1",
-      "reqId": "AIOC-S01673987",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673987-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673987-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.464Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Regulatory Compliance Associate",
-      "location": "",
-      "postedText": "Posted 24 Days Ago",
-      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01674000-1",
-      "reqId": "AIOC-S01674000",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01674000-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01674000-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.464Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Regulatory Compliance Associate",
-      "location": "",
-      "postedText": "Posted 10 Days Ago",
-      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673988-1",
-      "reqId": "AIOC-S01673988",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673988-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Analyst_AIOC-S01673988-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.464Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Regulatory Compliance Associate",
-      "location": "",
-      "postedText": "Posted 24 Days Ago",
-      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673998-1",
-      "reqId": "AIOC-S01673998",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673998-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673998-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.464Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Regulatory Compliance Associate",
-      "location": "",
-      "postedText": "Posted 24 Days Ago",
-      "externalPath": "/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673997-1",
-      "reqId": "AIOC-S01673997",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673997-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Regulatory-Compliance-Associate_AIOC-S01673997-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.464Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Risk and Compliance Analyst",
-      "location": "",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Chennai/Risk-and-Compliance-Analyst_AIOC-S01647838-1",
-      "reqId": "AIOC-S01647838",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Risk-and-Compliance-Analyst_AIOC-S01647838-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Risk-and-Compliance-Analyst_AIOC-S01647838-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.464Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Risk and Compliance Analyst",
-      "location": "",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Chennai/Risk-and-Compliance-Analyst_AIOC-S01647836-1",
-      "reqId": "AIOC-S01647836",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Risk-and-Compliance-Analyst_AIOC-S01647836-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Risk-and-Compliance-Analyst_AIOC-S01647836-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.464Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Risk and Compliance Analyst",
-      "location": "",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Gurugram/Risk-and-Compliance-Analyst_AIOC-S01660494-1",
-      "reqId": "AIOC-S01660494",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Risk-and-Compliance-Analyst_AIOC-S01660494-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Risk-and-Compliance-Analyst_AIOC-S01660494-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.465Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Risk and Compliance Analyst",
-      "location": "",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Bengaluru/Risk-and-Compliance-Analyst_AIOC-S01660772-1",
-      "reqId": "AIOC-S01660772",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Risk-and-Compliance-Analyst_AIOC-S01660772-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Risk-and-Compliance-Analyst_AIOC-S01660772-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.465Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Risk and Compliance Analyst",
-      "location": "",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Gurugram/Risk-and-Compliance-Analyst_AIOC-S01660961-1",
-      "reqId": "AIOC-S01660961",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Risk-and-Compliance-Analyst_AIOC-S01660961-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Risk-and-Compliance-Analyst_AIOC-S01660961-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.465Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Finance, Risk and Compliance Compliance Senior Manager",
-      "location": "",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Brussels/Finance--Risk-and-Compliance-Compliance-Senior-Manager_R00354232",
-      "reqId": "R00354232",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Brussels/Finance--Risk-and-Compliance-Compliance-Senior-Manager_R00354232",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Brussels/Finance--Risk-and-Compliance-Compliance-Senior-Manager_R00354232",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹20–38 LPA",
-        "minLPA": 20,
-        "maxLPA": 38,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 39,
+      "score": 67,
       "tier": "goal",
       "reasons": [
         "partial title match",
+        "domain fit",
+        "India",
         "≥15 LPA"
       ],
       "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.461Z"
+      "firstSeen": "2026-12-01T17:58:15.272Z"
     },
     {
       "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Compliance & Ethics Counsel Specialist",
-      "location": "",
-      "postedText": "Posted 19 Days Ago",
-      "externalPath": "/job/Mandaluyong/Compliance---Ethics-Counsel-Specialist_R00356338-1",
-      "reqId": "R00356338",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mandaluyong/Compliance---Ethics-Counsel-Specialist_R00356338-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mandaluyong/Compliance---Ethics-Counsel-Specialist_R00356338-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 28,
-      "tier": "below",
-      "reasons": [
-        "partial title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.465Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Financial Crime Compliance Associate",
-      "location": "",
-      "postedText": "Posted 7 Days Ago",
-      "externalPath": "/job/Lisbon-Exeo-Lumnia/Financial-Crime-Compliance-Associate_R00353630",
-      "reqId": "R00353630",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Lisbon-Exeo-Lumnia/Financial-Crime-Compliance-Associate_R00353630",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Lisbon-Exeo-Lumnia/Financial-Crime-Compliance-Associate_R00353630",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 28,
-      "tier": "below",
-      "reasons": [
-        "partial title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.465Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Int Controls & Compliance Associate",
-      "location": "",
+      "company": "AstraZeneca",
+      "domain": "pharma",
+      "title": "Senior Consultant – Business Systems Analyst – Coupa",
+      "location": "India - Chennai",
       "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Chennai/Int-Controls---Compliance-Associate_AIOC-S01668053-1",
-      "reqId": "AIOC-S01668053",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Int-Controls---Compliance-Associate_AIOC-S01668053-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Int-Controls---Compliance-Associate_AIOC-S01668053-1",
+      "externalPath": "/job/India---Chennai/Senior-Consultant---Business-Systems-Analyst---Coupa_R-261837-1",
+      "reqId": "R-261837",
+      "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/India---Chennai/Senior-Consultant---Business-Systems-Analyst---Coupa_R-261837-1",
+      "applyUrl": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/India---Chennai/Senior-Consultant---Business-Systems-Analyst---Coupa_R-261837-1",
       "description": null,
-      "skills": [
-        "compliance"
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 67,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
       ],
+      "isNew": true,
+      "firstSeen": "2026-12-01T17:58:15.275Z"
+    },
+    {
+      "source": "Workday",
+      "company": "AstraZeneca",
+      "domain": "pharma",
+      "title": "Analyst -  Omnichannel Campaign Specialist",
+      "location": "India - Bangalore",
+      "postedText": "Posted 4 Days Ago",
+      "externalPath": "/job/India---Bangalore/Analyst----Omnichannel-Campaign-Specialist_R-263697-2",
+      "reqId": "R-263697",
+      "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/India---Bangalore/Analyst----Omnichannel-Campaign-Specialist_R-263697-2",
+      "applyUrl": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/India---Bangalore/Analyst----Omnichannel-Campaign-Specialist_R-263697-2",
+      "description": null,
+      "skills": [],
       "experience": "—",
       "salary": {
         "display": "Expected ₹9–16 LPA",
@@ -846,29 +101,29 @@
         "actual": false,
         "note": "estimated from seniority + India market"
       },
-      "score": 28,
+      "score": 56,
       "tier": "below",
       "reasons": [
-        "partial title match"
+        "partial title match",
+        "domain fit",
+        "India"
       ],
       "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.465Z"
+      "firstSeen": "2026-12-01T17:58:15.273Z"
     },
     {
       "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Int Controls & Compliance Associate",
-      "location": "",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Chennai/Int-Controls---Compliance-Associate_AIOC-S01668496-1",
-      "reqId": "AIOC-S01668496",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Int-Controls---Compliance-Associate_AIOC-S01668496-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Int-Controls---Compliance-Associate_AIOC-S01668496-1",
+      "company": "AstraZeneca",
+      "domain": "pharma",
+      "title": "Analyst - Forecasting",
+      "location": "India - Bangalore",
+      "postedText": "Posted 2 Days Ago",
+      "externalPath": "/job/India---Bangalore/Analyst---Forecasting_R-263904-1",
+      "reqId": "R-263904",
+      "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/India---Bangalore/Analyst---Forecasting_R-263904-1",
+      "applyUrl": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/India---Bangalore/Analyst---Forecasting_R-263904-1",
       "description": null,
-      "skills": [
-        "compliance"
-      ],
+      "skills": [],
       "experience": "—",
       "salary": {
         "display": "Expected ₹9–16 LPA",
@@ -877,385 +132,15 @@
         "actual": false,
         "note": "estimated from seniority + India market"
       },
-      "score": 28,
+      "score": 56,
       "tier": "below",
       "reasons": [
-        "partial title match"
+        "partial title match",
+        "domain fit",
+        "India"
       ],
       "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.465Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Risk & Compliance Executive",
-      "location": "",
-      "postedText": "Posted 12 Days Ago",
-      "externalPath": "/job/Milano/Digital-Risk---Compliance-Transformation-Expert_R00318287",
-      "reqId": "R00318287",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Milano/Digital-Risk---Compliance-Transformation-Expert_R00318287",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Milano/Digital-Risk---Compliance-Transformation-Expert_R00318287",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 28,
-      "tier": "below",
-      "reasons": [
-        "partial title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.463Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Risk and Compliance Associate",
-      "location": "",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Chennai/Risk-and-Compliance-Associate_AIOC-S01639191-1",
-      "reqId": "AIOC-S01639191",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Risk-and-Compliance-Associate_AIOC-S01639191-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Risk-and-Compliance-Associate_AIOC-S01639191-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 28,
-      "tier": "below",
-      "reasons": [
-        "partial title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.464Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Risk and Compliance Associate",
-      "location": "",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Gurugram/Risk-and-Compliance-Associate_AIOC-S01661706-1",
-      "reqId": "AIOC-S01661706",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Risk-and-Compliance-Associate_AIOC-S01661706-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Risk-and-Compliance-Associate_AIOC-S01661706-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 28,
-      "tier": "below",
-      "reasons": [
-        "partial title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.465Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Risk and Compliance Associate",
-      "location": "",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Chennai/Risk-and-Compliance-Associate_AIOC-S01668689-1",
-      "reqId": "AIOC-S01668689",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Risk-and-Compliance-Associate_AIOC-S01668689-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Risk-and-Compliance-Associate_AIOC-S01668689-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 28,
-      "tier": "below",
-      "reasons": [
-        "partial title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.465Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Risk and Compliance Associate",
-      "location": "",
-      "postedText": "Posted 19 Days Ago",
-      "externalPath": "/job/Bengaluru/Risk-and-Compliance-Associate_R00360660",
-      "reqId": "R00360660",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Risk-and-Compliance-Associate_R00360660",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Risk-and-Compliance-Associate_R00360660",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 28,
-      "tier": "below",
-      "reasons": [
-        "partial title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.465Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Risk and Compliance Representative",
-      "location": "",
-      "postedText": "Posted 21 Days Ago",
-      "externalPath": "/job/Chennai/Risk-and-Compliance-Representative_ATCI-5625768-S2029706-1",
-      "reqId": "ATCI-5625768-S2029706",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Risk-and-Compliance-Representative_ATCI-5625768-S2029706-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Risk-and-Compliance-Representative_ATCI-5625768-S2029706-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹8–14 LPA",
-        "minLPA": 8,
-        "maxLPA": 14,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 28,
-      "tier": "below",
-      "reasons": [
-        "partial title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.464Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Risk and Compliance Representative",
-      "location": "",
-      "postedText": "Posted 12 Days Ago",
-      "externalPath": "/job/Bengaluru/Risk-and-Compliance-Representative_ATCI-5625770-S2029704-1",
-      "reqId": "ATCI-5625770-S2029704",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Risk-and-Compliance-Representative_ATCI-5625770-S2029704-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Risk-and-Compliance-Representative_ATCI-5625770-S2029704-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹8–14 LPA",
-        "minLPA": 8,
-        "maxLPA": 14,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 28,
-      "tier": "below",
-      "reasons": [
-        "partial title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.464Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Risk and Compliance Representative",
-      "location": "",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Bengaluru/Risk-and-Compliance-Representative_14418655",
-      "reqId": "14418655",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Risk-and-Compliance-Representative_14418655",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Risk-and-Compliance-Representative_14418655",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹8–14 LPA",
-        "minLPA": 8,
-        "maxLPA": 14,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 28,
-      "tier": "below",
-      "reasons": [
-        "partial title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.464Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Risk and Compliance Specialist",
-      "location": "",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Bengaluru-BDC9A/Risk-and-Compliance-Specialist_AIOC-S01668698-1",
-      "reqId": "AIOC-S01668698",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Risk-and-Compliance-Specialist_AIOC-S01668698-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Risk-and-Compliance-Specialist_AIOC-S01668698-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 28,
-      "tier": "below",
-      "reasons": [
-        "partial title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.465Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Risk and Compliance Specialist",
-      "location": "",
-      "postedText": "Posted 25 Days Ago",
-      "externalPath": "/job/Gurugram/Risk-and-Compliance-Specialist_AIOC-S01670280-1",
-      "reqId": "AIOC-S01670280",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Risk-and-Compliance-Specialist_AIOC-S01670280-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Risk-and-Compliance-Specialist_AIOC-S01670280-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 28,
-      "tier": "below",
-      "reasons": [
-        "partial title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.465Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Risk and Compliance Specialist",
-      "location": "",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Gurugram/Risk-and-Compliance-Specialist_AIOC-S01672452-1",
-      "reqId": "AIOC-S01672452",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Risk-and-Compliance-Specialist_AIOC-S01672452-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Risk-and-Compliance-Specialist_AIOC-S01672452-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 28,
-      "tier": "below",
-      "reasons": [
-        "partial title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.465Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "Risk and Compliance Specialist",
-      "location": "",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Gurugram/Risk-and-Compliance-Specialist_AIOC-S01672451-1",
-      "reqId": "AIOC-S01672451",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Risk-and-Compliance-Specialist_AIOC-S01672451-1",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Risk-and-Compliance-Specialist_AIOC-S01672451-1",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 28,
-      "tier": "below",
-      "reasons": [
-        "partial title match"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-11-30T12:24:18.466Z"
+      "firstSeen": "2026-12-01T17:58:15.273Z"
     }
   ]
 }
