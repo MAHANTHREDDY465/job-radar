@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-01T17:58:15.288Z",
+  "generatedAt": "2026-12-01T19:57:25.645Z",
   "profile": "Regulatory Analyst — chemical / pharma",
   "resumeLoaded": false,
   "candidate": null,
   "counts": {
-    "total": 4,
-    "goal": 2,
+    "total": 1,
+    "goal": 1,
     "target": 0,
-    "below": 2,
+    "below": 0,
     "overseas": 0,
-    "new": 4,
+    "new": 1,
     "strong": 0,
     "stretch": 0,
     "reach": 0
@@ -18,49 +18,19 @@
   "jobs": [
     {
       "source": "Workday",
-      "company": "AstraZeneca",
-      "domain": "pharma",
-      "title": "Senior Analyst - Forecasting",
-      "location": "India - Bangalore",
-      "postedText": "Posted Today",
-      "externalPath": "/job/India---Bangalore/Senior-Analyst---Forecasting_R-265111",
-      "reqId": "R-265111",
-      "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/India---Bangalore/Senior-Analyst---Forecasting_R-265111",
-      "applyUrl": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/India---Bangalore/Senior-Analyst---Forecasting_R-265111",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 67,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-01T17:58:15.272Z"
-    },
-    {
-      "source": "Workday",
-      "company": "AstraZeneca",
-      "domain": "pharma",
-      "title": "Senior Consultant – Business Systems Analyst – Coupa",
-      "location": "India - Chennai",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Senior Specialist - Ingredient Compliance",
+      "location": "Mumbai, India",
       "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/India---Chennai/Senior-Consultant---Business-Systems-Analyst---Coupa_R-261837-1",
-      "reqId": "R-261837",
-      "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/India---Chennai/Senior-Consultant---Business-Systems-Analyst---Coupa_R-261837-1",
-      "applyUrl": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/India---Chennai/Senior-Consultant---Business-Systems-Analyst---Coupa_R-261837-1",
+      "externalPath": "/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
+      "reqId": "R22376",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
       "description": null,
-      "skills": [],
+      "skills": [
+        "compliance"
+      ],
       "experience": "—",
       "salary": {
         "display": "Expected ₹15–26 LPA",
@@ -69,78 +39,15 @@
         "actual": false,
         "note": "estimated from seniority + India market"
       },
-      "score": 67,
+      "score": 54,
       "tier": "goal",
       "reasons": [
         "partial title match",
-        "domain fit",
         "India",
         "≥15 LPA"
       ],
       "isNew": true,
-      "firstSeen": "2026-12-01T17:58:15.275Z"
-    },
-    {
-      "source": "Workday",
-      "company": "AstraZeneca",
-      "domain": "pharma",
-      "title": "Analyst -  Omnichannel Campaign Specialist",
-      "location": "India - Bangalore",
-      "postedText": "Posted 4 Days Ago",
-      "externalPath": "/job/India---Bangalore/Analyst----Omnichannel-Campaign-Specialist_R-263697-2",
-      "reqId": "R-263697",
-      "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/India---Bangalore/Analyst----Omnichannel-Campaign-Specialist_R-263697-2",
-      "applyUrl": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/India---Bangalore/Analyst----Omnichannel-Campaign-Specialist_R-263697-2",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 56,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-01T17:58:15.273Z"
-    },
-    {
-      "source": "Workday",
-      "company": "AstraZeneca",
-      "domain": "pharma",
-      "title": "Analyst - Forecasting",
-      "location": "India - Bangalore",
-      "postedText": "Posted 2 Days Ago",
-      "externalPath": "/job/India---Bangalore/Analyst---Forecasting_R-263904-1",
-      "reqId": "R-263904",
-      "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/India---Bangalore/Analyst---Forecasting_R-263904-1",
-      "applyUrl": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/India---Bangalore/Analyst---Forecasting_R-263904-1",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 56,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-01T17:58:15.273Z"
+      "firstSeen": "2026-12-01T19:57:25.644Z"
     }
   ]
 }
