@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-01T19:57:25.645Z",
+  "generatedAt": "2026-12-02T23:15:26.522Z",
   "profile": "Regulatory Analyst — chemical / pharma",
   "resumeLoaded": false,
   "candidate": null,
   "counts": {
-    "total": 1,
+    "total": 2,
     "goal": 1,
     "target": 0,
-    "below": 0,
+    "below": 1,
     "overseas": 0,
-    "new": 1,
+    "new": 2,
     "strong": 0,
     "stretch": 0,
     "reach": 0
@@ -18,36 +18,68 @@
   "jobs": [
     {
       "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Senior Specialist - Ingredient Compliance",
-      "location": "Mumbai, India",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
-      "reqId": "R22376",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
+      "company": "BMS",
+      "domain": "pharma",
+      "title": "Director, Advertising and Promotion Regulatory Affairs",
+      "location": "Remote - United States - US",
+      "postedText": "Posted Today",
+      "externalPath": "/job/Remote---United-States---US/Director--Advertising-and-Promotion-Regulatory-Affairs_R1608459",
+      "reqId": "R1608459",
+      "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Remote---United-States---US/Director--Advertising-and-Promotion-Regulatory-Affairs_R1608459",
+      "applyUrl": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Remote---United-States---US/Director--Advertising-and-Promotion-Regulatory-Affairs_R1608459",
       "description": null,
       "skills": [
-        "compliance"
+        "regulatory affairs"
       ],
       "experience": "—",
       "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
+        "display": "Expected ₹30–55 LPA",
+        "minLPA": 30,
+        "maxLPA": 55,
         "actual": false,
         "note": "estimated from seniority + India market"
       },
-      "score": 54,
+      "score": 89,
       "tier": "goal",
       "reasons": [
-        "partial title match",
-        "India",
+        "title match",
+        "domain fit",
+        "remote",
         "≥15 LPA"
       ],
       "isNew": true,
-      "firstSeen": "2026-12-01T19:57:25.644Z"
+      "firstSeen": "2026-12-02T23:15:26.522Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Dow",
+      "domain": "chemical",
+      "title": "EHS&S Digital Solution Specialist",
+      "location": "Navi Mumbai (IND)",
+      "postedText": "Posted 2 Days Ago",
+      "externalPath": "/job/Navi-Mumbai-IND/EHS-S-Data-Engineer--Senior-IT-Analyst-_R2068094",
+      "reqId": "R2068094",
+      "url": "https://dow.wd1.myworkdayjobs.com/en-US/ExternalCareers/job/Navi-Mumbai-IND/EHS-S-Data-Engineer--Senior-IT-Analyst-_R2068094",
+      "applyUrl": "https://dow.wd1.myworkdayjobs.com/en-US/ExternalCareers/job/Navi-Mumbai-IND/EHS-S-Data-Engineer--Senior-IT-Analyst-_R2068094",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 74,
+      "tier": "below",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-02T23:15:26.521Z"
     }
   ]
 }
