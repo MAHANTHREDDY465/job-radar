@@ -1,21 +1,65 @@
 {
-  "generatedAt": "2026-12-07T12:12:27.922Z",
+  "generatedAt": "2026-12-08T12:16:44.658Z",
   "profile": "Regulatory Analyst — chemical / pharma",
   "resumeLoaded": false,
   "candidate": null,
   "counts": {
-    "total": 52,
-    "goal": 31,
+    "total": 38,
+    "goal": 25,
     "target": 0,
-    "below": 21,
+    "below": 13,
     "overseas": 0,
-    "new": 22,
+    "new": 8,
     "strong": 0,
     "stretch": 0,
     "reach": 0
   },
   "errors": [],
   "jobs": [
+    {
+      "source": "Workday",
+      "company": "Syneos",
+      "domain": "pharma / CRO",
+      "title": "Sr Regulatory Associate",
+      "location": "IND-Remote",
+      "postedText": "Posted Today",
+      "externalPath": "/job/IND-Remote/Regulatory-Consultant_25106907",
+      "reqId": "25106907",
+      "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/IND-Remote/Regulatory-Consultant_25106907",
+      "applyUrl": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/IND-Remote/Regulatory-Consultant_25106907",
+      "description": "Sr Regulatory Associate \n Syneos Health® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development and commercialization continuum, helping them navigate complexity, anticipate change and accelerate progress.   Our Clinical Solutions team members act with a drug development mindset, applying their years of experience and deep expertise to truly understand customer needs and represent those in the solutions we shape.   Whether you join us in a Functional Service Provider partnership or a Full-Service environment, you’ll collaborate with passionate problem solvers, innovating as a team to help our customers achieve their goals. We are agile and driven to deliver – for one another, our customers, and, most importantly, for those in need.   Discover what your 25,000 future colleagues already know:   Why Syneos Health • We are passionate about developing our people, through career development and progression; supportive and engaged line management; technical and therapeutic area training; peer recognition and total rewards program. • We are committed to building an inclusive culture – where you can authentically be yourself. Central to this is our purpose – Driven to Deliver – which captures the passion of our colleagues to show up each day and shape solutions that have the ability to dramatically impact someone’s life.  • We are continuously building the company we all want to work for and our customers want to work with. Why? Because we know that when we bring together smart colleagues from across the world, we can shape the future of healthcare, driving impact for customers and defining the pace of patient progress. \n \n Job Responsibilities \n \n Job Description\n JOB RESPONSIBILITIES\n Should have min 4-5 yrs of experience in regulatory affairs  \n should have Mpharm degree \n Should have experience of CMC module 3 , authoring of CMC sections of Post Approval variations and life cycle management activities \n Should have in EU, GCC mkt experience. \n For non-complex and complex submissions, independently fulfill the following responsibilities:\n Conduct research of existing product data relative to global or regional regulatory requirements for the preparation of gap analyses, product development plans, and other regulatory submissions.\n Contribute to or prepare administrative and technical components of regulatory agency submissions for the IND, for pre-approval submission packages, for product registration applications, and for post-approval maintenance.  Prepare briefing packages for regulatory agency meetings or scientific advice and contribute to or support the agency interactions. \n Manage and/or operationalize the delivery of day-today regulatory activities for assigned project according to agreed timelines, scope of contract, budgets, and strategies.\n Participate as regulatory support on multidisciplinary project teams, which may include clinical and other technical experts, to develop products throughout their life cycle. \n Act as a subject matter expert and help the team members with day-to-day trouble shooting activities, presenting solutions to project related problems.\n Prepare estimates for conducting regulatory services as part of single or multiple service proposals.\n Support meetings with clients to discuss proposals, the status of ongoing projects, and as part of general business development activities.\n Ensure compliance with appropriate global regulatory requirements and the company’s policies and processes.\n Prepare training materials and share best practices in the regulatory area, both internally and externally.\n Participate as regulatory support in internal or external project audits.\n Participate as regulatory support on internal cross-functional initiatives.\n Contribute to the creation and/or maintenance of SOPs and other process related documentation as required.\n Provide support in oversight to team members in the execution of their project responsibilities.\n Capable of identifying when to ensure line support required to provide additional guidance and direction.\n Maintenance of individual training records (Syneos Health or client related) and completion of all designated required training.\n \n \n QUALIFICATION REQUIREMENTS \n \n Master s degree, preferably in a science-related field or equivalent experience in science/regulatory/medical writing-related field. Moderate pharmaceutical/medical device related experience.\n Demonstrated experience in contributing to the preparation of regulatory submissions including, for example IND, PMA, NDA, MAA, and CTD, including electronic submissions.\n Excellent interpersonal / communication skills including excellent written and verbal communication skills.\n Excellent customer service skills, with the ability to work both as a team member and independently.\n Good quality management skills.\n Advanced skills in Microsoft Office Applications.\n Ability to interact with staff from multiple departments and offices to establish project standards.\n Good initiative, adaptability, and pro-activity.\n Strong analytical skills, good attention to detail.\n Ability to work concurrently on projects, each with specific instructions that may differ from project to project.\n Fluent in speaking, writing, and reading English.\n \n \n Get to know Syneos Health \n Over the past 5 years, we have worked with 94% of all Novel FDA Approved Drugs, 95% of EMA Authorized Products and over 200 Studies across 73,000 Sites and 675,000 Trial patients.\n \n No matter what your role is, you’ll take the initiative and challenge the status quo with us in a highly competitive and ever-changing environment. Learn more about Syneos Health.\n \n http://www.syneoshealth.com \n \n Additional Information \n Tasks, duties, and responsibilities as listed in this job description are not exhaustive.  The Company, at its sole discretion and with no prior notice, may assign other tasks, duties, and job responsibilities. Equivalent experience, skills, and/or education will also be considered so qualifications of incumbents may differ from those listed in the Job Description.  The Company, at its sole discretion, will determine what constitutes as equivalent to the qualifications described above.   Further, nothing contained herein should be construed to create an employment contract.  Occasionally, required skills/experiences for jobs are expressed in brief terms.  Any language contained herein is intended to fully comply with all obligations imposed by the legislation of each country in which it operates, including the implementation of the EU Equality Directive, in relation to the recruitment and employment of its employees.  The Company is committed to compliance with the Americans with Disabilities Act, including the provision of reasonable accommodations, when appropriate, to assist employees or applicants to perform the essential functions of the job.",
+      "skills": [
+        "FDA",
+        "EMA",
+        "CTD",
+        "IND",
+        "NDA",
+        "CMC",
+        "MAA",
+        "variations",
+        "compliance",
+        "documentation",
+        "regulatory affairs"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 97,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "remote",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-08T12:16:44.630Z"
+    },
     {
       "source": "Workday",
       "company": "Syneos",
@@ -141,7 +185,7 @@
       "domain": "pharma / CRO",
       "title": "Sponsor Dedicated - Senior Regulatory Submissions writer",
       "location": "USA-Remote",
-      "postedText": "Posted 26 Days Ago",
+      "postedText": "Posted 27 Days Ago",
       "externalPath": "/job/USA-Remote/Sponsor-Dedicated---Senior-Regulatory-Submissions-writer_25113651",
       "reqId": "25113651",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/USA-Remote/Sponsor-Dedicated---Senior-Regulatory-Submissions-writer_25113651",
@@ -176,44 +220,6 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-05T09:40:42.859Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Syneos",
-      "domain": "pharma / CRO",
-      "title": "Sponsor Dedicated - Sr. Principal Medical Writer - Regulatory Submission Docs (ISE/ISS/Clinical Overview - Must Have)",
-      "location": "POL-Remote",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/POL-Remote/Sponsor-Dedicated---Sr-Principal-Medical-Writer---Regulatory-Submission-Docs--ISE-ISS-Clinical-Overview---Must-Have-_25113373",
-      "reqId": "25113373",
-      "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/POL-Remote/Sponsor-Dedicated---Sr-Principal-Medical-Writer---Regulatory-Submission-Docs--ISE-ISS-Clinical-Overview---Must-Have-_25113373",
-      "applyUrl": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/POL-Remote/Sponsor-Dedicated---Sr-Principal-Medical-Writer---Regulatory-Submission-Docs--ISE-ISS-Clinical-Overview---Must-Have-_25113373",
-      "description": "Sponsor Dedicated - Sr. Principal Medical Writer - Regulatory Submission Docs (ISE/ISS/Clinical Overview - Must Have) \n Syneos Health® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development and commercialization continuum, helping them navigate complexity, anticipate change and accelerate progress.   Our Clinical Solutions team members act with a drug development mindset, applying their years of experience and deep expertise to truly understand customer needs and represent those in the solutions we shape.   Whether you join us in a Functional Service Provider partnership or a Full-Service environment, you’ll collaborate with passionate problem solvers, innovating as a team to help our customers achieve their goals. We are agile and driven to deliver – for one another, our customers, and, most importantly, for those in need.   Discover what your 25,000 future colleagues already know:   Why Syneos Health • We are passionate about developing our people, through career development and progression; supportive and engaged line management; technical and therapeutic area training; peer recognition and total rewards program. • We are committed to building an inclusive culture – where you can authentically be yourself. Central to this is our purpose – Driven to Deliver – which captures the passion of our colleagues to show up each day and shape solutions that have the ability to dramatically impact someone’s life.  • We are continuously building the company we all want to work for and our customers want to work with. Why? Because we know that when we bring together smart colleagues from across the world, we can shape the future of healthcare, driving impact for customers and defining the pace of patient progress. \n \n Job Responsibilities \n \n Develop regulatory documents for submission to regulatory agencies globally, in accordance with ICH and other global guidelines, standards and processes, and the client authoring standards, as applicable, in adherence with study/project timelines and corporate objectives. \n Manage medical writing projects, including developing timelines (working with the study/project teams, as necessary) and communication with cross-functional team members to maintain awareness of review cycles and expectations. \n Participate in cross-functional meetings to provide input regarding medical writing deliverables, timelines, and any process(es) needed for the completion of regulatory documents. \n Review other documents associated with the assigned project(s) (eg, Protocols and Statistical Analysis Plans), as appropriate. \n Participate in cross-functional process improvement initiatives. \n Participate in defining and writing standard operating procedures and best practices for an efficient preparation of quality documents. \n Manage internal and contract medical writing resources as required to ensure timely completion of assigned projects. \n Mentor more junior medical writing staff. \n Minimum Requirements and Competencies: \n Oncology experience preferred, but not required\n Bachelor s degree required. Advanced degree in a relevant scientific/clinical/regulatory field preferred. \n At least 5 years of medical writing experience in the biopharmaceutical/CRO industry required or comparable experience within clinical or preclinical development. \n Proficiency in organizing and communicating clinical information required with minimal oversight. \n Strong organizational, time management, and project management skills are required. \n Strong verbal, written, and interpersonal communication skills needed to work effectively in a team environment. \n Proficient understanding and knowledge of global regulatory requirements needed and knowledge of therapeutic areas in all phases of clinical development desired. \n Proficient in MS Word. Experience with an electronic document management system and templates is required. \n \n Get to know Syneos Health \n Over the past 5 years, we have worked with 94% of all Novel FDA Approved Drugs, 95% of EMA Authorized Products and over 200 Studies across 73,000 Sites and 675,000 Trial patients.\n \n No matter what your role is, you’ll take the initiative and challenge the status quo with us in a highly competitive and ever-changing environment. Learn more about Syneos Health.\n \n http://www.syneoshealth.com \n \n Additional Information \n Tasks, duties, and responsibilities as listed in this job description are not exhaustive.  The Company, at its sole discretion and with no prior notice, may assign other tasks, duties, and job responsibilities. Equivalent experience, skills, and/or education will also be considered so qualifications of incumbents may differ from those listed in the Job Description.  The Company, at its sole discretion, will determine what constitutes as equivalent to the qualifications described above.   Further, nothing contained herein should be construed to create an employment contract.  Occasionally, required skills/experiences for jobs are expressed in brief terms.  Any language contained herein is intended to fully comply with all obligations imposed by the legislation of each country in which it operates, including the implementation of the EU Equality Directive, in relation to the recruitment and employment of its employees.  The Company is committed to compliance with the Americans with Disabilities Act, including the provision of reasonable accommodations, when appropriate, to assist employees or applicants to perform the essential functions of the job.",
-      "skills": [
-        "FDA",
-        "EMA",
-        "ICH",
-        "regulatory submission",
-        "compliance"
-      ],
-      "experience": "5+ yrs",
-      "salary": {
-        "display": "Expected ₹20–38 LPA",
-        "minLPA": 20,
-        "maxLPA": 38,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 92,
-      "tier": "goal",
-      "reasons": [
-        "title match",
-        "domain fit",
-        "remote",
-        "≥15 LPA"
-      ],
-      "isNew": false,
-      "firstSeen": "2026-12-07T10:25:18.031Z"
     },
     {
       "source": "Workday",
@@ -307,7 +313,7 @@
       "domain": "pharma / CRO",
       "title": "Sr. / Principal Medical Writer (Regulatory focus) - Sponsor-dedicated; NA/CAN/UK",
       "location": "USA-Remote",
-      "postedText": "Posted 6 Days Ago",
+      "postedText": "Posted 7 Days Ago",
       "externalPath": "/job/USA-Remote/Sr---Principal-Medical-Writer--Regulatory-focus----Sponsor-dedicated--NA-CAN-UK_25115162",
       "reqId": "25115162",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/USA-Remote/Sr---Principal-Medical-Writer--Regulatory-focus----Sponsor-dedicated--NA-CAN-UK_25115162",
@@ -350,7 +356,7 @@
       "domain": "pharma / CRO",
       "title": "Sr. / Principal Medical Writer (Regulatory focus) - Sponsor-dedicated; NA/CAN/UK",
       "location": "CAN-Remote",
-      "postedText": "Posted 6 Days Ago",
+      "postedText": "Posted 7 Days Ago",
       "externalPath": "/job/CAN-Remote/Sr---Principal-Medical-Writer--Regulatory-focus----Sponsor-dedicated--NA-CAN-UK_25115166",
       "reqId": "25115166",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/CAN-Remote/Sr---Principal-Medical-Writer--Regulatory-focus----Sponsor-dedicated--NA-CAN-UK_25115166",
@@ -389,43 +395,11 @@
     },
     {
       "source": "Workday",
-      "company": "Ecolab",
-      "domain": "specialty chemical / water & hygiene",
-      "title": "Sr Business Analyst – Indirect",
-      "location": "IND - Maharashtra - Pune",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/IND---Maharashtra---Pune/Sr-Business-Analyst---Indirect_R00287066",
-      "reqId": "R00287066",
-      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Maharashtra---Pune/Sr-Business-Analyst---Indirect_R00287066",
-      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Maharashtra---Pune/Sr-Business-Analyst---Indirect_R00287066",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 90,
-      "tier": "goal",
-      "reasons": [
-        "title match",
-        "domain fit",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-07T12:12:27.887Z"
-    },
-    {
-      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Sr Data Analyst I, RWE",
       "location": "JPN-Tokyo-Remote",
-      "postedText": "Posted 11 Days Ago",
+      "postedText": "Posted 12 Days Ago",
       "externalPath": "/job/JPN-Tokyo-Remote/Sr-Data-Analyst-I--RWE_25112440",
       "reqId": "25112440",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/JPN-Tokyo-Remote/Sr-Data-Analyst-I--RWE_25112440",
@@ -458,22 +432,22 @@
     },
     {
       "source": "Workday",
-      "company": "Ecolab",
-      "domain": "specialty chemical / water & hygiene",
-      "title": "Senior Data Analyst",
-      "location": "IND - Karnataka - Bangalore - EDC",
-      "postedText": "Posted 11 Days Ago",
-      "externalPath": "/job/IND---Karnataka---Bangalore---EDC/Senior-Data-Analyst_R00309208",
-      "reqId": "R00309208",
-      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Senior-Data-Analyst_R00309208",
-      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Senior-Data-Analyst_R00309208",
+      "company": "GSK",
+      "domain": "pharma",
+      "title": "Senior Principal - Principal, RE – EUC / MDM",
+      "location": "Bengaluru Luxor North Tower",
+      "postedText": "Posted Today",
+      "externalPath": "/job/Bengaluru-Luxor-North-Tower/Senior-Principal---Principal--RE---EUC---MDM_449092",
+      "reqId": "449092",
+      "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Senior-Principal---Principal--RE---EUC---MDM_449092",
+      "applyUrl": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Senior-Principal---Principal--RE---EUC---MDM_449092",
       "description": null,
       "skills": [],
       "experience": "—",
       "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
         "actual": false,
         "note": "estimated from seniority + India market"
       },
@@ -486,7 +460,7 @@
         "≥15 LPA"
       ],
       "isNew": true,
-      "firstSeen": "2026-12-07T12:12:27.886Z"
+      "firstSeen": "2026-12-08T12:16:44.647Z"
     },
     {
       "source": "Workday",
@@ -647,7 +621,7 @@
       "domain": "pharma / CRO",
       "title": "Senior Medical Editor (QC and Regulatory Editing)",
       "location": "",
-      "postedText": "Posted Today",
+      "postedText": "Posted Yesterday",
       "externalPath": "/job/Senior-Medical-Editor--QC-and-Regulatory-Editing-_25113892-1",
       "reqId": "25113892",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/Senior-Medical-Editor--QC-and-Regulatory-Editing-_25113892-1",
@@ -675,7 +649,7 @@
         "domain fit",
         "≥15 LPA"
       ],
-      "isNew": true,
+      "isNew": false,
       "firstSeen": "2026-12-07T12:12:27.893Z"
     },
     {
@@ -684,7 +658,7 @@
       "domain": "specialty chemical",
       "title": "Senior Associate/Analyst- GL Accounting",
       "location": "IN-HYDERABAD-DIVYASHREE",
-      "postedText": "Posted 10 Days Ago",
+      "postedText": "Posted 11 Days Ago",
       "externalPath": "/job/IN-HYDERABAD-DIVYASHREE/Senior-Associate-Analyst--GL-Accounting_2026-0686",
       "reqId": "2026 - 0686",
       "url": "https://ashland.wd12.myworkdayjobs.com/en-US/AshlandCareers1/job/IN-HYDERABAD-DIVYASHREE/Senior-Associate-Analyst--GL-Accounting_2026-0686",
@@ -722,7 +696,7 @@
       "domain": "pharma / CRO",
       "title": "Associate Director, Global TA Operations Audit & Compliance",
       "location": "IND-Hyderabad",
-      "postedText": "Posted 13 Days Ago",
+      "postedText": "Posted 14 Days Ago",
       "externalPath": "/job/IND-Hyderabad/Associate-Director--Global-TA-Operations-Audit---Compliance_25114962",
       "reqId": "25114962",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/IND-Hyderabad/Associate-Director--Global-TA-Operations-Audit---Compliance_25114962",
@@ -754,41 +728,6 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-05T09:40:42.871Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Syneos",
-      "domain": "pharma / CRO",
-      "title": "CRA SSU with at least 2 years of regulatory experience - Sponsor dedicated - Argentina Client Based",
-      "location": "ARG-Remote",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/ARG-Remote/CRA-SSU-with-at-least-2-years-of-regulatory-experience---Sponsor-dedicated---Argentina-Client-Based_25105638",
-      "reqId": "25105638",
-      "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/ARG-Remote/CRA-SSU-with-at-least-2-years-of-regulatory-experience---Sponsor-dedicated---Argentina-Client-Based_25105638",
-      "applyUrl": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/ARG-Remote/CRA-SSU-with-at-least-2-years-of-regulatory-experience---Sponsor-dedicated---Argentina-Client-Based_25105638",
-      "description": "CRA SSU with at least 2 years of regulatory experience - Sponsor dedicated - Argentina Client Based \n Syneos Health® is a leading fully integrated biopharmaceutical solutions organization built to accelerate customer success. We translate unique clinical, medical affairs and commercial insights into outcomes to address modern market realities.  \n Our Clinical Development model brings the customer and the patient to the center of everything that we do. We are continuously looking for ways to simplify and streamline our work to not only make Syneos Health easier to work with, but to make us easier to work for.\n \n Whether you join us in a Functional Service Provider partnership or a Full-Service environment, you’ll collaborate with passionate problem solvers, innovating as a team to help our customers achieve their goals. We are agile and driven to accelerate the delivery of therapies, because we are passionate to change lives.\n \n Discover what our 29,000 employees, across 110 countries already know: \n \n WORK HERE MATTERS EVERYWHERE \n \n Why Syneos Health\n We are passionate about developing our people, through career development and progression; supportive and engaged line management; technical and therapeutic area training; peer recognition and total rewards program.\n We are committed to our Total Self culture – where you can authentically be yourself. Our Total Self culture is what unites us globally, and we are dedicated to taking care of our people. \n We are continuously building the company we all want to work for and our customers want to work with. Why? Because when we bring together diversity of thoughts, backgrounds, cultures, and perspectives – we’re able to create a place where everyone feels like they belong. \n \n Job Responsibilities \n \n • General – Responsible for providing quality on deliverables at the country level and follows project requirements and applicable country rules, with oversight from the SSU Country Manager. • Works within the forecasted submission/approval timelines and ensures they are complied with and tracks milestone progress in agreed upon SSU tracking system in real time; if forecasted timelines are not reached provides clear rationale for delays, assists with contingency plan to mitigate impact, and escalates the issue as soon as identified. • Monitors basic financial aspects of the project and the number of hours/tasks available per contract; escalates discrepancies in a timely fashion. • Reviews and complies with Standard Operating Procedures (SOPs) and Work Instructions (WIs) in a timely manner, keeps training records updated accordingly and ensures timesheet compliance. • Ensure all relevant documents are submitted to the Trial Master File (TMF) as per Company SOP/Sponsor requirements. • Responsible for one or more of the following functions at the country level: Local Submissions Specialist - Follows the project direction provided by the designated country start-up advisor (CSA) and SAM. May serve as a point of contact for the SAM/PM (or designee) during start-up on allocated projects. Compiles and/or reviews essential document packages for site activation and may also be involved in essential document collection from site.\n Prepares and submits Central EC Applications, Local EC Applications, RA Applications, and other local regulatory authorities or hospital approval submissions as required and under supervision. Prepares ongoing submissions, amendments, and periodic notifications required by central and local EC and RA, and other local regulatory authorities as needed within the country; includes safety notifications as required by local rules, with oversight from the SSU Country Manager.\n May act as liaison and facilitator between investigational sites and functional leads for related tasks and/or issues. Oversee site activation end to end process at country/ site level.\n Local Site ID and Feasibility Support – Provides support with site selection lead and PM/SAM to ensure that the appropriate sites are selected for individual studies based on the requirements of the clinical trial.\n May be asked to perform: Local Investigator Contract and Budget Negotiator – Supports the SAM to agree on country template contract and budget. Assists in producing site-specific contracts from country template. Under supervision assist in negotiations of budget and contract with site and via Site Contracts Service Centre and SAM lead with Sponsor until resolution of issues and contract execution. Assists with quality control and arranges execution of CTAs as well as archival of documents into repositories and capture of metadata.\n \n \n \n Get to know Syneos Health \n Over the past 5 years, we have worked with 94% of all Novel FDA Approved Drugs, 95% of EMA Authorized Products and over 200 Studies across 73,000 Sites and 675,000 Trial patients.\n \n No matter what your role is, you’ll take the initiative and challenge the status quo with us in a highly competitive and ever-changing environment. Learn more about Syneos Health.\n \n http://www.syneoshealth.com \n \n Additional Information \n Tasks, duties, and responsibilities as listed in this job description are not exhaustive.  The Company, at its sole discretion and with no prior notice, may assign other tasks, duties, and job responsibilities. Equivalent experience, skills, and/or education will also be considered so qualifications of incumbents may differ from those listed in the Job Description.  The Company, at its sole discretion, will determine what constitutes as equivalent to the qualifications described above.   Further, nothing contained herein should be construed to create an employment contract.  Occasionally, required skills/experiences for jobs are expressed in brief terms.  Any language contained herein is intended to fully comply with all obligations imposed by the legislation of each country in which it operates, including the implementation of the EU Equality Directive, in relation to the recruitment and employment of its employees.  The Company is committed to compliance with the Americans with Disabilities Act, including the provision of reasonable accommodations, when appropriate, to assist employees or applicants to perform the essential functions of the job.",
-      "skills": [
-        "FDA",
-        "EMA",
-        "compliance"
-      ],
-      "experience": "2+ yrs",
-      "salary": {
-        "display": "Expected ₹8–14 LPA",
-        "minLPA": 8,
-        "maxLPA": 14,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 77,
-      "tier": "below",
-      "reasons": [
-        "title match",
-        "domain fit",
-        "remote"
-      ],
-      "isNew": false,
-      "firstSeen": "2026-12-05T09:40:42.863Z"
     },
     {
       "source": "Workday",
@@ -911,7 +850,7 @@
       "domain": "pharma / CRO",
       "title": "SSU & Regulatory Coordinator (Contract Management Assistant) – Italian, Czech or Hungarian Language",
       "location": "SRB-Remote",
-      "postedText": "Posted 27 Days Ago",
+      "postedText": "Posted 28 Days Ago",
       "externalPath": "/job/SRB-Remote/SSU---Regulatory-Coordinator--Contract-Management-Assistant----Italian--Czech-or-Hungarian-Language_25114430",
       "reqId": "25114430",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/SRB-Remote/SSU---Regulatory-Coordinator--Contract-Management-Assistant----Italian--Czech-or-Hungarian-Language_25114430",
@@ -979,135 +918,11 @@
     },
     {
       "source": "Workday",
-      "company": "Dow",
-      "domain": "chemical",
-      "title": "EHS&S Digital Solution Specialist",
-      "location": "Navi Mumbai (IND)",
-      "postedText": "Posted 7 Days Ago",
-      "externalPath": "/job/Navi-Mumbai-IND/EHS-S-Data-Engineer--Senior-IT-Analyst-_R2068094",
-      "reqId": "R2068094",
-      "url": "https://dow.wd1.myworkdayjobs.com/en-US/ExternalCareers/job/Navi-Mumbai-IND/EHS-S-Data-Engineer--Senior-IT-Analyst-_R2068094",
-      "applyUrl": "https://dow.wd1.myworkdayjobs.com/en-US/ExternalCareers/job/Navi-Mumbai-IND/EHS-S-Data-Engineer--Senior-IT-Analyst-_R2068094",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 74,
-      "tier": "below",
-      "reasons": [
-        "title match",
-        "domain fit",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-07T12:12:27.882Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Ecolab",
-      "domain": "specialty chemical / water & hygiene",
-      "title": "Data Analyst",
-      "location": "IND - Karnataka - Bangalore - EDC",
-      "postedText": "Posted 18 Days Ago",
-      "externalPath": "/job/IND---Karnataka---Bangalore---EDC/Data-Analyst_R00309206",
-      "reqId": "R00309206",
-      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Data-Analyst_R00309206",
-      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Data-Analyst_R00309206",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 74,
-      "tier": "below",
-      "reasons": [
-        "title match",
-        "domain fit",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-07T12:12:27.886Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Ecolab",
-      "domain": "specialty chemical / water & hygiene",
-      "title": "Data Analyst",
-      "location": "IND - Karnataka - Bangalore - EDC",
-      "postedText": "Posted 18 Days Ago",
-      "externalPath": "/job/IND---Karnataka---Bangalore---EDC/Data-Analyst_R00309205",
-      "reqId": "R00309205",
-      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Data-Analyst_R00309205",
-      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Data-Analyst_R00309205",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 74,
-      "tier": "below",
-      "reasons": [
-        "title match",
-        "domain fit",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-07T12:12:27.886Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Ecolab",
-      "domain": "specialty chemical / water & hygiene",
-      "title": "Data Analyst",
-      "location": "IND - Maharashtra - Pune",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/IND---Maharashtra---Pune/Data-Analyst_R00298886",
-      "reqId": "R00298886",
-      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Maharashtra---Pune/Data-Analyst_R00298886",
-      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Maharashtra---Pune/Data-Analyst_R00298886",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 74,
-      "tier": "below",
-      "reasons": [
-        "title match",
-        "domain fit",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-07T12:12:27.886Z"
-    },
-    {
-      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Country Regulatory Specialist",
       "location": "",
-      "postedText": "Posted 3 Days Ago",
+      "postedText": "Posted 4 Days Ago",
       "externalPath": "/job/Country-Regulatory-Specialist_25114615",
       "reqId": "25114615",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/Country-Regulatory-Specialist_25114615",
@@ -1179,42 +994,6 @@
     },
     {
       "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Senior Specialist - Ingredient Compliance",
-      "location": "Mumbai, India",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
-      "reqId": "R22376",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
-      "description": "Job Summary \nLooking for a role that challenges you while making an impact on products people use every day? \n \n IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products.\n Taste: Crafting unique, technology-enabled flavor designs that define the identity of food and beverage brands, shape trends in flavor building and fuel market success.\n The role is based in Mumbai, India (Remote role). Be part of a motivated, passionate, and open-minded team where together we can achieve greatness and make a real impact. Your potential is our inspiration.\n Where You’ll Make a Difference \n Perform regulatory compliance reviews of raw materials used in flavor industry.\n Determine the approval status of raw materials based on review of vendor documentation, current company practices, and knowledge of the regulations.\n Collaborate with R&D, Creative, Quality Assurance, Production and cross-functional teams to address and resolve regulatory issues/tasks.\n Maintain and update regulatory databases to ensure data accuracy, consistency, and compliance.\n Review and interpret global regulations to allow for proper implementation within the company.\n Support regulatory initiatives and projects as needed.\n Collaborate closely with R&D teams to accurately assess, document, and maintain the regulatory status of newly developed reactions, ingredients, and formulations.\n What Makes You the Right Fit \n Master’s or Bachelor’s degree in Chemistry or any other relevant discipline. \n Minimum 3-5 years of experience in Regulatory Compliance preferably within the flavors, food or chemical industry.\n Good Knowledge in legal and safety aspects of flavors.\n Ability to work with defined timelines, priorities and meet demanding deadlines.\n Perform responsibilities with a positive attitude and an ability to work autonomously.\n Strong interpersonal, communication and networking skills.\n Multi-tasker who can manage different priorities while maintaining a high level of service.\n How Would You Stand Out? \n Strong knowledge of global food / flavor regulation.\n Skilled at project management.\n Ability to solve problems and think creatively.\n Why Choose Us? \n Multinational and supporting environment \n Health insurance \n Training opportunities \n Learning and development programs \n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
-      "skills": [
-        "compliance",
-        "quality assurance",
-        "documentation"
-      ],
-      "experience": "3–5 yrs",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 73,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-07T12:12:27.887Z"
-    },
-    {
-      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Sr Technical Analyst ( Go-To-Market and AI Technologies) (Salesforce/Azure)",
@@ -1251,15 +1030,15 @@
     },
     {
       "source": "Workday",
-      "company": "Ecolab",
-      "domain": "specialty chemical / water & hygiene",
-      "title": "BI Lab Manager",
-      "location": "IND - Maharashtra - Pune",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/IND---Maharashtra---Pune/BI-Lab-Manager_R00302157",
-      "reqId": "R00302157",
-      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Maharashtra---Pune/BI-Lab-Manager_R00302157",
-      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Maharashtra---Pune/BI-Lab-Manager_R00302157",
+      "company": "GSK",
+      "domain": "pharma",
+      "title": "Senior Analyst / Lead / Senior Lead – Planning & Forecasting Analyst",
+      "location": "India - Karnataka - Bengaluru",
+      "postedText": "Posted Today",
+      "externalPath": "/job/India---Karnataka---Bengaluru/Senior-Analyst---Lead---Senior-Lead---Planning---Forecasting-Analyst_452125",
+      "reqId": "452125",
+      "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/India---Karnataka---Bengaluru/Senior-Analyst---Lead---Senior-Lead---Planning---Forecasting-Analyst_452125",
+      "applyUrl": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/India---Karnataka---Bengaluru/Senior-Analyst---Lead---Senior-Lead---Planning---Forecasting-Analyst_452125",
       "description": null,
       "skills": [],
       "experience": "—",
@@ -1279,167 +1058,7 @@
         "≥15 LPA"
       ],
       "isNew": true,
-      "firstSeen": "2026-12-07T12:12:27.887Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Ecolab",
-      "domain": "specialty chemical / water & hygiene",
-      "title": "Lead Business Process Analyst",
-      "location": "IND - Karnataka - Bangalore - EDC",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/IND---Karnataka---Bangalore---EDC/Lead-Business-Process-Analyst_R00305100-1",
-      "reqId": "R00305100",
-      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Lead-Business-Process-Analyst_R00305100-1",
-      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Lead-Business-Process-Analyst_R00305100-1",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹20–38 LPA",
-        "minLPA": 20,
-        "maxLPA": 38,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 67,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-07T12:12:27.886Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Ecolab",
-      "domain": "specialty chemical / water & hygiene",
-      "title": "Principal Business Process Analyst-ServiceNow",
-      "location": "IND - Karnataka - Bangalore - EDC",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/IND---Karnataka---Bangalore---EDC/Principal-Business-Process-Analyst-ServiceNow_R00303765",
-      "reqId": "R00303765",
-      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Principal-Business-Process-Analyst-ServiceNow_R00303765",
-      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Principal-Business-Process-Analyst-ServiceNow_R00303765",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹20–38 LPA",
-        "minLPA": 20,
-        "maxLPA": 38,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 67,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-07T12:12:27.886Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Ecolab",
-      "domain": "specialty chemical / water & hygiene",
-      "title": "Senior Process Analyst",
-      "location": "IND - Karnataka - Bangalore - EDC",
-      "postedText": "Posted 4 Days Ago",
-      "externalPath": "/job/IND---Karnataka---Bangalore---EDC/Senior-Process-Analyst_R00311658",
-      "reqId": "R00311658",
-      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Senior-Process-Analyst_R00311658",
-      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Senior-Process-Analyst_R00311658",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 67,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-07T12:12:27.886Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Ecolab",
-      "domain": "specialty chemical / water & hygiene",
-      "title": "ServiceNow Lead IT QA Analyst",
-      "location": "IND - Karnataka - Bangalore - EDC",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/IND---Karnataka---Bangalore---EDC/ServiceNow-Lead-IT-QA-Analyst_R00305101",
-      "reqId": "R00305101",
-      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/ServiceNow-Lead-IT-QA-Analyst_R00305101",
-      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/ServiceNow-Lead-IT-QA-Analyst_R00305101",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹20–38 LPA",
-        "minLPA": 20,
-        "maxLPA": 38,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 67,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-07T12:12:27.886Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Ecolab",
-      "domain": "specialty chemical / water & hygiene",
-      "title": "ServiceNow Senior IT QA Analyst",
-      "location": "IND - Karnataka - Bangalore - EDC",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/IND---Karnataka---Bangalore---EDC/ServiceNow-Senior-IT-QA-Analyst_R00305102",
-      "reqId": "R00305102",
-      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/ServiceNow-Senior-IT-QA-Analyst_R00305102",
-      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/ServiceNow-Senior-IT-QA-Analyst_R00305102",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 67,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-07T12:12:27.886Z"
+      "firstSeen": "2026-12-08T12:16:44.647Z"
     },
     {
       "source": "Workday",
@@ -1480,11 +1099,43 @@
     },
     {
       "source": "Workday",
+      "company": "Parexel",
+      "domain": "pharma / CRO",
+      "title": "Senior Market Development Analyst (Inside Sales Representative)",
+      "location": "United Kingdom-Sheffield-Remote",
+      "postedText": "Posted 4 Days Ago",
+      "externalPath": "/job/United-Kingdom-Sheffield-Remote/Senior-Market-Development-Analyst_R0000046386",
+      "reqId": "R0000046386",
+      "url": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-Kingdom-Sheffield-Remote/Senior-Market-Development-Analyst_R0000046386",
+      "applyUrl": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-Kingdom-Sheffield-Remote/Senior-Market-Development-Analyst_R0000046386",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 64,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "remote",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-08T12:16:44.629Z"
+    },
+    {
+      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Financial Analyst",
       "location": "IND-Gurugram",
-      "postedText": "Posted 6 Days Ago",
+      "postedText": "Posted 7 Days Ago",
       "externalPath": "/job/IND-Gurugram/Financial-Analyst_25110977",
       "reqId": "25110977",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/IND-Gurugram/Financial-Analyst_25110977",
@@ -1592,7 +1243,7 @@
       "domain": "pharma / CRO",
       "title": "Project Financial Analyst II",
       "location": "USA-WA-Remote",
-      "postedText": "Posted 24 Days Ago",
+      "postedText": "Posted 25 Days Ago",
       "externalPath": "/job/USA-WA-Remote/Project-Financial-Analyst-II_25112696",
       "reqId": "25112696",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/USA-WA-Remote/Project-Financial-Analyst-II_25112696",
@@ -1624,15 +1275,15 @@
     },
     {
       "source": "Workday",
-      "company": "Ecolab",
-      "domain": "specialty chemical / water & hygiene",
-      "title": "Business process Analyst-ServiceNow",
-      "location": "IND - Karnataka - Bangalore - EDC",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/IND---Karnataka---Bangalore---EDC/Business-process-Analyst-ServiceNow_R00303769",
-      "reqId": "R00303769",
-      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Business-process-Analyst-ServiceNow_R00303769",
-      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Business-process-Analyst-ServiceNow_R00303769",
+      "company": "Corteva",
+      "domain": "agriscience / crop chemical",
+      "title": "Data Transformation Analyst",
+      "location": "Hyderabad, Telangana, India",
+      "postedText": "Posted Today",
+      "externalPath": "/job/Hyderabad-Telangana-India/Data-Transformation-Analyst_248442W",
+      "reqId": "248442W",
+      "url": "https://corteva.wd5.myworkdayjobs.com/en-US/Corteva/job/Hyderabad-Telangana-India/Data-Transformation-Analyst_248442W",
+      "applyUrl": "https://corteva.wd5.myworkdayjobs.com/en-US/Corteva/job/Hyderabad-Telangana-India/Data-Transformation-Analyst_248442W",
       "description": null,
       "skills": [],
       "experience": "—",
@@ -1651,19 +1302,19 @@
         "India"
       ],
       "isNew": true,
-      "firstSeen": "2026-12-07T12:12:27.886Z"
+      "firstSeen": "2026-12-08T12:16:44.626Z"
     },
     {
       "source": "Workday",
-      "company": "Ecolab",
-      "domain": "specialty chemical / water & hygiene",
-      "title": "Intercompany Accounting Analyst",
-      "location": "IND - Maharashtra - Pune",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/IND---Maharashtra---Pune/Intercompany-Accounting-Analyst_R00299211",
-      "reqId": "R00299211",
-      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Maharashtra---Pune/Intercompany-Accounting-Analyst_R00299211",
-      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Maharashtra---Pune/Intercompany-Accounting-Analyst_R00299211",
+      "company": "Parexel",
+      "domain": "pharma / CRO",
+      "title": "Investigator Financial Analyst II",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 18 Days Ago",
+      "externalPath": "/job/India---Hyderabad/Investigator-Financial-Analyst-II_R0000047065",
+      "reqId": "R0000047065",
+      "url": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/India---Hyderabad/Investigator-Financial-Analyst-II_R0000047065",
+      "applyUrl": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/India---Hyderabad/Investigator-Financial-Analyst-II_R0000047065",
       "description": null,
       "skills": [],
       "experience": "—",
@@ -1682,84 +1333,22 @@
         "India"
       ],
       "isNew": true,
-      "firstSeen": "2026-12-07T12:12:27.887Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Ecolab",
-      "domain": "specialty chemical / water & hygiene",
-      "title": "Product Support Analyst",
-      "location": "IND - Maharashtra - Pune",
-      "postedText": "Posted 3 Days Ago",
-      "externalPath": "/job/IND---Maharashtra---Pune/Product-Support-Analyst_R00305718-1",
-      "reqId": "R00305718",
-      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Maharashtra---Pune/Product-Support-Analyst_R00305718-1",
-      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Maharashtra---Pune/Product-Support-Analyst_R00305718-1",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 56,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-07T12:12:27.886Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Ecolab",
-      "domain": "specialty chemical / water & hygiene",
-      "title": "Representative, Procurement PMO Analytics Governance",
-      "location": "IND - Maharashtra - Pune",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/IND---Maharashtra---Pune/Representative--Procurement-PMO-Analytics-Governance_R00307971",
-      "reqId": "R00307971",
-      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Maharashtra---Pune/Representative--Procurement-PMO-Analytics-Governance_R00307971",
-      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Maharashtra---Pune/Representative--Procurement-PMO-Analytics-Governance_R00307971",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹8–14 LPA",
-        "minLPA": 8,
-        "maxLPA": 14,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 56,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-07T12:12:27.886Z"
+      "firstSeen": "2026-12-08T12:16:44.629Z"
     },
     {
       "source": "Workday",
       "company": "IFF",
       "domain": "flavors / fragrances / ingredients",
-      "title": "Senior Analyst - Statutory Audit",
-      "location": "Hyderabad GBS, India",
+      "title": "Senior Specialist - Ingredient Compliance",
+      "location": "Mumbai, India",
       "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Senior-Analyst--Accounting_R22323",
-      "reqId": "R22323",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst--Accounting_R22323",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst--Accounting_R22323",
+      "externalPath": "/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
+      "reqId": "R22376",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
       "description": null,
       "skills": [
-        "audit"
+        "compliance"
       ],
       "experience": "—",
       "salary": {
@@ -1776,55 +1365,20 @@
         "India",
         "≥15 LPA"
       ],
-      "isNew": true,
-      "firstSeen": "2026-12-07T12:12:27.888Z"
+      "isNew": false,
+      "firstSeen": "2026-12-07T12:12:27.887Z"
     },
     {
       "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Analyst",
-      "location": "Hyderabad GBS, India",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Analyst_R12063",
-      "reqId": "R12063",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst_R12063",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst_R12063",
-      "description": "Job Summary \nAre you passionate about service excellence? Would you love to work for a global organization that is doing more good for people and planet? \n \n IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products.\n \n Global Business Services: Delivering streamlined, scalable support—enhancing efficiency, compliance and service excellence across the company.\n \n The role is based in Hyderabad, India(hybrid role). Be part of a creative, solution-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration.\n \n Where You’ll Make a Difference \n Perform daily GR-IR account reconciliations using SAP and Blackline, ensuring timely resolution of open items.\n Monitor GR-IR balances, review aged items, and collaborate with Procurement, Accounts Payable, and Receiving teams to resolve mismatches.\n Prepare and maintain reconciliation documentation for audits, ensuring compliance with internal controls and accounting standards.\n Support internal and external audits by providing reports, explanations, and acting as the focal point for auditor communications.\n Review account reconciliations in Blackline, analyze trends, complete fluctuation analysis, and manage process metrics for transparency.\n Organize monthly briefings with GPOs, implement policy updates, and participate in process improvement initiatives to enhance efficiency.\n Identify and escalate reconciliation issues, perform root cause analysis, and assist in implementing corrective actions.\n Act as the focal point for external financial and statutory filings, ensuring compliance with US GAAP, local accounting principles, and legal requirements.\n Propose and implement practical solutions and new ideas to improve work processes, reduce complexity, and drive continuous improvement.\n \n What Makes You the Right Fit \n Qualified Accountant (CA, CMA, CPA, CIMA, ACCA) with a bachelor’s degree in commerce.\n 0–2 years of experience in GL reconciliation with strong technical accounting skills.\n Proficient in Excel (including basic Macros), Blackline, and Microsoft Office Suite (Excel, Word, PowerPoint).\n Working knowledge of US GAAP, IFRS, and sound understanding of SAP FICO.\n Strong analytical ability to summarize processes and information clearly and concisely.\n Excellent communication skills, both verbal and written, with clarity in thought process.\n Ability to share knowledge and collaborate professionally across teams.\n Demonstrates initiative and adaptability to work in a fast-paced environment during peak periods.\n Proactive in proposing ideas and solutions to improve processes and drive efficiency.\n \n How Would You Stand Out? \n Positive attitude with zeal to learn new things and ability to handle heavy or varied workload.\n Strong in accounting and analytical skills.\n Capable to challenge status quo for process improvement.\n \n Why Choose Us? \n Hybrid model(3 days/week).\n Two-way transportation.\n Learning and development programs.\n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
-      "skills": [
-        "compliance",
-        "documentation",
-        "SAP",
-        "Excel"
-      ],
-      "experience": "0–2 yrs",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 49,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-07T12:12:27.888Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Financial Cost Analyst – Corporate Functions (SG&A)",
-      "location": "Hyderabad GBS, India",
-      "postedText": "Posted 18 Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Financial-Cost-Analyst---Corporate-Functions--SG-A-_R23433",
-      "reqId": "R23433",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Financial-Cost-Analyst---Corporate-Functions--SG-A-_R23433",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Financial-Cost-Analyst---Corporate-Functions--SG-A-_R23433",
+      "company": "Parexel",
+      "domain": "pharma / CRO",
+      "title": "Data Surveillance Analyst",
+      "location": "United States - Remote",
+      "postedText": "Posted 6 Days Ago",
+      "externalPath": "/job/United-States---Remote/Data-Surveillance-Analyst_R0000048133",
+      "reqId": "R0000048133",
+      "url": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/Data-Surveillance-Analyst_R0000048133",
+      "applyUrl": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/Data-Surveillance-Analyst_R0000048133",
       "description": null,
       "skills": [],
       "experience": "—",
@@ -1835,26 +1389,27 @@
         "actual": false,
         "note": "estimated from seniority + India market"
       },
-      "score": 41,
+      "score": 53,
       "tier": "below",
       "reasons": [
         "partial title match",
-        "India"
+        "domain fit",
+        "remote"
       ],
       "isNew": true,
-      "firstSeen": "2026-12-07T12:12:27.888Z"
+      "firstSeen": "2026-12-08T12:16:44.629Z"
     },
     {
       "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Governance Analyst - Procurement",
-      "location": "Hyderabad GBS, India",
-      "postedText": "Posted 3 Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Governance-Analyst---Procurement_R22011-1",
-      "reqId": "R22011",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Governance-Analyst---Procurement_R22011-1",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Governance-Analyst---Procurement_R22011-1",
+      "company": "Parexel",
+      "domain": "pharma / CRO",
+      "title": "Market Development Analyst (Inside Sales)",
+      "location": "United States-North Carolina-Remote",
+      "postedText": "Posted Yesterday",
+      "externalPath": "/job/United-States-North-Carolina-Remote/Market-Development-Analyst--Inside-Sales-_R0000048561",
+      "reqId": "R0000048561",
+      "url": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States-North-Carolina-Remote/Market-Development-Analyst--Inside-Sales-_R0000048561",
+      "applyUrl": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States-North-Carolina-Remote/Market-Development-Analyst--Inside-Sales-_R0000048561",
       "description": null,
       "skills": [],
       "experience": "—",
@@ -1865,14 +1420,15 @@
         "actual": false,
         "note": "estimated from seniority + India market"
       },
-      "score": 41,
+      "score": 53,
       "tier": "below",
       "reasons": [
         "partial title match",
-        "India"
+        "domain fit",
+        "remote"
       ],
       "isNew": true,
-      "firstSeen": "2026-12-07T12:12:27.888Z"
+      "firstSeen": "2026-12-08T12:16:44.629Z"
     }
   ]
 }
