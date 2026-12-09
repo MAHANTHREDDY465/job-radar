@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-09T13:26:09.004Z",
+  "generatedAt": "2026-12-09T15:35:02.443Z",
   "profile": "Regulatory Analyst — chemical / pharma",
   "resumeLoaded": false,
   "candidate": null,
   "counts": {
-    "total": 32,
-    "goal": 23,
+    "total": 29,
+    "goal": 19,
     "target": 0,
-    "below": 9,
+    "below": 10,
     "overseas": 0,
-    "new": 5,
+    "new": 1,
     "strong": 0,
     "stretch": 0,
     "reach": 0
@@ -134,7 +134,7 @@
         "remote",
         "≥15 LPA"
       ],
-      "isNew": true,
+      "isNew": false,
       "firstSeen": "2026-12-09T13:26:08.981Z"
     },
     {
@@ -210,7 +210,7 @@
         "remote",
         "≥15 LPA"
       ],
-      "isNew": true,
+      "isNew": false,
       "firstSeen": "2026-12-09T13:26:08.977Z"
     },
     {
@@ -290,7 +290,7 @@
         "remote",
         "≥15 LPA"
       ],
-      "isNew": true,
+      "isNew": false,
       "firstSeen": "2026-12-09T13:26:08.978Z"
     },
     {
@@ -371,72 +371,6 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-03T01:07:00.215Z"
-    },
-    {
-      "source": "Workday",
-      "company": "GSK",
-      "domain": "pharma",
-      "title": "Senior Analyst/Lead/Senior Lead -Quality Regulatory Intelligence",
-      "location": "Bengaluru Luxor North Tower",
-      "postedText": "Posted Today",
-      "externalPath": "/job/Bengaluru-Luxor-North-Tower/Senior-Analyst-Lead-Senior-Lead--Quality-Regulatory-Intelligence_452742",
-      "reqId": "452742",
-      "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Senior-Analyst-Lead-Senior-Lead--Quality-Regulatory-Intelligence_452742",
-      "applyUrl": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Senior-Analyst-Lead-Senior-Lead--Quality-Regulatory-Intelligence_452742",
-      "description": null,
-      "skills": [
-        "regulatory intelligence"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹20–38 LPA",
-        "minLPA": 20,
-        "maxLPA": 38,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 87,
-      "tier": "goal",
-      "reasons": [
-        "title match",
-        "domain fit",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-09T13:26:08.991Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IQVIA",
-      "domain": "pharma / CRO",
-      "title": "Site Environmental Health and Safety (EHS) Manager",
-      "location": "Indianapolis, Indiana, United States of America",
-      "postedText": "Posted 8 Days Ago",
-      "externalPath": "/job/Indianapolis-Indiana-United-States-of-America/Site-Environmental-Health-and-Safety--EHS--Manager_R1576725-1",
-      "reqId": "R1576725",
-      "url": "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Indianapolis-Indiana-United-States-of-America/Site-Environmental-Health-and-Safety--EHS--Manager_R1576725-1",
-      "applyUrl": "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Indianapolis-Indiana-United-States-of-America/Site-Environmental-Health-and-Safety--EHS--Manager_R1576725-1",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹20–38 LPA",
-        "minLPA": 20,
-        "maxLPA": 38,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 85,
-      "tier": "goal",
-      "reasons": [
-        "title match",
-        "domain fit",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-09T13:26:08.977Z"
     },
     {
       "source": "Workday",
@@ -933,45 +867,6 @@
       "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
-      "title": "Grant Analyst II/Sr Site Grant Analyst",
-      "location": "USA-Remote",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/USA-Remote/Grant-Analyst-II-Sr-Site-Grant-Analyst_25114354",
-      "reqId": "25114354",
-      "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/USA-Remote/Grant-Analyst-II-Sr-Site-Grant-Analyst_25114354",
-      "applyUrl": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/USA-Remote/Grant-Analyst-II-Sr-Site-Grant-Analyst_25114354",
-      "description": "Grant Analyst II/Sr Site Grant Analyst \n Syneos Health® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development and commercialization continuum, helping them navigate complexity, anticipate change and accelerate progress.   Our Clinical Solutions team members act with a drug development mindset, applying their years of experience and deep expertise to truly understand customer needs and represent those in the solutions we shape.   Whether you join us in a Functional Service Provider partnership or a Full-Service environment, you’ll collaborate with passionate problem solvers, innovating as a team to help our customers achieve their goals. We are agile and driven to deliver – for one another, our customers, and, most importantly, for those in need.   Discover what your 25,000 future colleagues already know:   Why Syneos Health • We are passionate about developing our people, through career development and progression; supportive and engaged line management; technical and therapeutic area training; peer recognition and total rewards program. • We are committed to building an inclusive culture – where you can authentically be yourself. Central to this is our purpose – Driven to Deliver – which captures the passion of our colleagues to show up each day and shape solutions that have the ability to dramatically impact someone’s life.  • We are continuously building the company we all want to work for and our customers want to work with. Why? Because we know that when we bring together smart colleagues from across the world, we can shape the future of healthcare, driving impact for customers and defining the pace of patient progress. \n \n Job Responsibilities \n \n Key responsibilities and day-to-day activities \n   \n - Establishes, maintains and updates training material for investigator budget team and site contract negotiators.\n - Serves as subject matter expert equipped to help resolve global site budgeting issues, and escalation point for internal customers to seek assistance.\n - Proposes site budgeting solutions to issues that may arise during a project or contract/budget life cycle to enhance negotiation strategy and ensure deliverables are met.\n - Establishes project strategies around investigator budget template development and/or budget negotiation parameters to reflect specifications, communications and required processes. Initiates and introduces creative ideas and solutions.\n - Develops detailed investigator grant budget estimates and country budget templates according to - protocol specifications through currently available software package/resources.\n - Updates detailed investigator grant budget estimates and country budget templates according to protocol amendment specifications through currently available software package/resources.\n - Works closely with internal stakeholders to draft and harmonize investigator budget templates, investigator budget parameters and payment terms within clients processes.\n - Ensures investigator budget templates are drafted and updated taking into consideration fair market value and key operational aspects indicated in the relevant operational documents (e.g. protocol, Integrated Site Activation and Maintenance Plan, etc.).\n - Establishes strong working relationships and collaboration with study teams to ensure site budget templates fit into the global strategy set for the program.\n - Validates investigator grant budget estimates against available internal and external benchmarking data. - Identifies possible investigator budget or process operational risk and proactively works to provide solutions.\n - Escalates deviations to senior management and is equipped to resolve issues with Quality Assurance.\n - Creates and maintains document status reports, and updates department tools/systems and team members on a regular basis; ensures appropriate documentation is maintained.\n Must-have qualifications \n • BS degree in life sciences, a health related field, or equivalent combination of education and experience. Strong experience in a CRO/pharmaceutical industry and related clinical trial expertise (Study Coordinator, CRA, Pharmacy, Nursing, Healthcare Administration) or site start-up experience. • Minimum of three (3) to five (5) years of progressive investigator budgeting experience. • Thorough knowledge of applicable regulations, drug development and clinical project management procedures. • Strong presentation, documentation and interpersonal skills. Proficient in MS Office (Word, Excel and PowerPoint), MS Project, outlook and Internet. • Ability to handle multiple tasks to meet deadlines, delivering high quality work in a dynamic environment. • Above-average attention to detail, effective oral/written communication skills along with the ability to work independently to meet deadlines. • Strong leadership skills; ability to teach/mentor team members. • Strong background in issue resolution, meeting customer deliverables and driving best practices at organization or customer portfolio level.\n • Advanced knowledge of Grantplan or comparable benchmarking software\n • Strong ability to read and interpret clinical trial protocols for the purposes of identifying expenses that will be incurred by site participation on the study.\n • Knowledge of Good Clinical Practice (GCPs) as relates to clinical trial management required\n • Good understanding of Fair Market Value principles\n \n At  Syneos Health, we believe in providing an environment and culture in which Our People can thrive, develop and advance. We reward and recognize our people by providing valuable benefits and a quality-of-life balance. The benefits for this position may include a company car or car allowance, Health benefits to include Medical, Dental and Vision, Company match 401k, eligibility to participate in Employee Stock Purchase Plan, Eligibility to earn commissions/bonus based on company and individual performance, and flexible paid time off (PTO) and sick time.  Because certain states and municipalities have regulated paid sick time requirements, eligibility for paid sick time may vary depending on where you work. Syneos complies with all applicable federal, state, and municipal paid sick time requirements.\n \n Salary Range:\n$56,400.00 - $115,100.00 \n The base salary range represents the anticipated low and high of the Syneos Health range for this position. Actual salary will vary based on various factors such as the candidate’s qualifications, skills, competencies, and proficiency for the role. \n \n \n Get to know Syneos Health \n Over the past 5 years, we have worked with 94% of all Novel FDA Approved Drugs, 95% of EMA Authorized Products and over 200 Studies across 73,000 Sites and 675,000 Trial patients.\n \n No matter what your role is, you’ll take the initiative and challenge the status quo with us in a highly competitive and ever-changing environment. Learn more about Syneos Health.\n \n http://www.syneoshealth.com \n \n Additional Information \n Tasks, duties, and responsibilities as listed in this job description are not exhaustive.  The Company, at its sole discretion and with no prior notice, may assign other tasks, duties, and job responsibilities. Equivalent experience, skills, and/or education will also be considered so qualifications of incumbents may differ from those listed in the Job Description.  The Company, at its sole discretion, will determine what constitutes as equivalent to the qualifications described above.   Further, nothing contained herein should be construed to create an employment contract.  Occasionally, required skills/experiences for jobs are expressed in brief terms.  Any language contained herein is intended to fully comply with all obligations imposed by the legislation of each country in which it operates, including the implementation of the EU Equality Directive, in relation to the recruitment and employment of its employees.  The Company is committed to compliance with the Americans with Disabilities Act, including the provision of reasonable accommodations, when appropriate, to assist employees or applicants to perform the essential functions of the job.",
-      "skills": [
-        "FDA",
-        "EMA",
-        "compliance",
-        "quality assurance",
-        "documentation",
-        "Excel"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 74,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "remote",
-        "≥15 LPA"
-      ],
-      "isNew": false,
-      "firstSeen": "2026-12-04T03:37:12.564Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Syneos",
-      "domain": "pharma / CRO",
       "title": "Sr Technical Analyst ( Go-To-Market and AI Technologies) (Salesforce/Azure)",
       "location": "IND-Hyderabad-Hybrid",
       "postedText": "Posted 30+ Days Ago",
@@ -1003,38 +898,6 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-03T01:07:00.215Z"
-    },
-    {
-      "source": "Workday",
-      "company": "GSK",
-      "domain": "pharma",
-      "title": "Senior Analyst/Lead/Senior Lead Quality Batch Release -GCC",
-      "location": "Bengaluru Luxor North Tower",
-      "postedText": "Posted Today",
-      "externalPath": "/job/Bengaluru-Luxor-North-Tower/Senior-Analyst-GCC-Quality_452608",
-      "reqId": "452608",
-      "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Senior-Analyst-GCC-Quality_452608",
-      "applyUrl": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Senior-Analyst-GCC-Quality_452608",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹20–38 LPA",
-        "minLPA": 20,
-        "maxLPA": 38,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 67,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": false,
-      "firstSeen": "2026-12-08T13:44:39.995Z"
     },
     {
       "source": "Workday",
@@ -1216,6 +1079,37 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-04T03:37:12.564Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Dow",
+      "domain": "chemical",
+      "title": "Information Technology Analyst",
+      "location": "Navi Mumbai (IND)",
+      "postedText": "Posted Today",
+      "externalPath": "/job/Navi-Mumbai-IND/Information-Technology-Analyst_R2068912",
+      "reqId": "R2068912",
+      "url": "https://dow.wd1.myworkdayjobs.com/en-US/ExternalCareers/job/Navi-Mumbai-IND/Information-Technology-Analyst_R2068912",
+      "applyUrl": "https://dow.wd1.myworkdayjobs.com/en-US/ExternalCareers/job/Navi-Mumbai-IND/Information-Technology-Analyst_R2068912",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 56,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-09T15:35:02.235Z"
     }
   ]
 }
