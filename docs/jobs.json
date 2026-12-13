@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-13T14:55:00.132Z",
+  "generatedAt": "2026-12-13T16:43:25.012Z",
   "profile": "Regulatory Analyst — chemical / pharma",
   "resumeLoaded": false,
   "candidate": null,
   "counts": {
-    "total": 28,
-    "goal": 19,
+    "total": 33,
+    "goal": 22,
     "target": 0,
-    "below": 9,
+    "below": 11,
     "overseas": 0,
-    "new": 0,
+    "new": 5,
     "strong": 0,
     "stretch": 0,
     "reach": 0
@@ -374,6 +374,38 @@
     },
     {
       "source": "Workday",
+      "company": "Novartis",
+      "domain": "pharma",
+      "title": "Senior Data Analyst",
+      "location": "Hyderabad (Office)",
+      "postedText": "Posted 26 Days Ago",
+      "externalPath": "/job/Hyderabad-Office/Senior-Data-Analyst_REQ-10092508",
+      "reqId": "REQ-10092508",
+      "url": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Hyderabad-Office/Senior-Data-Analyst_REQ-10092508",
+      "applyUrl": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Hyderabad-Office/Senior-Data-Analyst_REQ-10092508",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 85,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-13T16:43:24.975Z"
+    },
+    {
+      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Data Analyst I",
@@ -561,6 +593,37 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-07T12:12:27.893Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Novartis",
+      "domain": "pharma",
+      "title": "Business Analyst, Digital Trust Enterprise",
+      "location": "Hyderabad (Office)",
+      "postedText": "Posted 3 Days Ago",
+      "externalPath": "/job/Hyderabad-Office/Business-Analyst--Digital-Trust-Enterprise_REQ-10093505",
+      "reqId": "REQ-10093505",
+      "url": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Hyderabad-Office/Business-Analyst--Digital-Trust-Enterprise_REQ-10093505",
+      "applyUrl": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Hyderabad-Office/Business-Analyst--Digital-Trust-Enterprise_REQ-10093505",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 79,
+      "tier": "below",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-13T16:43:24.976Z"
     },
     {
       "source": "Workday",
@@ -828,6 +891,37 @@
     },
     {
       "source": "Workday",
+      "company": "Novartis",
+      "domain": "pharma",
+      "title": "Data Analyst, MMF - Insights & Operational Excellence",
+      "location": "Hyderabad (Office)",
+      "postedText": "Posted 9 Days Ago",
+      "externalPath": "/job/Hyderabad-Office/Data-Analyst--MMF---Insights---Operational-Excellence_REQ-10094235",
+      "reqId": "REQ-10094235",
+      "url": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Hyderabad-Office/Data-Analyst--MMF---Insights---Operational-Excellence_REQ-10094235",
+      "applyUrl": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Hyderabad-Office/Data-Analyst--MMF---Insights---Operational-Excellence_REQ-10094235",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 74,
+      "tier": "below",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-13T16:43:24.975Z"
+    },
+    {
+      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Country Regulatory Specialist",
@@ -898,6 +992,70 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-03T01:07:00.215Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Novartis",
+      "domain": "pharma",
+      "title": "Senior Analyst - Forecasting",
+      "location": "Hyderabad (Office)",
+      "postedText": "Posted 26 Days Ago",
+      "externalPath": "/job/Hyderabad-Office/Senior-Analyst---Forecasting_REQ-10077336",
+      "reqId": "REQ-10077336",
+      "url": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Hyderabad-Office/Senior-Analyst---Forecasting_REQ-10077336",
+      "applyUrl": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Hyderabad-Office/Senior-Analyst---Forecasting_REQ-10077336",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 67,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-13T16:43:24.975Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Novartis",
+      "domain": "pharma",
+      "title": "Senior Product Analyst",
+      "location": "Hyderabad (Office)",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Hyderabad-Office/Senior-Product-Analyst_REQ-10087153",
+      "reqId": "REQ-10087153",
+      "url": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Hyderabad-Office/Senior-Product-Analyst_REQ-10087153",
+      "applyUrl": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Hyderabad-Office/Senior-Product-Analyst_REQ-10087153",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 67,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-13T16:43:24.975Z"
     },
     {
       "source": "Workday",
