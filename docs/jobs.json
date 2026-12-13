@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-12T17:24:31.688Z",
+  "generatedAt": "2026-12-13T14:55:00.132Z",
   "profile": "Regulatory Analyst — chemical / pharma",
   "resumeLoaded": false,
   "candidate": null,
   "counts": {
-    "total": 40,
-    "goal": 26,
+    "total": 28,
+    "goal": 19,
     "target": 0,
-    "below": 14,
+    "below": 9,
     "overseas": 0,
-    "new": 6,
+    "new": 0,
     "strong": 0,
     "stretch": 0,
     "reach": 0
@@ -22,7 +22,7 @@
       "domain": "pharma / CRO",
       "title": "Sr Regulatory Associate",
       "location": "IND-Remote",
-      "postedText": "Posted 4 Days Ago",
+      "postedText": "Posted 5 Days Ago",
       "externalPath": "/job/IND-Remote/Regulatory-Consultant_25106907",
       "reqId": "25106907",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/IND-Remote/Regulatory-Consultant_25106907",
@@ -105,7 +105,7 @@
       "domain": "pharma / CRO",
       "title": "CMC Product Lead (Regulatory Consultant in Argentina)",
       "location": "ARG-Remote",
-      "postedText": "Posted 4 Days Ago",
+      "postedText": "Posted 5 Days Ago",
       "externalPath": "/job/ARG-Remote/CMC-Product-Lead--Regulatory-Consultant-in-Argentina-_25114941-1",
       "reqId": "25114941",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/ARG-Remote/CMC-Product-Lead--Regulatory-Consultant-in-Argentina-_25114941-1",
@@ -181,7 +181,7 @@
       "domain": "pharma / CRO",
       "title": "RA Regulatory Lead (Regulatory Consultant in Argentina)",
       "location": "ARG-Remote",
-      "postedText": "Posted 4 Days Ago",
+      "postedText": "Posted 5 Days Ago",
       "externalPath": "/job/ARG-Remote/RA-Regulatory-Lead--Regulatory-Consultant-in-Argentina-_25114939",
       "reqId": "25114939",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/ARG-Remote/RA-Regulatory-Lead--Regulatory-Consultant-in-Argentina-_25114939",
@@ -261,7 +261,7 @@
       "domain": "pharma / CRO",
       "title": "Regulatory Labelling Product Lead (Regulatory Consultant in Argentina)",
       "location": "ARG-Remote",
-      "postedText": "Posted 4 Days Ago",
+      "postedText": "Posted 5 Days Ago",
       "externalPath": "/job/ARG-Remote/Regulatory-Labelling-Product-Lead--Regulatory-Consultant-in-Argentina-_25114947",
       "reqId": "25114947",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/ARG-Remote/Regulatory-Labelling-Product-Lead--Regulatory-Consultant-in-Argentina-_25114947",
@@ -337,46 +337,11 @@
     },
     {
       "source": "Workday",
-      "company": "Parexel",
-      "domain": "pharma / CRO",
-      "title": "Senior Regulatory Affairs Consultant, CMC – Post-Approval Vaccines",
-      "location": "United States - Remote",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/United-States---Remote/Senior-Regulatory-Affairs-Consultant--CMC---Post-Approval-Vaccines_R0000047530",
-      "reqId": "R0000047530",
-      "url": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/Senior-Regulatory-Affairs-Consultant--CMC---Post-Approval-Vaccines_R0000047530",
-      "applyUrl": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/Senior-Regulatory-Affairs-Consultant--CMC---Post-Approval-Vaccines_R0000047530",
-      "description": null,
-      "skills": [
-        "CMC",
-        "regulatory affairs"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 91,
-      "tier": "goal",
-      "reasons": [
-        "title match",
-        "domain fit",
-        "remote",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-12T17:24:31.477Z"
-    },
-    {
-      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Sr Data Analyst I, RWE",
       "location": "JPN-Tokyo-Remote",
-      "postedText": "Posted 16 Days Ago",
+      "postedText": "Posted 17 Days Ago",
       "externalPath": "/job/JPN-Tokyo-Remote/Sr-Data-Analyst-I--RWE_25112440",
       "reqId": "25112440",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/JPN-Tokyo-Remote/Sr-Data-Analyst-I--RWE_25112440",
@@ -406,74 +371,6 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-03T01:07:00.215Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Parexel",
-      "domain": "pharma / CRO",
-      "title": "Senior / Global Regulatory Labeling Strategist",
-      "location": "United States - Remote",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/United-States---Remote/Senior---Global-Regulatory-Labeling-Strategist_R0000047163",
-      "reqId": "R0000047163",
-      "url": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/Senior---Global-Regulatory-Labeling-Strategist_R0000047163",
-      "applyUrl": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/Senior---Global-Regulatory-Labeling-Strategist_R0000047163",
-      "description": null,
-      "skills": [
-        "labeling"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 84,
-      "tier": "goal",
-      "reasons": [
-        "title match",
-        "domain fit",
-        "remote",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-12T17:24:31.477Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Parexel",
-      "domain": "pharma / CRO",
-      "title": "Senior / Global Regulatory Labeling Strategist",
-      "location": "United States - Remote",
-      "postedText": "Posted 23 Days Ago",
-      "externalPath": "/job/United-States---Remote/Senior---Global-Regulatory-Labeling-Strategist_R0000048107",
-      "reqId": "R0000048107",
-      "url": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/Senior---Global-Regulatory-Labeling-Strategist_R0000048107",
-      "applyUrl": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/Senior---Global-Regulatory-Labeling-Strategist_R0000048107",
-      "description": null,
-      "skills": [
-        "labeling"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 84,
-      "tier": "goal",
-      "reasons": [
-        "title match",
-        "domain fit",
-        "remote",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-12T17:24:31.477Z"
     },
     {
       "source": "Workday",
@@ -634,7 +531,7 @@
       "domain": "pharma / CRO",
       "title": "Senior Medical Editor (QC and Regulatory Editing)",
       "location": "",
-      "postedText": "Posted 5 Days Ago",
+      "postedText": "Posted 6 Days Ago",
       "externalPath": "/job/Senior-Medical-Editor--QC-and-Regulatory-Editing-_25113892-1",
       "reqId": "25113892",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/Senior-Medical-Editor--QC-and-Regulatory-Editing-_25113892-1",
@@ -671,7 +568,7 @@
       "domain": "specialty chemical",
       "title": "Senior Associate/Analyst- GL Accounting",
       "location": "IN-HYDERABAD-DIVYASHREE",
-      "postedText": "Posted 15 Days Ago",
+      "postedText": "Posted 16 Days Ago",
       "externalPath": "/job/IN-HYDERABAD-DIVYASHREE/Senior-Associate-Analyst--GL-Accounting_2026-0686",
       "reqId": "2026 - 0686",
       "url": "https://ashland.wd12.myworkdayjobs.com/en-US/AshlandCareers1/job/IN-HYDERABAD-DIVYASHREE/Senior-Associate-Analyst--GL-Accounting_2026-0686",
@@ -709,7 +606,7 @@
       "domain": "pharma / CRO",
       "title": "Associate Director, Global TA Operations Audit & Compliance",
       "location": "IND-Hyderabad",
-      "postedText": "Posted 18 Days Ago",
+      "postedText": "Posted 19 Days Ago",
       "externalPath": "/job/IND-Hyderabad/Associate-Director--Global-TA-Operations-Audit---Compliance_25114962",
       "reqId": "25114962",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/IND-Hyderabad/Associate-Director--Global-TA-Operations-Audit---Compliance_25114962",
@@ -935,7 +832,7 @@
       "domain": "pharma / CRO",
       "title": "Country Regulatory Specialist",
       "location": "",
-      "postedText": "Posted 8 Days Ago",
+      "postedText": "Posted 9 Days Ago",
       "externalPath": "/job/Country-Regulatory-Specialist_25114615",
       "reqId": "25114615",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/Country-Regulatory-Specialist_25114615",
@@ -965,42 +862,6 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-05T09:40:42.856Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Senior Specialist - Ingredient Compliance",
-      "location": "Mumbai, India",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
-      "reqId": "R22376",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
-      "description": "Job Summary \nLooking for a role that challenges you while making an impact on products people use every day? \n \n IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products.\n Taste: Crafting unique, technology-enabled flavor designs that define the identity of food and beverage brands, shape trends in flavor building and fuel market success.\n The role is based in Mumbai, India (Remote role). Be part of a motivated, passionate, and open-minded team where together we can achieve greatness and make a real impact. Your potential is our inspiration.\n Where You’ll Make a Difference \n Perform regulatory compliance reviews of raw materials used in flavor industry.\n Determine the approval status of raw materials based on review of vendor documentation, current company practices, and knowledge of the regulations.\n Collaborate with R&D, Creative, Quality Assurance, Production and cross-functional teams to address and resolve regulatory issues/tasks.\n Maintain and update regulatory databases to ensure data accuracy, consistency, and compliance.\n Review and interpret global regulations to allow for proper implementation within the company.\n Support regulatory initiatives and projects as needed.\n Collaborate closely with R&D teams to accurately assess, document, and maintain the regulatory status of newly developed reactions, ingredients, and formulations.\n What Makes You the Right Fit \n Master’s or Bachelor’s degree in Chemistry or any other relevant discipline. \n Minimum 3-5 years of experience in Regulatory Compliance preferably within the flavors, food or chemical industry.\n Good Knowledge in legal and safety aspects of flavors.\n Ability to work with defined timelines, priorities and meet demanding deadlines.\n Perform responsibilities with a positive attitude and an ability to work autonomously.\n Strong interpersonal, communication and networking skills.\n Multi-tasker who can manage different priorities while maintaining a high level of service.\n How Would You Stand Out? \n Strong knowledge of global food / flavor regulation.\n Skilled at project management.\n Ability to solve problems and think creatively.\n Why Choose Us? \n Multinational and supporting environment \n Health insurance \n Training opportunities \n Learning and development programs \n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
-      "skills": [
-        "compliance",
-        "quality assurance",
-        "documentation"
-      ],
-      "experience": "3–5 yrs",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 73,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": false,
-      "firstSeen": "2026-12-12T16:00:27.905Z"
     },
     {
       "source": "Workday",
@@ -1077,43 +938,11 @@
     },
     {
       "source": "Workday",
-      "company": "Parexel",
-      "domain": "pharma / CRO",
-      "title": "Senior Market Development Analyst (Inside Sales Representative)",
-      "location": "United Kingdom-Sheffield-Remote",
-      "postedText": "Posted 8 Days Ago",
-      "externalPath": "/job/United-Kingdom-Sheffield-Remote/Senior-Market-Development-Analyst_R0000046386",
-      "reqId": "R0000046386",
-      "url": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-Kingdom-Sheffield-Remote/Senior-Market-Development-Analyst_R0000046386",
-      "applyUrl": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-Kingdom-Sheffield-Remote/Senior-Market-Development-Analyst_R0000046386",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 64,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "remote",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-12T17:24:31.477Z"
-    },
-    {
-      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Financial Analyst",
       "location": "IND-Gurugram",
-      "postedText": "Posted 11 Days Ago",
+      "postedText": "Posted 12 Days Ago",
       "externalPath": "/job/IND-Gurugram/Financial-Analyst_25110977",
       "reqId": "25110977",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/IND-Gurugram/Financial-Analyst_25110977",
@@ -1217,48 +1046,11 @@
     },
     {
       "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Senior Analyst- Inventory & Cost Accounting",
-      "location": "Hyderabad GBS, India",
-      "postedText": "Posted 5 Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Senior-Analyst---Senior-Analyst--Inventory---Cost-Accounting_R20422",
-      "reqId": "R20422",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst---Senior-Analyst--Inventory---Cost-Accounting_R20422",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst---Senior-Analyst--Inventory---Cost-Accounting_R20422",
-      "description": "Job Summary \nAre you passionate about service excellence? Would you love to work for a global organization that is doing more good for people and planet? IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences. We deliver sustainable innovations that elevate everyday products. Food Ingredients: Innovating improved nutritional profiles, better taste and texture, and greater cost efficiency to meet the needs of global food and beverage manufacturers. The role is based in Hyderabad, India(hybrid role). Be part of a creative, solution-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration. \n \n \n Where You ll Make a Difference \n Drive accurate inventory accounting and valuation processes that directly impact financial reporting.\n Support month-end and year-end close activities, ensuring timely and compliant reporting.\n Partner with manufacturing, supply chain, and finance teams to improve inventory visibility and control.\n Analyze inventory cost drivers, variances, and reconciliations to identify improvement opportunities.\n Contribute to process optimization initiatives that enhance efficiency, compliance, and data accuracy.\n Support audit readiness by maintaining robust documentation and controls.\n Key Responsibilities\n Record financial transactions accurately in the ERP system in accordance with established guidelines.\n Prepare and review account reconciliations to ensure accuracy and completeness.\n Analyze financial data and provide meaningful insights to support decision-making.\n Prepare reports and presentations to support financial analysis and reporting.\n Support supervisors and senior team members on projects and ongoing tasks.\n Monitor and analyze inventory volume drivers including production settlements, WBS, and internal order allocations.\n Support allocation cycles and cost flow impacting inventory and cost of goods sold.\n Execute and support actual costing runs and inventory valuation activities.\n Analyze purchase price variances (PPV) and production variances, identifying root causes.\n Process and validate manual inventory postings (goods in transit, accruals, corrections).\n Perform inventory reconciliations (subledger vs GL) and manage backlog resolution.\n Investigate inventory discrepancies including quantity/value mismatches and negative stock.\n Support period-end close activities including settlements, variance analysis, and reporting.\n Ensure proper documentation and support for audit requirements related to inventory.\n Support allocation cycle governance and closing cockpit activities.\n Identify and support process improvements in inventory accounting and reporting.\n What Makes You the Right Fit? \n Bachelor s degree in Accounting, Finance, Business Administration, or a related field.\n 2-5 years of experience in accounting, inventory accounting, cost accounting, or shared services environments.\n Strong knowledge of accounting principles, reconciliations, financial reporting, and inventory processes.\n Analytical mindset with the ability to identify trends, variances, and process gaps.\n Excellent attention to detail and commitment to accuracy.\n Strong communication and stakeholder management skills.\n Ability to work independently while collaborating effectively across teams.\n How Would You Stand Out? \n Experience supporting manufacturing or supply chain finance environments.\n Hands-on experience with inventory valuation, actual costing, standard costing, and variance analysis.\n Knowledge of SAP or other ERP platforms.\n Experience with process improvement, automation, or continuous improvement initiatives.\n Familiarity with audit support, compliance controls, and financial governance processes.\n Proven ability to manage multiple priorities in a fast-paced global environment.\n Why Choose Us? \n Opportunity to build expertise in inventory accounting and costing within a global organization.\n Collaborative environment with exposure to Finance, Operations, and Supply Chain teams.\n Diverse career growth and learning opportunities.\n Chance to work on impactful projects that improve financial processes and controls.\n Inclusive culture focused on innovation, continuous improvement, and professional development.\n Meaningful role contributing to business performance and operational excellence.\n \n Important Information Regarding This Position For your awareness, IFF has announced its intention to sell its Food Ingredients Business to CVC Capital Partners. The sale is presently expected to close in the first half of 2027, pending regulatory approvals and other closing conditions. The Food Ingredient business unit will remain a part of IFF until close and, at such time, it will transition to CVC Capital Partners. In applying for this position, you acknowledge your awareness that the position is a part of the Food Ingredient business unit and has been identified to transition to CVC Capital Partners. We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability. Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more\n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
-      "skills": [
-        "compliance",
-        "documentation",
-        "SAP",
-        "audit",
-        "stakeholder management"
-      ],
-      "experience": "2–5 yrs",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 62,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": false,
-      "firstSeen": "2026-12-12T16:00:27.906Z"
-    },
-    {
-      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Project Financial Analyst II",
       "location": "USA-WA-Remote",
-      "postedText": "Posted 29 Days Ago",
+      "postedText": "Posted 30 Days Ago",
       "externalPath": "/job/USA-WA-Remote/Project-Financial-Analyst-II_25112696",
       "reqId": "25112696",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/USA-WA-Remote/Project-Financial-Analyst-II_25112696",
@@ -1287,197 +1079,6 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-04T03:37:12.564Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Specialist I, QMDM",
-      "location": "Chennai (Guindy), India",
-      "postedText": "Posted 2 Days Ago",
-      "externalPath": "/job/Chennai-Guindy-India/Specialist-I--QMDM_R21084-1",
-      "reqId": "R21084",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Specialist-I--QMDM_R21084-1",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Specialist-I--QMDM_R21084-1",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 59,
-      "tier": "below",
-      "reasons": [
-        "title match",
-        "India"
-      ],
-      "isNew": false,
-      "firstSeen": "2026-12-12T16:00:27.906Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Parexel",
-      "domain": "pharma / CRO",
-      "title": "Investigator Financial Analyst II",
-      "location": "India - Hyderabad",
-      "postedText": "Posted 22 Days Ago",
-      "externalPath": "/job/India---Hyderabad/Investigator-Financial-Analyst-II_R0000047065",
-      "reqId": "R0000047065",
-      "url": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/India---Hyderabad/Investigator-Financial-Analyst-II_R0000047065",
-      "applyUrl": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/India---Hyderabad/Investigator-Financial-Analyst-II_R0000047065",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 56,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-12T17:24:31.477Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Senior Analyst - Statutory Audit",
-      "location": "Hyderabad GBS, India",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Senior-Analyst--Accounting_R22323",
-      "reqId": "R22323",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst--Accounting_R22323",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst--Accounting_R22323",
-      "description": null,
-      "skills": [
-        "audit"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 54,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": false,
-      "firstSeen": "2026-12-12T16:00:27.906Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Parexel",
-      "domain": "pharma / CRO",
-      "title": "Data Surveillance Analyst",
-      "location": "United States - Remote",
-      "postedText": "Posted 10 Days Ago",
-      "externalPath": "/job/United-States---Remote/Data-Surveillance-Analyst_R0000048133",
-      "reqId": "R0000048133",
-      "url": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/Data-Surveillance-Analyst_R0000048133",
-      "applyUrl": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/Data-Surveillance-Analyst_R0000048133",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 53,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "remote"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-12T17:24:31.477Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Governance Analyst - Procurement",
-      "location": "Hyderabad GBS, India",
-      "postedText": "Posted 8 Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Governance-Analyst---Procurement_R22011-1",
-      "reqId": "R22011",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Governance-Analyst---Procurement_R22011-1",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Governance-Analyst---Procurement_R22011-1",
-      "description": "Job Summary \nAre you passionate about service excellence? Would you love to work for a global organization that is doing more good for people and planet? \n \n IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products.\n Global Business Services: Delivering streamlined, scalable support—enhancing efficiency, compliance and service excellence across the company.\n The role is based in Hyderabad, India(hybrid role). Be part of a creative, solution-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration.\n Where You ll Make a Difference \n Strengthen procurement governance and compliance practices.\n Support SOX controls, audits, and risk mitigation activities.\n Drive process improvements through control assessments and data analysis.\n Ensure adherence to procurement policies and regulatory requirements.\n What Makes You the Right Fit \n 4-7 years of experience in Procurement Controls, Governance, Audit, or Internal Controls.\n Strong understanding of SOX, KCA, DOA, SOD, and compliance frameworks.\n Experience with SAP, SRM, eProcurement tools, and audit coordination.\n Excellent analytical, stakeholder management, and communication skills.\n How Would You Stand Out? \n Professional certifications such as CIA, CPA, CISA, CRMA, or Six Sigma.\n Experience with Zycus and advanced procurement technologies.\n Proven track record of leading remediation projects and process improvements.\n Exposure to global procurement operations and multinational environments.\n Why Choose Us? \n Opportunity to work in a global procurement and governance environment.\n Exposure to cross-functional stakeholders and international operations.\n Career growth in compliance, risk management, and procurement transformation.\n Collaborative culture focused on innovation, governance, and continuous improvement.\n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
-      "skills": [
-        "compliance",
-        "SAP",
-        "audit",
-        "data analysis",
-        "stakeholder management"
-      ],
-      "experience": "4–7 yrs",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "India"
-      ],
-      "isNew": false,
-      "firstSeen": "2026-12-12T16:00:27.906Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Analyst",
-      "location": "Hyderabad GBS, India",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Analyst_R12063",
-      "reqId": "R12063",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst_R12063",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst_R12063",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 41,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "India"
-      ],
-      "isNew": false,
-      "firstSeen": "2026-12-12T16:00:27.906Z"
     }
   ]
 }
