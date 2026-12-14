@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-14T16:14:47.929Z",
+  "generatedAt": "2026-12-14T18:01:08.954Z",
   "profile": "Regulatory Analyst — chemical / pharma",
   "resumeLoaded": false,
   "candidate": null,
   "counts": {
-    "total": 38,
-    "goal": 24,
+    "total": 28,
+    "goal": 19,
     "target": 0,
-    "below": 14,
+    "below": 9,
     "overseas": 0,
-    "new": 11,
+    "new": 0,
     "strong": 0,
     "stretch": 0,
     "reach": 0
@@ -375,43 +375,8 @@
         "remote",
         "≥15 LPA"
       ],
-      "isNew": true,
+      "isNew": false,
       "firstSeen": "2026-12-14T16:14:47.903Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Parexel",
-      "domain": "pharma / CRO",
-      "title": "Senior Regulatory Affairs Consultant, CMC – Post-Approval Vaccines",
-      "location": "United States - Remote",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/United-States---Remote/Senior-Regulatory-Affairs-Consultant--CMC---Post-Approval-Vaccines_R0000047530",
-      "reqId": "R0000047530",
-      "url": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/Senior-Regulatory-Affairs-Consultant--CMC---Post-Approval-Vaccines_R0000047530",
-      "applyUrl": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/Senior-Regulatory-Affairs-Consultant--CMC---Post-Approval-Vaccines_R0000047530",
-      "description": null,
-      "skills": [
-        "CMC",
-        "regulatory affairs"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 91,
-      "tier": "goal",
-      "reasons": [
-        "title match",
-        "domain fit",
-        "remote",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-14T16:14:47.894Z"
     },
     {
       "source": "Workday",
@@ -449,74 +414,6 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-03T01:07:00.215Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Parexel",
-      "domain": "pharma / CRO",
-      "title": "Senior / Global Regulatory Labeling Strategist",
-      "location": "United States - Remote",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/United-States---Remote/Senior---Global-Regulatory-Labeling-Strategist_R0000047163",
-      "reqId": "R0000047163",
-      "url": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/Senior---Global-Regulatory-Labeling-Strategist_R0000047163",
-      "applyUrl": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/Senior---Global-Regulatory-Labeling-Strategist_R0000047163",
-      "description": null,
-      "skills": [
-        "labeling"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 84,
-      "tier": "goal",
-      "reasons": [
-        "title match",
-        "domain fit",
-        "remote",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-14T16:14:47.894Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Parexel",
-      "domain": "pharma / CRO",
-      "title": "Senior / Global Regulatory Labeling Strategist",
-      "location": "United States - Remote",
-      "postedText": "Posted 25 Days Ago",
-      "externalPath": "/job/United-States---Remote/Senior---Global-Regulatory-Labeling-Strategist_R0000048107",
-      "reqId": "R0000048107",
-      "url": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/Senior---Global-Regulatory-Labeling-Strategist_R0000048107",
-      "applyUrl": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/Senior---Global-Regulatory-Labeling-Strategist_R0000048107",
-      "description": null,
-      "skills": [
-        "labeling"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 84,
-      "tier": "goal",
-      "reasons": [
-        "title match",
-        "domain fit",
-        "remote",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-14T16:14:47.894Z"
     },
     {
       "source": "Workday",
@@ -1008,41 +905,6 @@
     },
     {
       "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Specialist I, QMDM",
-      "location": "Chennai (Guindy), India",
-      "postedText": "Posted 4 Days Ago",
-      "externalPath": "/job/Chennai-Guindy-India/Specialist-I--QMDM_R21084-1",
-      "reqId": "R21084",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Specialist-I--QMDM_R21084-1",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Specialist-I--QMDM_R21084-1",
-      "description": "Job Summary \nAre you passionate about service excellence? Would you love to work for a global organization that is doing more good for people and planet? IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products. Global Business Services: Delivering streamlined, scalable support—enhancing efficiency, compliance and service excellence across the company. The role is based in Chennai, India(hybrid role). Be part of a creative, solution-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration. \n \n Where You ll Make a Difference \n Ensure the accuracy, consistency, and integrity of Material and Quality Master Data across global manufacturing sites.\n Support critical business operations by maintaining high-quality master data that enables product creation, manufacturing, regulatory compliance, and customer satisfaction.\n Contribute to new product development by managing quality documentation, specifications, statements, and reports required by customers.\n Drive continuous improvement initiatives and support global master data transition projects across multiple regions.\n Collaborate with cross-functional stakeholders to resolve data issues, improve processes, and enhance operational efficiency.\n Play a key role in ensuring compliance with internal quality standards, regulatory requirements, and global business policies.\n What Makes You the Right Fit \n Bachelor s degree in Science, Chemistry, Food Technology, Engineering, Supply Chain, Business Administration, or a related field.\n Experience in Master Data Management, Quality Management, Supply Chain, Manufacturing Operations, or related business functions.\n Knowledge of SAP Material Master, Quality Management processes, and enterprise data management principles.\n Strong analytical and problem-solving skills with a high attention to detail.\n Ability to manage multiple priorities while maintaining accuracy and meeting service level agreements (SLAs).\n Excellent communication and stakeholder management skills with the ability to work across global teams and functions.\n Customer-focused mindset with a commitment to delivering high-quality service and support.\n How Would You Stand Out? \n Experience working with SAP Master Data Governance (MDG), Material Master, or Quality Management modules.\n Exposure to global manufacturing environments and cross-regional master data operations.\n Knowledge of regulatory documentation, religious certifications, tariff codes, trade compliance, or product compliance processes.\n Experience supporting data migration, system implementations, or master data transition projects.\n Proven track record of driving process improvements, automation initiatives, and data quality enhancements.\n Ability to train users, develop documentation, and support continuous improvement initiatives across the organization.\n Why Choose Us? \n At IFF, you ll be part of a global team that is shaping the future of food, beverage, health, biosciences, and consumer products. We foster a culture of innovation, collaboration, and continuous learning where every contribution matters. You ll have the opportunity to work on impactful global projects, collaborate with diverse teams across regions, and develop expertise in master data, quality management, and business operations while contributing to solutions that touch millions of lives every day.\n \n IFF is an Equal Opportunity Employer. \n   \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability. Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more \n   \n \n \n \n \n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
-      "skills": [
-        "compliance",
-        "documentation",
-        "SAP",
-        "stakeholder management"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 67,
-      "tier": "below",
-      "reasons": [
-        "title match",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-14T16:14:47.894Z"
-    },
-    {
-      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Systems Analyst: Functional Payables (Oracle Fusion)- Hyderabad (Hybrid)- Third Shift",
@@ -1188,43 +1050,6 @@
     },
     {
       "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Senior Analyst- Inventory & Cost Accounting",
-      "location": "Hyderabad GBS, India",
-      "postedText": "Posted 7 Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Senior-Analyst---Senior-Analyst--Inventory---Cost-Accounting_R20422",
-      "reqId": "R20422",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst---Senior-Analyst--Inventory---Cost-Accounting_R20422",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst---Senior-Analyst--Inventory---Cost-Accounting_R20422",
-      "description": "Job Summary \nAre you passionate about service excellence? Would you love to work for a global organization that is doing more good for people and planet? IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences. We deliver sustainable innovations that elevate everyday products. Food Ingredients: Innovating improved nutritional profiles, better taste and texture, and greater cost efficiency to meet the needs of global food and beverage manufacturers. The role is based in Hyderabad, India(hybrid role). Be part of a creative, solution-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration. \n \n \n Where You ll Make a Difference \n Drive accurate inventory accounting and valuation processes that directly impact financial reporting.\n Support month-end and year-end close activities, ensuring timely and compliant reporting.\n Partner with manufacturing, supply chain, and finance teams to improve inventory visibility and control.\n Analyze inventory cost drivers, variances, and reconciliations to identify improvement opportunities.\n Contribute to process optimization initiatives that enhance efficiency, compliance, and data accuracy.\n Support audit readiness by maintaining robust documentation and controls.\n Key Responsibilities\n Record financial transactions accurately in the ERP system in accordance with established guidelines.\n Prepare and review account reconciliations to ensure accuracy and completeness.\n Analyze financial data and provide meaningful insights to support decision-making.\n Prepare reports and presentations to support financial analysis and reporting.\n Support supervisors and senior team members on projects and ongoing tasks.\n Monitor and analyze inventory volume drivers including production settlements, WBS, and internal order allocations.\n Support allocation cycles and cost flow impacting inventory and cost of goods sold.\n Execute and support actual costing runs and inventory valuation activities.\n Analyze purchase price variances (PPV) and production variances, identifying root causes.\n Process and validate manual inventory postings (goods in transit, accruals, corrections).\n Perform inventory reconciliations (subledger vs GL) and manage backlog resolution.\n Investigate inventory discrepancies including quantity/value mismatches and negative stock.\n Support period-end close activities including settlements, variance analysis, and reporting.\n Ensure proper documentation and support for audit requirements related to inventory.\n Support allocation cycle governance and closing cockpit activities.\n Identify and support process improvements in inventory accounting and reporting.\n What Makes You the Right Fit? \n Bachelor s degree in Accounting, Finance, Business Administration, or a related field.\n 2-5 years of experience in accounting, inventory accounting, cost accounting, or shared services environments.\n Strong knowledge of accounting principles, reconciliations, financial reporting, and inventory processes.\n Analytical mindset with the ability to identify trends, variances, and process gaps.\n Excellent attention to detail and commitment to accuracy.\n Strong communication and stakeholder management skills.\n Ability to work independently while collaborating effectively across teams.\n How Would You Stand Out? \n Experience supporting manufacturing or supply chain finance environments.\n Hands-on experience with inventory valuation, actual costing, standard costing, and variance analysis.\n Knowledge of SAP or other ERP platforms.\n Experience with process improvement, automation, or continuous improvement initiatives.\n Familiarity with audit support, compliance controls, and financial governance processes.\n Proven ability to manage multiple priorities in a fast-paced global environment.\n Why Choose Us? \n Opportunity to build expertise in inventory accounting and costing within a global organization.\n Collaborative environment with exposure to Finance, Operations, and Supply Chain teams.\n Diverse career growth and learning opportunities.\n Chance to work on impactful projects that improve financial processes and controls.\n Inclusive culture focused on innovation, continuous improvement, and professional development.\n Meaningful role contributing to business performance and operational excellence.\n \n Important Information Regarding This Position For your awareness, IFF has announced its intention to sell its Food Ingredients Business to CVC Capital Partners. The sale is presently expected to close in the first half of 2027, pending regulatory approvals and other closing conditions. The Food Ingredient business unit will remain a part of IFF until close and, at such time, it will transition to CVC Capital Partners. In applying for this position, you acknowledge your awareness that the position is a part of the Food Ingredient business unit and has been identified to transition to CVC Capital Partners. We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability. Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more\n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
-      "skills": [
-        "compliance",
-        "documentation",
-        "SAP",
-        "audit",
-        "stakeholder management"
-      ],
-      "experience": "2–5 yrs",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 62,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-14T16:14:47.893Z"
-    },
-    {
-      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Project Financial Analyst II",
@@ -1258,170 +1083,6 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-04T03:37:12.564Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Senior Analyst - Statutory Audit",
-      "location": "Hyderabad GBS, India",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Senior-Analyst--Accounting_R22323",
-      "reqId": "R22323",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst--Accounting_R22323",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst--Accounting_R22323",
-      "description": null,
-      "skills": [
-        "audit"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 54,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-14T16:14:47.892Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Governance Analyst - Procurement",
-      "location": "Hyderabad GBS, India",
-      "postedText": "Posted 10 Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Governance-Analyst---Procurement_R22011-1",
-      "reqId": "R22011",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Governance-Analyst---Procurement_R22011-1",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Governance-Analyst---Procurement_R22011-1",
-      "description": "Job Summary \nAre you passionate about service excellence? Would you love to work for a global organization that is doing more good for people and planet? \n \n IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products.\n Global Business Services: Delivering streamlined, scalable support—enhancing efficiency, compliance and service excellence across the company.\n The role is based in Hyderabad, India(hybrid role). Be part of a creative, solution-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration.\n Where You ll Make a Difference \n Strengthen procurement governance and compliance practices.\n Support SOX controls, audits, and risk mitigation activities.\n Drive process improvements through control assessments and data analysis.\n Ensure adherence to procurement policies and regulatory requirements.\n What Makes You the Right Fit \n 4-7 years of experience in Procurement Controls, Governance, Audit, or Internal Controls.\n Strong understanding of SOX, KCA, DOA, SOD, and compliance frameworks.\n Experience with SAP, SRM, eProcurement tools, and audit coordination.\n Excellent analytical, stakeholder management, and communication skills.\n How Would You Stand Out? \n Professional certifications such as CIA, CPA, CISA, CRMA, or Six Sigma.\n Experience with Zycus and advanced procurement technologies.\n Proven track record of leading remediation projects and process improvements.\n Exposure to global procurement operations and multinational environments.\n Why Choose Us? \n Opportunity to work in a global procurement and governance environment.\n Exposure to cross-functional stakeholders and international operations.\n Career growth in compliance, risk management, and procurement transformation.\n Collaborative culture focused on innovation, governance, and continuous improvement.\n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
-      "skills": [
-        "compliance",
-        "SAP",
-        "audit",
-        "data analysis",
-        "stakeholder management"
-      ],
-      "experience": "4–7 yrs",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 51,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-14T16:14:47.892Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Analyst",
-      "location": "Hyderabad GBS, India",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Analyst_R12063",
-      "reqId": "R12063",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst_R12063",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst_R12063",
-      "description": "Job Summary \nAre you passionate about service excellence? Would you love to work for a global organization that is doing more good for people and planet? \n \n IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products.\n \n Global Business Services: Delivering streamlined, scalable support—enhancing efficiency, compliance and service excellence across the company.\n \n The role is based in Hyderabad, India(hybrid role). Be part of a creative, solution-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration.\n \n Where You’ll Make a Difference \n Perform daily GR-IR account reconciliations using SAP and Blackline, ensuring timely resolution of open items.\n Monitor GR-IR balances, review aged items, and collaborate with Procurement, Accounts Payable, and Receiving teams to resolve mismatches.\n Prepare and maintain reconciliation documentation for audits, ensuring compliance with internal controls and accounting standards.\n Support internal and external audits by providing reports, explanations, and acting as the focal point for auditor communications.\n Review account reconciliations in Blackline, analyze trends, complete fluctuation analysis, and manage process metrics for transparency.\n Organize monthly briefings with GPOs, implement policy updates, and participate in process improvement initiatives to enhance efficiency.\n Identify and escalate reconciliation issues, perform root cause analysis, and assist in implementing corrective actions.\n Act as the focal point for external financial and statutory filings, ensuring compliance with US GAAP, local accounting principles, and legal requirements.\n Propose and implement practical solutions and new ideas to improve work processes, reduce complexity, and drive continuous improvement.\n \n What Makes You the Right Fit \n Qualified Accountant (CA, CMA, CPA, CIMA, ACCA) with a bachelor’s degree in commerce.\n 0–2 years of experience in GL reconciliation with strong technical accounting skills.\n Proficient in Excel (including basic Macros), Blackline, and Microsoft Office Suite (Excel, Word, PowerPoint).\n Working knowledge of US GAAP, IFRS, and sound understanding of SAP FICO.\n Strong analytical ability to summarize processes and information clearly and concisely.\n Excellent communication skills, both verbal and written, with clarity in thought process.\n Ability to share knowledge and collaborate professionally across teams.\n Demonstrates initiative and adaptability to work in a fast-paced environment during peak periods.\n Proactive in proposing ideas and solutions to improve processes and drive efficiency.\n \n How Would You Stand Out? \n Positive attitude with zeal to learn new things and ability to handle heavy or varied workload.\n Strong in accounting and analytical skills.\n Capable to challenge status quo for process improvement.\n \n Why Choose Us? \n Hybrid model(3 days/week).\n Two-way transportation.\n Learning and development programs.\n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
-      "skills": [
-        "compliance",
-        "documentation",
-        "SAP",
-        "Excel"
-      ],
-      "experience": "0–2 yrs",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 49,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-14T16:14:47.889Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Analyst II, READI",
-      "location": "Chennai (Guindy), India",
-      "postedText": "Posted 4 Days Ago",
-      "externalPath": "/job/Chennai-Guindy-India/Analyst-II--READI_R22517",
-      "reqId": "R22517",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Analyst-II--READI_R22517",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Analyst-II--READI_R22517",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 41,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-14T16:14:47.891Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Financial Cost Analyst – Corporate Functions (SG&A)",
-      "location": "Hyderabad GBS, India",
-      "postedText": "Posted 25 Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Financial-Cost-Analyst---Corporate-Functions--SG-A-_R23433",
-      "reqId": "R23433",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Financial-Cost-Analyst---Corporate-Functions--SG-A-_R23433",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Financial-Cost-Analyst---Corporate-Functions--SG-A-_R23433",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 41,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-14T16:14:47.893Z"
     }
   ]
 }
