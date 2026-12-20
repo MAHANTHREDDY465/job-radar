@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-19T08:41:08.831Z",
+  "generatedAt": "2026-12-20T06:58:31.692Z",
   "profile": "Regulatory Analyst — chemical / pharma",
   "resumeLoaded": false,
   "candidate": null,
   "counts": {
-    "total": 29,
-    "goal": 20,
+    "total": 50,
+    "goal": 30,
     "target": 0,
-    "below": 9,
+    "below": 20,
     "overseas": 0,
-    "new": 0,
+    "new": 21,
     "strong": 0,
     "stretch": 0,
     "reach": 0
@@ -65,6 +65,42 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-18T08:53:12.753Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Ecolab",
+      "domain": "specialty chemical / water & hygiene",
+      "title": "Sr Business Analyst – Indirect",
+      "location": "IND - Maharashtra - Pune",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/IND---Maharashtra---Pune/Sr-Business-Analyst---Indirect_R00287066",
+      "reqId": "R00287066",
+      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Maharashtra---Pune/Sr-Business-Analyst---Indirect_R00287066",
+      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Maharashtra---Pune/Sr-Business-Analyst---Indirect_R00287066",
+      "description": "Senior Business Analyst – Indirect Procurement \n Ecolab has an opening for a Senior Business Analyst – Procurement (Indirect) in Pune, India. If you are a passionate professional that is seeking opportunity, advancement, and a rewarding career we invite you to apply. This is a fantastic opportunity to join a recognized global growth company offering competitive compensation and benefits in addition to career growth.\n In our Global Supply Chain Analytics and Digital Solutions organization, you will be a senior analyst in the Procurement Analytics group for indirect sourcing. Your role will drive the change and bring new capabilities to the organization. You will be responsible for driving value across indirect spend categories by combining strategic sourcing expertise with data, analytics, and digital enablement . This role partners closely with global procurement, finance, supply chain, and business stakeholders to improve spend visibility, sourcing effectiveness, supplier performance, and decision-making speed through modern digital tools and analytics platforms.\n Key Responsibilities \n Indirect Procurement, Digital & Analytics \n Drive data‑led cost savings, value creation, and risk mitigation projects across global indirect spend categories (e.g., IT, marketing, logistics, CapEx, services), ensuring compliance with procurement policies and governance.\n Own and advance digital procurement and analytics platforms (e.g., spend analytics, sourcing tools, contract repositories, GEP Quantum), acting as product owner/business analyst.\n Deliver end‑to‑end Total Delivered Cost (TDC) analytics solutions including dashboards, KPIs, and self‑service insights across spend, savings, supplier performance, contracts, and market trends.\n Translate ERP, sourcing platform and procurement data into actionable insights and executive‑ready narratives to support faster, better decisions.\n Stakeholder & Change Enablement \n Partner with global stakeholders as a trusted advisor, converting insights into clear procurement recommendations.\n Lead cross‑functional improvements to procurement processes, taxonomy, and master data governance.\n Support senior leadership engagement, global forums, training, and change management for new digital and analytics capabilities.\n \n Required Qualifications \n Bachelor’s degree in Supply Chain, Engineering, Business, Finance, or Analytics .\n 6 years’ experience in indirect procurement, sourcing, supply chain analytics, or procurement transformation.\n Proven ability to lead cross ‑ functional , multi‑geography teams and use data & analytics to drive sourcing and savings outcomes.\n Strong business acumen with excellent stakeholder management , communication, and problem‑solving skills.\n Preferred Digital & Technical Skills \n Experience with BI and visualization tools (Power BI preferred; ThoughtSpot, Tableau good-to-have skills) and working knowledge of ERP and procurement platforms (e.g., spend analytics, sourcing tools).\n Ability to structure, analyze, and interpret large datasets related to spend, suppliers, and contracts to generate insights.\n Exposure to automation, data governance, or digital product ownership within procurement environments.\n Proven project and portfolio management skills, with ability to deliver multiple initiatives simultaneously (certification a plus).\n \n Ecolab’s commitment to diversity, equity and inclusion (DE&I) reflects our longstanding value of working together to integrate diverse perspectives to challenge ourselves, reach our goals and do what’s right.",
+      "skills": [
+        "REACH",
+        "compliance",
+        "stakeholder management"
+      ],
+      "experience": "6 yrs",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 96,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-20T06:58:31.570Z"
     },
     {
       "source": "Workday",
@@ -470,6 +506,72 @@
     },
     {
       "source": "Workday",
+      "company": "Viatris",
+      "domain": "pharma",
+      "title": "Associate Manager, Regulatory Affairs",
+      "location": "United States Remote Office; Washington, District of Columbia, USA",
+      "postedText": "Posted 18 Days Ago",
+      "externalPath": "/job/Washington-District-of-Columbia-USA/Associate-Manager--Regulatory-Affairs_R5675905",
+      "reqId": "R5675905",
+      "url": "https://viatris.wd5.myworkdayjobs.com/en-US/External/job/Washington-District-of-Columbia-USA/Associate-Manager--Regulatory-Affairs_R5675905",
+      "applyUrl": "https://viatris.wd5.myworkdayjobs.com/en-US/External/job/Washington-District-of-Columbia-USA/Associate-Manager--Regulatory-Affairs_R5675905",
+      "description": null,
+      "skills": [
+        "regulatory affairs"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 89,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "remote",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-20T06:58:31.588Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Ecolab",
+      "domain": "specialty chemical / water & hygiene",
+      "title": "Senior Data Analyst",
+      "location": "IND - Karnataka - Bangalore - EDC",
+      "postedText": "Posted 23 Days Ago",
+      "externalPath": "/job/IND---Karnataka---Bangalore---EDC/Senior-Data-Analyst_R00309208",
+      "reqId": "R00309208",
+      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Senior-Data-Analyst_R00309208",
+      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Senior-Data-Analyst_R00309208",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 85,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-20T06:58:31.567Z"
+    },
+    {
+      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Data Analyst I",
@@ -657,6 +759,37 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-07T12:12:27.893Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Ecolab",
+      "domain": "specialty chemical / water & hygiene",
+      "title": "Regulatory specialist 1",
+      "location": "IND - Maharashtra - Pune",
+      "postedText": "Posted 3 Days Ago",
+      "externalPath": "/job/IND---Maharashtra---Pune/Regulatory-specialist-1_R00311868",
+      "reqId": "R00311868",
+      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Maharashtra---Pune/Regulatory-specialist-1_R00311868",
+      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Maharashtra---Pune/Regulatory-specialist-1_R00311868",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 79,
+      "tier": "below",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-20T06:58:31.566Z"
     },
     {
       "source": "Workday",
@@ -883,6 +1016,39 @@
     },
     {
       "source": "Workday",
+      "company": "Ecolab",
+      "domain": "specialty chemical / water & hygiene",
+      "title": "Data Analyst",
+      "location": "IND - Karnataka - Bangalore - EDC",
+      "postedText": "Posted 30 Days Ago",
+      "externalPath": "/job/IND---Karnataka---Bangalore---EDC/Data-Analyst_R00309206",
+      "reqId": "R00309206",
+      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Data-Analyst_R00309206",
+      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Data-Analyst_R00309206",
+      "description": "Responsibilities \n Provide expertise in PowerBi Analytics \n Create data models, advanced DAX calculations, and custom measures to support business analytics needs \n Create ELT flows, Data warehousing, Azure Data Pipelines\n Stay up to date with Power BI features and best practices. \n Innovate and be creative in your data analysis, problem solving and presentation of solutions\n Cross functional capabilities in various teams in Advance Analytics \n Handle outages or issues raised on Service now in the form of tickets / incidents \n Bi-monthly presentation on the concepts & new features which can be implemented in the day-to-day work. \n Qualifications \n At least 3-5 years’ experience in data analytics along with UG / PG degree \n Good understanding of PowerBI Analytics, Data Flows, SQL, Cloud Solutions (Azure) Python. \n Experience in Snowflake, MS Fabric, Tabular Editor, Paginated reports, Power automate & dbt \n Build and maintain scalable data models using modern tools (e.g., Snowflake, dbt). Translate defined business logic into clean and reusable datasets. \n Experience in supporting Analytic solution roll outs and working across different time zones. \n Experience managing projects or working towards a deadline. \n Working with clients or customers internal or external. \n Experience working in an Agile/DevOps environment using design thinking methodology. \n Experience with effective communication at different levels in the organization. \n Willingness to accommodate work schedules that align with onsite hours & weekend schedules \n Upskill on new technologies to implement on the job / new business requirement \n Strong attention to detail and ability to ensure data accuracy \n Clear communication skills \n Communicate data issues, variances and root-cause findings with clear analysis and recommendations",
+      "skills": [
+        "data analysis"
+      ],
+      "experience": "3–5 yrs",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 76,
+      "tier": "below",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-20T06:58:31.567Z"
+    },
+    {
+      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Sr Tech Vendor Relations Analyst- Hyderabad (hybrid)",
@@ -917,6 +1083,37 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-05T09:40:42.872Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Ecolab",
+      "domain": "specialty chemical / water & hygiene",
+      "title": "Data Analyst",
+      "location": "IND - Karnataka - Bangalore - EDC",
+      "postedText": "Posted 30 Days Ago",
+      "externalPath": "/job/IND---Karnataka---Bangalore---EDC/Data-Analyst_R00309205",
+      "reqId": "R00309205",
+      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Data-Analyst_R00309205",
+      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Data-Analyst_R00309205",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 74,
+      "tier": "below",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-20T06:58:31.567Z"
     },
     {
       "source": "Workday",
@@ -957,6 +1154,42 @@
     },
     {
       "source": "Workday",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Senior Specialist - Ingredient Compliance",
+      "location": "Mumbai, India",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
+      "reqId": "R22376",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
+      "description": "Job Summary \nLooking for a role that challenges you while making an impact on products people use every day? \n \n IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products.\n Taste: Crafting unique, technology-enabled flavor designs that define the identity of food and beverage brands, shape trends in flavor building and fuel market success.\n The role is based in Mumbai, India (Remote role). Be part of a motivated, passionate, and open-minded team where together we can achieve greatness and make a real impact. Your potential is our inspiration.\n Where You’ll Make a Difference \n Perform regulatory compliance reviews of raw materials used in flavor industry.\n Determine the approval status of raw materials based on review of vendor documentation, current company practices, and knowledge of the regulations.\n Collaborate with R&D, Creative, Quality Assurance, Production and cross-functional teams to address and resolve regulatory issues/tasks.\n Maintain and update regulatory databases to ensure data accuracy, consistency, and compliance.\n Review and interpret global regulations to allow for proper implementation within the company.\n Support regulatory initiatives and projects as needed.\n Collaborate closely with R&D teams to accurately assess, document, and maintain the regulatory status of newly developed reactions, ingredients, and formulations.\n What Makes You the Right Fit \n Master’s or Bachelor’s degree in Chemistry or any other relevant discipline. \n Minimum 3-5 years of experience in Regulatory Compliance preferably within the flavors, food or chemical industry.\n Good Knowledge in legal and safety aspects of flavors.\n Ability to work with defined timelines, priorities and meet demanding deadlines.\n Perform responsibilities with a positive attitude and an ability to work autonomously.\n Strong interpersonal, communication and networking skills.\n Multi-tasker who can manage different priorities while maintaining a high level of service.\n How Would You Stand Out? \n Strong knowledge of global food / flavor regulation.\n Skilled at project management.\n Ability to solve problems and think creatively.\n Why Choose Us? \n Multinational and supporting environment \n Health insurance \n Training opportunities \n Learning and development programs \n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
+      "skills": [
+        "compliance",
+        "quality assurance",
+        "documentation"
+      ],
+      "experience": "3–5 yrs",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 73,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-20T06:58:31.571Z"
+    },
+    {
+      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Sr Technical Analyst ( Go-To-Market and AI Technologies) (Salesforce/Azure)",
@@ -990,6 +1223,242 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-03T01:07:00.215Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Ecolab",
+      "domain": "specialty chemical / water & hygiene",
+      "title": "Senior Process Analyst",
+      "location": "IND - Karnataka - Bangalore - EDC",
+      "postedText": "Posted 16 Days Ago",
+      "externalPath": "/job/IND---Karnataka---Bangalore---EDC/Senior-Process-Analyst_R00311658",
+      "reqId": "R00311658",
+      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Senior-Process-Analyst_R00311658",
+      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Senior-Process-Analyst_R00311658",
+      "description": "Role Summary \n The Senior Process Analyst is an Engineering & Delivery Excellence process role responsible for advancing engineering maturity, performance, standardization, and transformation across the Digital organization . The role is a key enabler of AI-enabled and metrics-driven engineering transformation with aim to:\n Standardize AI across the SDLC Define and operationalize consistent AI-enabled engineering practices, workflows, guardrails across development, testing, security, deployment, and operations.\n Build Engineering Excellence through process & platforms Establish modern AI-enabled engineering portals, standardized ways of working, DevSecOps practices to scale.\n Measure engineering & AI value Define and track engineering KPIs and AI efficacy measures across productivity, cycle time, quality, security, adoption, cost, and business value , turning data into actionable improvement opportunities.\n Key Responsibilities \n ·        Drive adoption of AI-assisted development, Agent-based workflows, Autonomous SDLC capabilities in alignment with corporate group and measure AI usage.\n ·        Lead Engineering Excellence initiatives across teams, with a focus on standardization, adoption, and continuous improvement. \n ·        Define, track, and improve core engineering KPIs such as velocity, cycle time, defect escape rate, release frequency, and uptime. \n ·        Establish engineering baselines aligned to industry benchmarks and continuously improve KPI reporting against best-in-class standards\n ·        Promote DevSecOps and platform best practices, including standard workflows, reusable templates, and shared tooling. \n ·        Translate data, team feedback, and adoption trends into actionable recommendations for leadership and engineering teams. \n ·        Partner with engineering managers, program leaders, and stakeholders to align engineering metrics with business priorities. \n   \n Required Experience \n ·        Proven experience in conceptualising and driving AI-led engineering transformation, including adoption of AI-assisted development, agent-based workflows, and autonomous SDLC practices.\n ·        Proven experience in the transforming SaaS-based digital organisations to a metrics-first engineering culture, embedding data-driven decision-making.\n ·        Experience driving Engineering Excellence across diverse delivery frameworks such as SAFe, Agile, Kanban, DevOps, and Lean practices.\n ·        Experience operating in large, globally distributed engineering teams, driving alignment and standardisation.\n ·        Build and maintain modern AI-enabled engineering portals that standardize SDLC workflows, approved AI tools and KPI dashboard.\n ·        Build & Integration with Azure DevOps, GitHub, Power BI, developer portals, engineering intelligence platforms, or telemetry-based adoption reporting.\n ·        Strong stakeholder management and communication skills across engineering, product and leadership teams.\n Preferred Qualifications \n ·        Experience implementing SOC 2 , ISO 9001 and ISO 27001 compliance requirements across engineering and delivery processes.",
+      "skills": [
+        "compliance",
+        "stakeholder management"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 71,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-20T06:58:31.567Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Ecolab",
+      "domain": "specialty chemical / water & hygiene",
+      "title": "ServiceNow Lead IT QA Analyst",
+      "location": "IND - Karnataka - Bangalore - EDC",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/IND---Karnataka---Bangalore---EDC/ServiceNow-Lead-IT-QA-Analyst_R00305101",
+      "reqId": "R00305101",
+      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/ServiceNow-Lead-IT-QA-Analyst_R00305101",
+      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/ServiceNow-Lead-IT-QA-Analyst_R00305101",
+      "description": "Lead IT QA Analyst\n \n Job Summary\n We are seeking a Lead IT QA Analyst to lead quality assurance efforts for enterprise technology initiatives, with a strong focus on the ServiceNow platform. In this role, you will own QA planning and execution across projects, releases, enhancements, platform upgrades, and test automation enablement to ensure solutions meet business requirements, user expectations, and quality standards before deployment. You will partner closely with business stakeholders, process analysts, developers, and delivery teams to develop test strategies, coordinate testing activities, automate repeatable test scenarios, manage defects, support UAT, and drive continuous improvement in testing practices. This position is ideal for a detail-oriented QA leader who can translate business needs into testable outcomes, communicate risks clearly, and help deliver reliable, scalable technology solutions.\n \n Key Responsibilities\n Test Strategy & Planning\n Define and own the end-to-end QA strategy for ServiceNow projects, releases, and enhancements in collaboration with the Lead Business Process Analyst.\n Develop test plans, test cases, and test scripts aligned to business requirements, user stories, and acceptance criteria.\n Establish and maintain QA standards, templates, and best practices for the ServiceNow platform.\n Define the automation approach for repeatable regression, smoke, and high-risk business process test scenarios, including prioritization criteria and expected coverage.\n Test Execution & Defect Management\n Lead functional, regression, integration, and user acceptance testing (UAT) for ServiceNow modules (e.g., ITSM, ITOM, HRSD, CSM, SPM).\n Identify, document, and track defects through the full lifecycle using ServiceNow or designated defect-tracking tools.\n Prioritize and manage defect resolution in partnership with development and configuration teams.\n Execute performance, load, and smoke testing as required.\n Build, execute, and maintain automated test scripts for critical workflows to reduce manual testing effort and improve release confidence.\n ServiceNow Platform QA\n Validate workflows, business rules, UI policies, notifications, and integrations configured in ServiceNow.\n Ensure data integrity and accuracy across ServiceNow tables and integrations with upstream/downstream systems.\n Review and test configuration changes, updates, and platform upgrades including ServiceNow version upgrades and patches.\n Collaboration & Stakeholder Engagement\n Partner with the Lead Business Process Analyst to translate process requirements into testable acceptance criteria.\n Facilitate UAT sessions with business stakeholders; provide coaching and support to business testers.\n Communicate QA status, risks, and defect metrics to project teams and leadership in a clear and timely manner.\n Continuous Improvement\n Drive adoption of automated testing tools and frameworks within the ServiceNow environment.\n Actively expand automated test coverage across ServiceNow workflows, integrations, and regression suites using approved automation tools and frameworks.\n Identify opportunities to improve testing efficiency, coverage, and cycle time.\n Maintain QA documentation and contribute to a shared knowledge base.\n Mentorship & Leadership\n Provide guidance and mentorship to junior QA analysts and business testers.\n Serve as a QA subject matter expert for ServiceNow-related initiatives.\n Required Qualifications\n Bachelor s degree in Information Technology, Computer Science, Business Information Systems, or a related field (or equivalent work experience).\n 10 years of QA/testing experience in enterprise IT environments.\n 5 years of hands-on experience testing on the ServiceNow platform.\n Strong understanding of ServiceNow modules (ITSM required; HRSD, CSM, or ITOM a plus).\n Proficiency in writing test plans, test cases, and defect reports.\n Experience with Agile/Scrum delivery methodologies.\n Demonstrated experience creating, maintaining, and executing automated test scripts as part of enterprise QA delivery.\n Experience planning and executing system performance testing, including load, volume, scalability, and response-time validation for enterprise applications.\n Excellent analytical, problem-solving, and communication skills.\n Preferred Qualifications\n ServiceNow Certified System Administrator (CSA) or equivalent ServiceNow certification.\n ISTQB or similar QA certification.\n Experience with automated testing tools (e.g., ATF - Automated Test Framework within ServiceNow).\n Experience using performance testing or monitoring tools to analyze system behavior, identify bottlenecks, and validate readiness for production release.\n Familiarity with integration testing (REST/SOAP APIs, MID Server).\n Experience supporting large-scale ServiceNow implementations or platform upgrades.\n Competencies\n Attention to Detail\n Collaboration and Stakeholder Communication\n Accountability and Initiative\n Critical Thinking and Root-Cause Analysis\n Adaptability and ability to manage competing priorities\n Continuous Improvement Mindset\n Working Conditions\n Hybrid or remote-eligible per department guidelines.\n Occasional off-hours testing may be required during major releases or platform upgrades.",
+      "skills": [
+        "quality assurance",
+        "documentation"
+      ],
+      "experience": "10 yrs",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 71,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-20T06:58:31.568Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Ecolab",
+      "domain": "specialty chemical / water & hygiene",
+      "title": "ServiceNow Senior IT QA Analyst",
+      "location": "IND - Karnataka - Bangalore - EDC",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/IND---Karnataka---Bangalore---EDC/ServiceNow-Senior-IT-QA-Analyst_R00305102",
+      "reqId": "R00305102",
+      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/ServiceNow-Senior-IT-QA-Analyst_R00305102",
+      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/ServiceNow-Senior-IT-QA-Analyst_R00305102",
+      "description": "Senior IT QA Analyst\n \n Job Summary\n We are seeking a Sr IT QA Analyst to support quality assurance activities for enterprise technology initiatives, with a strong focus on the ServiceNow platform. In this individual contributor role, you will develop and execute test plans, validate requirements and user stories, document defects, support UAT, and contribute to reliable delivery across projects, releases, enhancements, and platform upgrades. You will partner closely with business stakeholders, process analysts, developers, and delivery teams to ensure solutions meet business requirements, user expectations, and quality standards before deployment. This position is ideal for a detail-oriented QA professional who can translate business needs into testable outcomes, communicate risks clearly, and help improve testing practices through strong execution and collaboration.\n \n Key Responsibilities\n Test Strategy & Planning\n Contribute to QA planning for ServiceNow projects, releases, and enhancements in collaboration with the Lead Business Process Analyst and delivery team.\n Develop test plans, test cases, and test scripts aligned to business requirements, user stories, and acceptance criteria.\n Apply established QA standards, templates, and best practices for the ServiceNow platform.\n Test Execution & Defect Management\n Execute functional, regression, integration, and user acceptance testing support for ServiceNow modules (e.g., ITSM, ITOM, HRSD, CSM, SPM).\n Identify, document, and track defects through the full lifecycle using ServiceNow or designated defect-tracking tools.\n Support defect prioritization and resolution by providing clear analysis, reproducible steps, and timely updates to development and configuration teams.\n Execute performance, load, and smoke testing as required.\n ServiceNow Platform QA\n Validate workflows, business rules, UI policies, notifications, and integrations configured in ServiceNow.\n Ensure data integrity and accuracy across ServiceNow tables and integrations with upstream/downstream systems.\n Review and test configuration changes, updates, and platform upgrades including ServiceNow version upgrades and patches.\n Collaboration & Stakeholder Engagement\n Collaborate with the Lead Business Process Analyst to translate process requirements into testable acceptance criteria.\n Participate in UAT sessions with business stakeholders and provide testing support to business users as needed.\n Communicate QA status, risks, and defect trends to project teams in a clear and timely manner.\n Continuous Improvement\n Support the use of automated testing tools and frameworks within the ServiceNow environment.\n Identify opportunities to improve testing efficiency, coverage, and cycle time.\n Maintain QA documentation and contribute to a shared knowledge base.\n Subject Matter Expertise\n Serve as a QA subject matter contributor for ServiceNow-related initiatives by sharing testing knowledge, risks, and recommendations with the project team.\n Contribute to team knowledge-sharing by documenting lessons learned, reusable test scenarios, and platform-specific QA considerations.\n Required Qualifications\n Bachelor s degree in Information Technology, Computer Science, Business Information Systems, or a related field (or equivalent work experience).\n 8 years of QA/testing experience in enterprise IT environments.\n 5 years of hands-on experience testing on the ServiceNow platform.\n Strong understanding of ServiceNow modules (ITSM required; HRSD, CSM, or ITOM a plus).\n Demonstrated experience creating, maintaining, and executing automated test scripts as part of enterprise QA delivery.\n Experience planning and executing system performance testing, including load, volume, scalability, and response-time validation for enterprise applications.\n Proficiency in writing test plans, test cases, and defect reports.\n Experience with Agile/Scrum delivery methodologies.\n Excellent analytical, problem-solving, and communication skills.\n Preferred Qualifications\n ServiceNow Certified System Administrator (CSA) or equivalent ServiceNow certification.\n ISTQB or similar QA certification.\n Experience with automated testing tools (e.g., ATF - Automated Test Framework within ServiceNow).\n Familiarity with integration testing (REST/SOAP APIs, MID Server).\n Experience supporting large-scale ServiceNow implementations or platform upgrades.\n Competencies\n Attention to Detail\n Collaboration and Stakeholder Communication\n Accountability and Initiative\n Critical Thinking and Root-Cause Analysis\n Adaptability and ability to manage competing priorities\n Continuous Improvement Mindset\n Working Conditions\n Hybrid or remote-eligible per department guidelines.\n Occasional off-hours testing may be required during major releases or platform upgrades.",
+      "skills": [
+        "quality assurance",
+        "documentation"
+      ],
+      "experience": "8 yrs",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 71,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-20T06:58:31.568Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Ecolab",
+      "domain": "specialty chemical / water & hygiene",
+      "title": "BI Lab Manager",
+      "location": "IND - Maharashtra - Pune",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/IND---Maharashtra---Pune/BI-Lab-Manager_R00302157",
+      "reqId": "R00302157",
+      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Maharashtra---Pune/BI-Lab-Manager_R00302157",
+      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Maharashtra---Pune/BI-Lab-Manager_R00302157",
+      "description": "Job Description\n \n Ecolab seeks a business-centric analytics professional who excels at turning ambiguous questions into actionable insights and has deep expertise in evolving those insights into scalable, production-ready solutions.\n \n This role is the leader of a small team that sits at the intersection of business strategy, data, and product thinking. The primary strength of this role is the ability to quickly understand business context, translate it into meaningful metrics and analyses, and deliver relevant outputs that move decision-making forward.\n In addition to leading the team, this individual will work iteratively with a variety of stakeholders across the enterprise. The day-to-day may include rapidly prototyping analyses, tools, or visualizations, refining them with stakeholders, and ultimately identifying which solutions should be scaled. As solutions mature, they will partner with BI developers and data engineers to operationalize them.\n \n The person in this role will either facilitate the start of scaled solutions or they may contribute to hands-on delivery of scaled solution.\n Success in this role is defined not by technical complexity, but by the ability to deliver relevant, impactful, data solutions.\n \n Key Responsibilities:\n Translate business needs into data-driven solutions Engage stakeholders to understand goals, context, and constraints\n Identify the most relevant questions, metrics, and drivers of value\n \n Rapidly prototype insights and analytical tools Move quickly from problem definition to gathering data to delivering an insight.\n Deliver early versions of analyses, dashboards, models, or lightweight tools either via PowerPoint, PowerBI, Streamlit, or custom AI tools.\n Iterate based on feedback to refine usefulness and clarity\n \n \n Apply the appropriate analytical approach Determine when to use visualization, statistical analysis, modeling, or simple heuristics to a business problem.\n Balance speed, rigor, and usability based on the situation (including the maturity of the question and the needs of the business).\n \n Perform data transformation and analysis Use SQL or Python to source, clean, and transform data into useable data for analysis. If engaged in scaling data transformation, leverage dbt to create a scaled and tested data model for consumption.\n \n Design meaningful metrics and outputs Define metrics that align with real business outcomes. Work with stakeholders to understand gaps in metric definitions or propose functional alternatives.\n Ensure outputs are interpretable, actionable, and relevant to business needs.\n \n Evolve prototypes into scalable solutions Translate prototypes into clear requirements for BI developers and data engineers\n Partner cross-functionally to scale solutions into production\n Sometimes contribute to scaled products.\n \n Operate flexibly between guidance and execution Provide direction and oversight when resources allow\n Contribute hands-on development when needed in resource-constrained environments\n \n Drive insight-led decision-making Use outputs to guide and advance stakeholder conversations\n Continuously refine questions and approaches through iteration\n \n Team Leadership Coach direct reports and “dotted line” analysts on ways to improve solution development.\n \n Required Qualifications:\n 12 years of experience in analytics, business intelligence, or data science\n 3-5 Years of Direct People Management Experience\n Strong proficiency in SQL for data extraction and transformation\n Proficiency in Python for data manipulation, analysis, or prototyping\n Experience with data visualization tools (e.g., Power BI, Tableau, Looker, or similar)\n Demonstrated ability to translate business problems into analytical approaches and solutions\n Experience working directly with stakeholders and iterating on analytical outputs\n Strong problem-framing and prioritization skills, with a focus on business impact\n Preferred Qualifications:\n Experience with dbt for data transformation and modeling\n Experience building lightweight applications or prototypes using tools such as Streamlit.\n Familiarity with semantic models in Snowflake\n Experience with AI-enabled analytics tools such as Snowflake Cortex Agent or Databricks Genie.\n Experience implementing or supporting data quality testing frameworks.\n Exposure to product-oriented thinking in analytics (e.g., scaling dashboards, tools, or data products)\n Ability to translate exploratory work into structured requirements for engineering teams\n Experience with GitHub or other CI/CD pipeline tools.\n Experience using Claude Code or similar GenAI development tools.",
+      "skills": [],
+      "experience": "3–5 yrs",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 67,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-20T06:58:31.570Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Ecolab",
+      "domain": "specialty chemical / water & hygiene",
+      "title": "Lead Business Process Analyst",
+      "location": "IND - Karnataka - Bangalore - EDC",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/IND---Karnataka---Bangalore---EDC/Lead-Business-Process-Analyst_R00305100-1",
+      "reqId": "R00305100",
+      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Lead-Business-Process-Analyst_R00305100-1",
+      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Lead-Business-Process-Analyst_R00305100-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 67,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-20T06:58:31.569Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Ecolab",
+      "domain": "specialty chemical / water & hygiene",
+      "title": "Principal Business Process Analyst-ServiceNow",
+      "location": "IND - Karnataka - Bangalore - EDC",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/IND---Karnataka---Bangalore---EDC/Principal-Business-Process-Analyst-ServiceNow_R00303765",
+      "reqId": "R00303765",
+      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Principal-Business-Process-Analyst-ServiceNow_R00303765",
+      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Principal-Business-Process-Analyst-ServiceNow_R00303765",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 67,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-20T06:58:31.569Z"
+    },
+    {
+      "source": "Workday",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Specialist I, QMDM",
+      "location": "Chennai (Guindy), India",
+      "postedText": "Posted 9 Days Ago",
+      "externalPath": "/job/Chennai-Guindy-India/Specialist-I--QMDM_R21084-1",
+      "reqId": "R21084",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Specialist-I--QMDM_R21084-1",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Specialist-I--QMDM_R21084-1",
+      "description": "Job Summary \nAre you passionate about service excellence? Would you love to work for a global organization that is doing more good for people and planet? IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products. Global Business Services: Delivering streamlined, scalable support—enhancing efficiency, compliance and service excellence across the company. The role is based in Chennai, India(hybrid role). Be part of a creative, solution-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration. \n \n Where You ll Make a Difference \n Ensure the accuracy, consistency, and integrity of Material and Quality Master Data across global manufacturing sites.\n Support critical business operations by maintaining high-quality master data that enables product creation, manufacturing, regulatory compliance, and customer satisfaction.\n Contribute to new product development by managing quality documentation, specifications, statements, and reports required by customers.\n Drive continuous improvement initiatives and support global master data transition projects across multiple regions.\n Collaborate with cross-functional stakeholders to resolve data issues, improve processes, and enhance operational efficiency.\n Play a key role in ensuring compliance with internal quality standards, regulatory requirements, and global business policies.\n What Makes You the Right Fit \n Bachelor s degree in Science, Chemistry, Food Technology, Engineering, Supply Chain, Business Administration, or a related field.\n Experience in Master Data Management, Quality Management, Supply Chain, Manufacturing Operations, or related business functions.\n Knowledge of SAP Material Master, Quality Management processes, and enterprise data management principles.\n Strong analytical and problem-solving skills with a high attention to detail.\n Ability to manage multiple priorities while maintaining accuracy and meeting service level agreements (SLAs).\n Excellent communication and stakeholder management skills with the ability to work across global teams and functions.\n Customer-focused mindset with a commitment to delivering high-quality service and support.\n How Would You Stand Out? \n Experience working with SAP Master Data Governance (MDG), Material Master, or Quality Management modules.\n Exposure to global manufacturing environments and cross-regional master data operations.\n Knowledge of regulatory documentation, religious certifications, tariff codes, trade compliance, or product compliance processes.\n Experience supporting data migration, system implementations, or master data transition projects.\n Proven track record of driving process improvements, automation initiatives, and data quality enhancements.\n Ability to train users, develop documentation, and support continuous improvement initiatives across the organization.\n Why Choose Us? \n At IFF, you ll be part of a global team that is shaping the future of food, beverage, health, biosciences, and consumer products. We foster a culture of innovation, collaboration, and continuous learning where every contribution matters. You ll have the opportunity to work on impactful global projects, collaborate with diverse teams across regions, and develop expertise in master data, quality management, and business operations while contributing to solutions that touch millions of lives every day.\n \n IFF is an Equal Opportunity Employer. \n   \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability. Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more \n   \n \n \n \n \n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
+      "skills": [
+        "compliance",
+        "documentation",
+        "SAP",
+        "stakeholder management"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 67,
+      "tier": "below",
+      "reasons": [
+        "title match",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-20T06:58:31.571Z"
     },
     {
       "source": "Workday",
@@ -1135,6 +1604,234 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-04T03:37:12.566Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Ecolab",
+      "domain": "specialty chemical / water & hygiene",
+      "title": "Representative, Procurement PMO Analytics Governance",
+      "location": "IND - Maharashtra - Pune",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/IND---Maharashtra---Pune/Representative--Procurement-PMO-Analytics-Governance_R00307971",
+      "reqId": "R00307971",
+      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Maharashtra---Pune/Representative--Procurement-PMO-Analytics-Governance_R00307971",
+      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Maharashtra---Pune/Representative--Procurement-PMO-Analytics-Governance_R00307971",
+      "description": "Representative, Procurement PMO Analytics Governance \n Location: Pune / Hybrid Function: Procurement Hub/PMO\n Shift : 4PM - 1 AM\n Job Characteristics \n Ecolab is seeking a Senior Representative, Procurement Analytics Governance to serve as a key liaison between Global Procurement and Analytics & Data Services (ADS). This role will support governance, prioritization, KPI reporting, and stakeholder communications for Procurement analytics, reporting, and data initiatives.\n The successful candidate will help drive visibility into business priorities, maintain performance reporting, coordinate governance activities, and support the effective delivery of analytics solutions that enable Procurement decision-making and operational excellence.\n What You Will Do \n Serve as the primary point of coordination between Procurement stakeholders and ADS teams.\n Support governance processes that align analytics and reporting initiatives with Procurement leadership.\n Develop and maintain KPI dashboards, scorecards, and performance reporting for Procurement leadership.\n Track project demand, backlog health, service level attainment, and delivery performance.\n Prepare governance meeting materials, status updates, and executive reporting.\n Monitor project milestones, risks, issues, and action items to ensure visibility and accountability.\n Facilitate communication of priorities, timelines, and project status across stakeholder groups.\n Analyze performance trends and provide recommendations to improve reporting, governance, and operational effectiveness.\n Drive continuous improvement opportunities that enhance transparency, stakeholder experience, and business value.\n Support adoption of standardized governance, intake, and prioritization processes.\n Minimum Qualifications \n Bachelor s degree in Business, Supply Chain, Procurement, Analytics or related field.\n 5 years of experience in Procurement, Analytics, Business Operations, Reporting, Project Coordination, or related functions.\n Experience developing and maintaining KPI reporting and dashboards.\n Strong analytical, organizational, and problem-solving capabilities.\n Excellent communication and stakeholder management skills.\n Proficiency in Microsoft Excel, PowerPoint, and reporting tools.\n Preferred Qualifications \n Experience supporting Procurement, Supply Chain, Shared Services, or Analytics organizations.\n Experience with Power BI, Power Platform, or similar reporting tools.\n Knowledge of governance, portfolio management, demand management, or continuous improvement methodologies.\n Experience working in a cross-functional, global environment.\n Position Impact \n This role will help improve visibility, prioritization, and alignment between Procurement and ADS by providing governance support, performance reporting, and stakeholder engagement that drive successful execution of Procurement analytics initiatives.\n Typical Annual Objectives \n Increase visibility of Procurement demand and analytics delivery performance.\n Deliver accurate and actionable KPI reporting to stakeholders and leadership.\n Improve stakeholder communication and governance effectiveness.\n Support on-time delivery of analytics and reporting initiatives.\n Drive continuous improvement in governance, reporting, and prioritization processes.\n This version is concise enough for a careers site while still clearly differentiating the role as a business-facing governance and analytics coordination position , rather than a technical analyst or project manager role.",
+      "skills": [
+        "Excel",
+        "stakeholder management"
+      ],
+      "experience": "5 yrs",
+      "salary": {
+        "display": "Expected ₹8–14 LPA",
+        "minLPA": 8,
+        "maxLPA": 14,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 60,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-20T06:58:31.569Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Viatris",
+      "domain": "pharma",
+      "title": "Senior Analyst, Pricing Analytics",
+      "location": "United States Remote Office",
+      "postedText": "Posted 25 Days Ago",
+      "externalPath": "/job/United-States-Remote-Office/Senior-Analyst--Pricing-Analytics_R5676185",
+      "reqId": "R5676185",
+      "url": "https://viatris.wd5.myworkdayjobs.com/en-US/External/job/United-States-Remote-Office/Senior-Analyst--Pricing-Analytics_R5676185",
+      "applyUrl": "https://viatris.wd5.myworkdayjobs.com/en-US/External/job/United-States-Remote-Office/Senior-Analyst--Pricing-Analytics_R5676185",
+      "description": "Mylan Pharmaceuticals Inc. \n Viatris is a global healthcare company uniquely positioned to bridge the traditional divide between generics and brands, combining the best of both to more holistically address healthcare needs globally. With a mission to empower people worldwide to live healthier at every stage of life, we provide access at scale, currently supplying high-quality medicines to approximately 1 billion patients around the world annually and touching all of life s moments, from birth to the end of life, acute conditions to chronic diseases. \n \n We have been included on number of award lists that demonstrate the impact we are making. \n \n \n Every day, we rise to the challenge to make a difference and here’s how the Senior Analyst, Pricing Analytics role will make an impact:\n  \n Key responsibilities for this role include:\n Analyze portfolio, market, and operational data to identify opportunities, assess product performance and profitability, and inform pricing and commercial strategy.  Develop clear reporting and visualizations that turn complex data into timely, actionable insights for business leaders.\n Perform job functions in accordance with all applicable Standard Operating Procedures (SOP), federal and state laws, Occupational Safety and Health Administration (OSHA) guidelines, health authority regulations, and departmental processes. Work with leadership to understand and develop actionable insights from existing internal and external datasets available throughout the company to support product strategy and business decisions.\n Coordinate and build strong working relationships with various internal commercial and technical organizations.\n Monitor product performance by conducting extensive numerical analysis including sales, margin, market share, volume and inventory levels.\n Proactively evaluate the portfolio to identify opportunities of growth to enhance the business.\n Contribute to the development and improvement of analytics, internal reporting, and market intelligence.\n \n Collaborate with colleagues to combine market intelligence, internal data, and knowledge of Viatris’ U.S. product portfolio. Track performance against commercial goals and marketing initiatives and provide timely insights into product and franchise profitability.\n Complete Ad Hoc analysis and reports.\n Prepare, integrate and analyze large datasets using data management, query, spreadsheet and business intelligence tools. Identify trends, validate data, and communicate findings clearly.\n Develop and improve dashboards, recurring reports, variance analyses, and automated reporting processes. Apply appropriate analytical methods, including regression analysis, to answer business questions and support decision-making.\n Use approved AI-enabled tools, including generative AI assistants, where appropriate to support research, data analysis, documentation and reporting. Validate AI-generated outputs, apply sound business judgement, and protect confidential and sensitive information.\n   \n The minimum qualifications for this role are:\n Minimum of a Bachelor s degree (or equivalent) and 2-4 years of experience.  However, a combination of experience and/or education will be taken into consideration.  4-6 years of relevant experience preferred. A Master s degree (or equivalent) and experience in a data management or analytics focused role preferred.  However, a combination of experience and/or education will be taken into consideration.\n Advanced Microsoft Excel skills and the ability to analyze, interpret, and visualize data. Experience working with large datasets and data processing or analytics tools. Experience with SQL, Python, R or comparable tools is preferred. Familiarity with business intelligence and data visualization concepts is preferred; ability to learn new tools is required. Generic pharmaceutical industry knowledge preferred. Ability to learn the interdependent market variables surrounding the products offered by Viatris’ subsidiaries, and the market channels in which they operate. Ability to perform business analytics relevant to the Pharmaceutical industry.\n Must possess willingness to learn business intelligence tools such as Fabric, Alteryx and PowerBI. Skilled in the areas of product profitability analysis and reporting. Able to assess complex business issues that require collaboration with multiple areas of the business, as well as articulate these business issues to management in a professional manner. Highly analytical, intellectually curious, detail-oriented, and organized. Able to manage multiple projects in a fast-paced, results-oriented business environment. Strong communication and interpersonal skills required. Proficiency in speaking, comprehending, reading and writing English is required.\n Position functions semi-autonomously.\n Ability to read and interpret complex business and/or technical documents.  Ability to write comprehensive reports and detailed business correspondence.  Ability to work with groups of people such as other departments and communicate known concepts.  Ability to present to a group of departments.\n Ability to perform computations such as percentages, ratios, and rates. \n Ability to solve problems with a variety of concrete variables through semi-standardized solutions that require some ingenuity and analysis.  Ability to draw inferences and follow prescribed and detailed procedures to solve moderately complex problems.\n Typically sitting at a desk or table.  Intermittently sitting, standing, walking or stooping.\n Exact compensation may vary based on items such as skills, experience and location. The salary range for this position is: $55,000 - $105,000.\n \n At Viatris, we offer competitive salaries, benefits and an inclusive environment where you can use your experiences, perspectives and skills to help make an impact on the lives of others. \n \n Viatris is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, national origin, religion, age, color, sex, sexual orientation, gender identity, gender expression, disability, or protected veteran status, or any other characteristic protected by local, state, or federal laws, rules, or regulations. \n \n \n#LI-Remote",
+      "skills": [
+        "OSHA",
+        "health authority",
+        "documentation",
+        "Excel",
+        "data analysis"
+      ],
+      "experience": "2–4 yrs",
+      "salary": {
+        "display": "$55,000 - $105,000",
+        "minLPA": null,
+        "maxLPA": null,
+        "actual": true,
+        "note": "overseas currency"
+      },
+      "score": 59,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "remote"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-20T06:58:31.589Z"
+    },
+    {
+      "source": "Workday",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Analyst II, READI",
+      "location": "Chennai (Guindy), India",
+      "postedText": "Posted 9 Days Ago",
+      "externalPath": "/job/Chennai-Guindy-India/Analyst-II--READI_R22517",
+      "reqId": "R22517",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Analyst-II--READI_R22517",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Analyst-II--READI_R22517",
+      "description": "Job Summary \nIFF is a global leader in Flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products. Global Business Services: Delivering streamlined, scalable support—enhancing efficiency, compliance and service excellence across the company. The role is based in Chennai , India . Be part of a solution oriented and advanced team where together we can achieve greatness and make a real impact. Your potential is our inspiration. \n \n Where You ll Make a Difference \n Deliver expert analytical support to global manufacturing, quality, and innovation teams.\n Interpret GC and GC-MS data to drive quality and material disposition decisions.\n Investigate quality deviations, OOS results, and customer complaints to minimize risk.\n Partner with cross-functional stakeholders to resolve technical and quality challenges.\n Support continuous improvement and digital initiatives that enhance operational efficiency.\n What Makes You the Right Fit \n Bachelor’s degree in Chemistry, Analytical Chemistry, Biotechnology, Food Science, or a related field.\n 2 years of experience in analytical laboratories, quality, or chromatography-based roles.\n Hands-on experience with GC and/or GC-MS instrumentation and data interpretation.\n Strong problem-solving, analytical thinking, and root-cause investigation skills.\n Excellent communication skills with the ability to work across global teams.\n How Would You Stand Out? \n Experience with Power BI, SQL, Python, Power Automate, or similar analytics tools.\n Knowledge of statistical analysis, trend monitoring, and data-driven decision-making.\n Experience building dashboards, KPI reports, or automated reporting solutions.\n Exposure to laboratory informatics, digital transformation, or automation projects.\n Background in flavors, fragrances, food, pharmaceutical, or specialty chemical industries.\n Why Choose Us? \n Join a global leader in Taste, Scent, Food Ingredients, and Health & Biosciences.\n Work with diverse international teams on impactful business-critical projects.\n Gain exposure to advanced analytical technologies and global quality operations.\n Access continuous learning, career growth, and professional development opportunities.\n Be part of an innovative, collaborative culture focused on scientific excellence and customer success.\n IFF is an Equal Opportunity Employer. \n   \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability. Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more \n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
+      "skills": [
+        "compliance"
+      ],
+      "experience": "2 yrs",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 58,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-20T06:58:31.571Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Ecolab",
+      "domain": "specialty chemical / water & hygiene",
+      "title": "Business process Analyst-ServiceNow",
+      "location": "IND - Karnataka - Bangalore - EDC",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/IND---Karnataka---Bangalore---EDC/Business-process-Analyst-ServiceNow_R00303769",
+      "reqId": "R00303769",
+      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Business-process-Analyst-ServiceNow_R00303769",
+      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Karnataka---Bangalore---EDC/Business-process-Analyst-ServiceNow_R00303769",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 56,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-20T06:58:31.568Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Ecolab",
+      "domain": "specialty chemical / water & hygiene",
+      "title": "Intercompany Accounting Analyst",
+      "location": "IND - Maharashtra - Pune",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/IND---Maharashtra---Pune/Intercompany-Accounting-Analyst_R00299211",
+      "reqId": "R00299211",
+      "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Maharashtra---Pune/Intercompany-Accounting-Analyst_R00299211",
+      "applyUrl": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/IND---Maharashtra---Pune/Intercompany-Accounting-Analyst_R00299211",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 56,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-20T06:58:31.570Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Parexel",
+      "domain": "pharma / CRO",
+      "title": "Investigator Financial Analyst II",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 29 Days Ago",
+      "externalPath": "/job/India---Hyderabad/Investigator-Financial-Analyst-II_R0000047065",
+      "reqId": "R0000047065",
+      "url": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/India---Hyderabad/Investigator-Financial-Analyst-II_R0000047065",
+      "applyUrl": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/India---Hyderabad/Investigator-Financial-Analyst-II_R0000047065",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 56,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-20T06:58:31.572Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Parexel",
+      "domain": "pharma / CRO",
+      "title": "Data Surveillance Analyst",
+      "location": "United States - Remote",
+      "postedText": "Posted 17 Days Ago",
+      "externalPath": "/job/United-States---Remote/Data-Surveillance-Analyst_R0000048133",
+      "reqId": "R0000048133",
+      "url": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/Data-Surveillance-Analyst_R0000048133",
+      "applyUrl": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/Data-Surveillance-Analyst_R0000048133",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 53,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "remote"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-20T06:58:31.572Z"
     }
   ]
 }
