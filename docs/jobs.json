@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-21T07:45:10.629Z",
+  "generatedAt": "2026-12-21T09:46:31.829Z",
   "profile": "Regulatory Analyst — chemical / pharma",
   "resumeLoaded": false,
   "candidate": null,
   "counts": {
     "total": 34,
-    "goal": 23,
+    "goal": 21,
     "target": 0,
-    "below": 11,
+    "below": 13,
     "overseas": 0,
-    "new": 5,
+    "new": 4,
     "strong": 0,
     "stretch": 0,
     "reach": 0
@@ -22,7 +22,7 @@
       "domain": "specialty chemical",
       "title": "Manager Product Stewardship",
       "location": "IN-HYDERABAD-DIVYASHREE",
-      "postedText": "Posted 2 Days Ago",
+      "postedText": "Posted 3 Days Ago",
       "externalPath": "/job/IN-HYDERABAD-DIVYASHREE/Manager-Product-Stewardship_2026-0391",
       "reqId": "2026 - 0391",
       "url": "https://ashland.wd12.myworkdayjobs.com/en-US/AshlandCareers1/job/IN-HYDERABAD-DIVYASHREE/Manager-Product-Stewardship_2026-0391",
@@ -72,7 +72,7 @@
       "domain": "pharma / CRO",
       "title": "CMC Product Lead (Regulatory Consultant in Argentina)",
       "location": "ARG-Remote",
-      "postedText": "Posted 12 Days Ago",
+      "postedText": "Posted 13 Days Ago",
       "externalPath": "/job/ARG-Remote/CMC-Product-Lead--Regulatory-Consultant-in-Argentina-_25114941-1",
       "reqId": "25114941",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/ARG-Remote/CMC-Product-Lead--Regulatory-Consultant-in-Argentina-_25114941-1",
@@ -148,7 +148,7 @@
       "domain": "pharma / CRO",
       "title": "RA Regulatory Lead (Regulatory Consultant in Argentina)",
       "location": "ARG-Remote",
-      "postedText": "Posted 12 Days Ago",
+      "postedText": "Posted 13 Days Ago",
       "externalPath": "/job/ARG-Remote/RA-Regulatory-Lead--Regulatory-Consultant-in-Argentina-_25114939",
       "reqId": "25114939",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/ARG-Remote/RA-Regulatory-Lead--Regulatory-Consultant-in-Argentina-_25114939",
@@ -228,7 +228,7 @@
       "domain": "pharma / CRO",
       "title": "Regulatory Labelling Product Lead (Regulatory Consultant in Argentina)",
       "location": "ARG-Remote",
-      "postedText": "Posted 12 Days Ago",
+      "postedText": "Posted 13 Days Ago",
       "externalPath": "/job/ARG-Remote/Regulatory-Labelling-Product-Lead--Regulatory-Consultant-in-Argentina-_25114947",
       "reqId": "25114947",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/ARG-Remote/Regulatory-Labelling-Product-Lead--Regulatory-Consultant-in-Argentina-_25114947",
@@ -394,7 +394,7 @@
       "domain": "pharma / CRO",
       "title": "Sr. / Principal Medical Writer (Regulatory focus) - Sponsor-dedicated; NA/CAN/UK",
       "location": "CAN-Remote",
-      "postedText": "Posted 19 Days Ago",
+      "postedText": "Posted 20 Days Ago",
       "externalPath": "/job/CAN-Remote/Sr---Principal-Medical-Writer--Regulatory-focus----Sponsor-dedicated--NA-CAN-UK_25115166",
       "reqId": "25115166",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/CAN-Remote/Sr---Principal-Medical-Writer--Regulatory-focus----Sponsor-dedicated--NA-CAN-UK_25115166",
@@ -433,56 +433,22 @@
     },
     {
       "source": "Workday",
-      "company": "Viatris",
+      "company": "BMS",
       "domain": "pharma",
-      "title": "Associate Manager, Regulatory Affairs",
-      "location": "United States Remote Office; Washington, District of Columbia, USA",
-      "postedText": "Posted 19 Days Ago",
-      "externalPath": "/job/Washington-District-of-Columbia-USA/Associate-Manager--Regulatory-Affairs_R5675905",
-      "reqId": "R5675905",
-      "url": "https://viatris.wd5.myworkdayjobs.com/en-US/External/job/Washington-District-of-Columbia-USA/Associate-Manager--Regulatory-Affairs_R5675905",
-      "applyUrl": "https://viatris.wd5.myworkdayjobs.com/en-US/External/job/Washington-District-of-Columbia-USA/Associate-Manager--Regulatory-Affairs_R5675905",
+      "title": "Manager II, Data Analyst/Engineer",
+      "location": "Hyderabad - TS - IN",
+      "postedText": "Posted 3 Days Ago",
+      "externalPath": "/job/Hyderabad---TS---IN/Manager-II--Advanced-Capabilities-COE_R1606030",
+      "reqId": "R1606030",
+      "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Hyderabad---TS---IN/Manager-II--Advanced-Capabilities-COE_R1606030",
+      "applyUrl": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Hyderabad---TS---IN/Manager-II--Advanced-Capabilities-COE_R1606030",
       "description": null,
-      "skills": [
-        "regulatory affairs"
-      ],
+      "skills": [],
       "experience": "—",
       "salary": {
         "display": "Expected ₹20–38 LPA",
         "minLPA": 20,
         "maxLPA": 38,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 89,
-      "tier": "goal",
-      "reasons": [
-        "title match",
-        "domain fit",
-        "remote",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-21T07:45:10.619Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Novartis",
-      "domain": "pharma",
-      "title": "Senior Data Analyst",
-      "location": "Hyderabad (Office)",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Hyderabad-Office/Senior-Data-Analyst_REQ-10092508",
-      "reqId": "REQ-10092508",
-      "url": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Hyderabad-Office/Senior-Data-Analyst_REQ-10092508",
-      "applyUrl": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Hyderabad-Office/Senior-Data-Analyst_REQ-10092508",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
         "actual": false,
         "note": "estimated from seniority + India market"
       },
@@ -495,7 +461,7 @@
         "≥15 LPA"
       ],
       "isNew": true,
-      "firstSeen": "2026-12-21T07:45:10.606Z"
+      "firstSeen": "2026-12-21T09:46:31.795Z"
     },
     {
       "source": "Workday",
@@ -532,7 +498,7 @@
         "domain fit",
         "≥15 LPA"
       ],
-      "isNew": true,
+      "isNew": false,
       "firstSeen": "2026-12-21T07:45:10.610Z"
     },
     {
@@ -611,38 +577,6 @@
     },
     {
       "source": "Workday",
-      "company": "Viatris",
-      "domain": "pharma",
-      "title": "Director, Regulatory Strategist",
-      "location": "Sandwich, England, United Kingdom; Hatfield, England, United Kingdom; United Kingdom Remote Office; Northern Cross, Dublin, Ireland",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Northern-Cross-Dublin-Ireland/Director--Regulatory-Strategist_R5675490",
-      "reqId": "R5675490",
-      "url": "https://viatris.wd5.myworkdayjobs.com/en-US/External/job/Northern-Cross-Dublin-Ireland/Director--Regulatory-Strategist_R5675490",
-      "applyUrl": "https://viatris.wd5.myworkdayjobs.com/en-US/External/job/Northern-Cross-Dublin-Ireland/Director--Regulatory-Strategist_R5675490",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹30–55 LPA",
-        "minLPA": 30,
-        "maxLPA": 55,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 82,
-      "tier": "goal",
-      "reasons": [
-        "title match",
-        "domain fit",
-        "remote",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-21T07:45:10.619Z"
-    },
-    {
-      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Principal Medical Writer ( Regulatory submission writing)",
@@ -684,7 +618,7 @@
       "domain": "pharma / CRO",
       "title": "Regulatory Consultant (RA Biologics exp / EU market)",
       "location": "",
-      "postedText": "Posted 3 Days Ago",
+      "postedText": "Posted 4 Days Ago",
       "externalPath": "/job/Regulatory-Consultant---EU-Centralized-Regulatory-Procedure-experience---office-based-_25112537",
       "reqId": "25112537",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/Regulatory-Consultant---EU-Centralized-Regulatory-Procedure-experience---office-based-_25112537",
@@ -726,7 +660,7 @@
       "domain": "pharma / CRO",
       "title": "Senior Medical Editor (QC and Regulatory Editing)",
       "location": "",
-      "postedText": "Posted 13 Days Ago",
+      "postedText": "Posted 14 Days Ago",
       "externalPath": "/job/Senior-Medical-Editor--QC-and-Regulatory-Editing-_25113892-1",
       "reqId": "25113892",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/Senior-Medical-Editor--QC-and-Regulatory-Editing-_25113892-1",
@@ -759,11 +693,42 @@
     },
     {
       "source": "Workday",
+      "company": "BMS",
+      "domain": "pharma",
+      "title": "Business Analyst, Product Management",
+      "location": "Hyderabad - TS - IN",
+      "postedText": "Posted Today",
+      "externalPath": "/job/Hyderabad---TS---IN/Business-Analyst--Product-Management_R1609502",
+      "reqId": "R1609502",
+      "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Hyderabad---TS---IN/Business-Analyst--Product-Management_R1609502",
+      "applyUrl": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Hyderabad---TS---IN/Business-Analyst--Product-Management_R1609502",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 79,
+      "tier": "below",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-21T09:46:31.796Z"
+    },
+    {
+      "source": "Workday",
       "company": "Ashland",
       "domain": "specialty chemical",
       "title": "Senior Associate/Analyst- GL Accounting",
       "location": "IN-HYDERABAD-DIVYASHREE",
-      "postedText": "Posted 23 Days Ago",
+      "postedText": "Posted 24 Days Ago",
       "externalPath": "/job/IN-HYDERABAD-DIVYASHREE/Senior-Associate-Analyst--GL-Accounting_2026-0686",
       "reqId": "2026 - 0686",
       "url": "https://ashland.wd12.myworkdayjobs.com/en-US/AshlandCareers1/job/IN-HYDERABAD-DIVYASHREE/Senior-Associate-Analyst--GL-Accounting_2026-0686",
@@ -794,6 +759,41 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-05T09:40:42.855Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Syneos",
+      "domain": "pharma / CRO",
+      "title": "CRA SSU with at least 2 years of regulatory experience - Sponsor dedicated - Argentina Client Based",
+      "location": "ARG-Remote",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/ARG-Remote/CRA-SSU-with-at-least-2-years-of-regulatory-experience---Sponsor-dedicated---Argentina-Client-Based_25105638",
+      "reqId": "25105638",
+      "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/ARG-Remote/CRA-SSU-with-at-least-2-years-of-regulatory-experience---Sponsor-dedicated---Argentina-Client-Based_25105638",
+      "applyUrl": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/ARG-Remote/CRA-SSU-with-at-least-2-years-of-regulatory-experience---Sponsor-dedicated---Argentina-Client-Based_25105638",
+      "description": "CRA SSU with at least 2 years of regulatory experience - Sponsor dedicated - Argentina Client Based \n Syneos Health® is a leading fully integrated biopharmaceutical solutions organization built to accelerate customer success. We translate unique clinical, medical affairs and commercial insights into outcomes to address modern market realities.  \n Our Clinical Development model brings the customer and the patient to the center of everything that we do. We are continuously looking for ways to simplify and streamline our work to not only make Syneos Health easier to work with, but to make us easier to work for.\n \n Whether you join us in a Functional Service Provider partnership or a Full-Service environment, you’ll collaborate with passionate problem solvers, innovating as a team to help our customers achieve their goals. We are agile and driven to accelerate the delivery of therapies, because we are passionate to change lives.\n \n Discover what our 29,000 employees, across 110 countries already know: \n \n WORK HERE MATTERS EVERYWHERE \n \n Why Syneos Health\n We are passionate about developing our people, through career development and progression; supportive and engaged line management; technical and therapeutic area training; peer recognition and total rewards program.\n We are committed to our Total Self culture – where you can authentically be yourself. Our Total Self culture is what unites us globally, and we are dedicated to taking care of our people. \n We are continuously building the company we all want to work for and our customers want to work with. Why? Because when we bring together diversity of thoughts, backgrounds, cultures, and perspectives – we’re able to create a place where everyone feels like they belong. \n \n Job Responsibilities \n \n • General – Responsible for providing quality on deliverables at the country level and follows project requirements and applicable country rules, with oversight from the SSU Country Manager. • Works within the forecasted submission/approval timelines and ensures they are complied with and tracks milestone progress in agreed upon SSU tracking system in real time; if forecasted timelines are not reached provides clear rationale for delays, assists with contingency plan to mitigate impact, and escalates the issue as soon as identified. • Monitors basic financial aspects of the project and the number of hours/tasks available per contract; escalates discrepancies in a timely fashion. • Reviews and complies with Standard Operating Procedures (SOPs) and Work Instructions (WIs) in a timely manner, keeps training records updated accordingly and ensures timesheet compliance. • Ensure all relevant documents are submitted to the Trial Master File (TMF) as per Company SOP/Sponsor requirements. • Responsible for one or more of the following functions at the country level: Local Submissions Specialist - Follows the project direction provided by the designated country start-up advisor (CSA) and SAM. May serve as a point of contact for the SAM/PM (or designee) during start-up on allocated projects. Compiles and/or reviews essential document packages for site activation and may also be involved in essential document collection from site.\n Prepares and submits Central EC Applications, Local EC Applications, RA Applications, and other local regulatory authorities or hospital approval submissions as required and under supervision. Prepares ongoing submissions, amendments, and periodic notifications required by central and local EC and RA, and other local regulatory authorities as needed within the country; includes safety notifications as required by local rules, with oversight from the SSU Country Manager.\n May act as liaison and facilitator between investigational sites and functional leads for related tasks and/or issues. Oversee site activation end to end process at country/ site level.\n Local Site ID and Feasibility Support – Provides support with site selection lead and PM/SAM to ensure that the appropriate sites are selected for individual studies based on the requirements of the clinical trial.\n May be asked to perform: Local Investigator Contract and Budget Negotiator – Supports the SAM to agree on country template contract and budget. Assists in producing site-specific contracts from country template. Under supervision assist in negotiations of budget and contract with site and via Site Contracts Service Centre and SAM lead with Sponsor until resolution of issues and contract execution. Assists with quality control and arranges execution of CTAs as well as archival of documents into repositories and capture of metadata.\n \n \n \n Get to know Syneos Health \n Over the past 5 years, we have worked with 94% of all Novel FDA Approved Drugs, 95% of EMA Authorized Products and over 200 Studies across 73,000 Sites and 675,000 Trial patients.\n \n No matter what your role is, you’ll take the initiative and challenge the status quo with us in a highly competitive and ever-changing environment. Learn more about Syneos Health.\n \n http://www.syneoshealth.com \n \n Additional Information \n Tasks, duties, and responsibilities as listed in this job description are not exhaustive.  The Company, at its sole discretion and with no prior notice, may assign other tasks, duties, and job responsibilities. Equivalent experience, skills, and/or education will also be considered so qualifications of incumbents may differ from those listed in the Job Description.  The Company, at its sole discretion, will determine what constitutes as equivalent to the qualifications described above.   Further, nothing contained herein should be construed to create an employment contract.  Occasionally, required skills/experiences for jobs are expressed in brief terms.  Any language contained herein is intended to fully comply with all obligations imposed by the legislation of each country in which it operates, including the implementation of the EU Equality Directive, in relation to the recruitment and employment of its employees.  The Company is committed to compliance with the Americans with Disabilities Act, including the provision of reasonable accommodations, when appropriate, to assist employees or applicants to perform the essential functions of the job.",
+      "skills": [
+        "FDA",
+        "EMA",
+        "compliance"
+      ],
+      "experience": "2+ yrs",
+      "salary": {
+        "display": "Expected ₹8–14 LPA",
+        "minLPA": 8,
+        "maxLPA": 14,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 77,
+      "tier": "below",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "remote"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-21T09:46:31.807Z"
     },
     {
       "source": "Workday",
@@ -916,7 +916,7 @@
       "domain": "pharma / CRO",
       "title": "SSU & Regulatory Coordinator (Contract Management Assistant) – Italian, Czech or Hungarian Language",
       "location": "SRB-Remote",
-      "postedText": "Posted 4 Days Ago",
+      "postedText": "Posted 5 Days Ago",
       "externalPath": "/job/SRB-Remote/SSU---Regulatory-Coordinator--Contract-Management-Assistant----Italian--Czech-or-Hungarian-Language_25114430",
       "reqId": "25114430",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/SRB-Remote/SSU---Regulatory-Coordinator--Contract-Management-Assistant----Italian--Czech-or-Hungarian-Language_25114430",
@@ -984,42 +984,11 @@
     },
     {
       "source": "Workday",
-      "company": "GSK",
-      "domain": "pharma",
-      "title": "Engineer - Technical SME, Engineering, EHS & Sustainability",
-      "location": "India - Telangana - Hyderabad",
-      "postedText": "Posted 2 Days Ago",
-      "externalPath": "/job/India---Telangana---Hyderabad/Engineer---Technical-SME--EHS---Sustainability_451054",
-      "reqId": "451054",
-      "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/India---Telangana---Hyderabad/Engineer---Technical-SME--EHS---Sustainability_451054",
-      "applyUrl": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/India---Telangana---Hyderabad/Engineer---Technical-SME--EHS---Sustainability_451054",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹8–14 LPA",
-        "minLPA": 8,
-        "maxLPA": 14,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 74,
-      "tier": "below",
-      "reasons": [
-        "title match",
-        "domain fit",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-21T07:45:10.619Z"
-    },
-    {
-      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Country Regulatory Specialist",
       "location": "",
-      "postedText": "Posted 16 Days Ago",
+      "postedText": "Posted 17 Days Ago",
       "externalPath": "/job/Country-Regulatory-Specialist_25114615",
       "reqId": "25114615",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/Country-Regulatory-Specialist_25114615",
@@ -1088,44 +1057,6 @@
     },
     {
       "source": "Workday",
-      "company": "BMS",
-      "domain": "pharma",
-      "title": "As-Built Model Management Analyst",
-      "location": "Hyderabad - TS - IN",
-      "postedText": "Posted 3 Days Ago",
-      "externalPath": "/job/Hyderabad---TS---IN/As-Built-Model-Management-Analyst_R1609608-1",
-      "reqId": "R1609608",
-      "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Hyderabad---TS---IN/As-Built-Model-Management-Analyst_R1609608-1",
-      "applyUrl": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Hyderabad---TS---IN/As-Built-Model-Management-Analyst_R1609608-1",
-      "description": "At Bristol Myers Squibb, our employees often ask, “Who are you working for?”—a question that fuels collaboration, accountability, and urgency in our work. Our purpose-driven culture inspires us to discover, develop, and deliver innovative medicines to prevail over serious diseases. We offer uniquely interesting and meaningful work, opportunities for growth, and a supportive environment that values inclusion, wellbeing, flexibility, and comprehensive benefits. This is work that transforms the lives of patients, and the careers of those who do it.\n Position Overview \n The As-Built Model Management Analyst supports Global Product Development & Supply’s (PDS) Global Technical Services (GTS) group in enabling the BMS digital transformation initiative. Part of the centralized GTS hub in Hyderabad, the role operates as a trusted extension of the US-based Strategy & Operations and Global Facilities Organization (GFO) teams. Sitting at the intersection of capital delivery, engineering data, and facilities operations, it ensures that data created during construction becomes a lasting, usable asset after handover.\n Purpose of the Role \n This role shortens the time from project close-out to a fully usable facilities record and closes the data gaps that force facilities teams to rebuild asset information from scratch. The incumbent will establish the as-built handover standard for a global network, delivering faster handover, lower lifecycle costs, better audit readiness, and reliable asset records. As the critical bridge between capital project delivery and facilities operations, the role turns third-party contractor data into standardized, maintainable records in BMS’s facilities systems, while supporting similar initiatives with a continuous improvement mindset.\n Key Responsibilities \n Automate, Validate & Transfer\n Standardize and progressively automate the transfer of as-built data (e.g., from AutoCAD, Revit, Navisworks, SmartPlant into BMS platforms) using scripting, templates, and integration workflows to reduce manual effort and turnaround time\n Validate data completeness and integrity at each transfer and after handover, logging source, destination, version, and timestamp\n Work directly with external contractors to obtain, reconcile, and confirm final deliverables\n Data Translation & Normalization\n Translate project data structures, naming conventions, and formats into BMS facilities standards\n Convert project-centric records (equipment tags, P&IDs, layout drawings) into operational data suitable for CMMS, BIM, or CAFM platforms\n Resolve discrepancies between contractor deliverables and BMS data schemas\n Apply BMS taxonomy, classification, and metadata standards to all ingested records\n Facilities Data Integration & Handover\n Own and standardize the handover process from capital project close-out to facilities operations\n Partner with Facilities Operations to keep as-built data accessible, accurate, and usable for maintenance and space management\n Lead data quality audits and continuous improvement initiatives\n Data Governance & Quality\n Apply data governance practices (quality checks, documentation, access control, stewardship) to ensure the accuracy, integrity, and compliance of as-built data\n Refine, track and report handover KPIs, such as cycle time, data completeness, and discrepancies per project\n Capture lessons learned and best practices for contractor data deliverables in a central repository\n Handle confidential and sensitive information with discretion, in line with organizational policies and applicable regulations\n Stakeholder Coordination\n Serve as primary contact among contractors, capital project managers, and facilities/IT teams for data handover\n Communicate BMS data requirements and standards to contractors at project initiation\n Coordinate with contractors and teams across Europe and the US, with some working-hour overlap as needed\n Partner with the Senior Technical Lead, BIM & Digital Building Assets, who owns the standards, the federated As Maintained models, and the quality bar, and is the escalation point for this role\n Other Initiatives\n Support future Technical Services initiatives as needed\n Stay current on AI, analytics, and digital operations trends, and implement improvements to as-built data workflows\n Reporting Relationship\n Reports to the Associate Director, Global Technical Services Global Capabilities Center (or designee)\n Works collaboratively with the Senior Technical Lead, BIM & Digital Building Assets, GFO and Facilities Operations teams, capital project managers, IT, and external contractors\n Work Timing & Schedule\n Core Hours: 11:30 AM to 8:00 PM IST (Monday–Friday)\n Mid-day shift provides a consistent 3 to 4-hour overlap with the US Eastern team for collaboration and daily syncs, with a high degree of autonomy for the rest of the workday\n Qualifications & Experience \n Required\n Bachelor’s degree in Engineering, Architecture, Facilities Management, Construction Management, Information Management, or a related field\n 3–5 years of experience in facilities data management, engineering documentation, or capital project support\n Proficiency in Autodesk BIM/CAD tools (Revit, AutoCAD, Navisworks) or equivalent\n Experience with CMMS (e.g., Maximo, Archibus, ServiceNow FM) or CAFM systems\n Familiarity with data migration methodologies and ETL concepts\n Strong working knowledge of asset data structures, equipment hierarchies, and facilities taxonomies\n Strong communication and stakeholder management skills, with the ability to explain data requirements clearly to contractors and senior leaders\n Self-starter comfortable in a global capability center model with US–India collaboration, managing multiple priorities, and delivering to service levels with an operational excellence mindset\n Preferred\n Experience in pharmaceutical, biotech, or GMP-regulated environments, or a demonstrated ability to learn them quickly\n Familiarity with ISO 19650 or COBie\n Experience with capital project handover and contractor data deliverable requirements\n Knowledge of facilities master data governance\n Autodesk certification or platform experience in BIM/CAD model management or data exchange\n Scripting (Python/SQL) or Power Automate experience\n Value to the Organization \n This role enables faster, data-driven handover and facilities decisions, improves asset record reliability and audit readiness, and increases transparency across Bristol Myers Squibb. It supports digital transformation, cost optimization, and capital efficiency.\n Why You Should Apply \n You will help patients in their fight against serious diseases\n You will be part of a company that encourages excellence and innovation, respects diversity, develops leaders and values its employees\n You will have a rare opportunity to shape how automation and analytics transform facilities management across a global network\n You’ll get a competitive salary and a great benefits package including an annual bonus\n #LI-Hybrid \n We hire for skills and capabilities, not just credentials – if this role excites you, but doesn’t perfectly match your resume, we encourage you to apply anyway. \n How We Work \n Where you work matters – because collaboration, innovation and patient impact happen in many settings. Our roles are structured across four work models: site-essential, site-by-design, field-based and remote-by-design. The model assigned to this role is based on its core responsibilities. Learn more at https://careers.bms.com/ways-of-working. \n Supporting People with Disabilities \n BMS is dedicated to ensuring that people with disabilities can excel through a transparent recruitment process, reasonable workplace accommodations/adjustments and ongoing support in their roles. Applicants can request a reasonable workplace accommodation/adjustment prior to accepting a job offer. If you require reasonable accommodations/adjustments in completing this application, or in any part of the recruitment process, direct your inquiries to  adastaffingsupport bms.com . Visit  careers.bms.com/eeo-accessibility  to access our complete Equal Employment Opportunity statement.\n Candidate Rights \n BMS will consider qualified applicants with arrest and conviction records, pursuant to applicable laws in your area.\n For roles based in Los Angeles County only:  If you live in or expect to work from Los Angeles County if hired for this position, please visit this page for important additional information:  https://careers.bms.com/california-residents/ \n For roles based in Washington State only: If you live in or expect to work from Washington State if hired for this position, please visit this page for important information about the Washington Fair Chance Act.\n Data Protection \n We will never request payments, financial information, or social security numbers during our application or recruitment process. Learn more about protecting yourself at  https://careers.bms.com/fraud-protection .\n Any data processed in connection with role applications will be treated in accordance with applicable data privacy policies and regulations.\n If this posting is missing required information required by local law or incorrect, contact BMS at  TAEnablement bms.com with the Job Title and Requisition number. Do not send application-related inquiries to this email. To check your application status, please login to your Candidate Home Account.\n \nR1609608 : As-Built Model Management Analyst",
-      "skills": [
-        "GMP",
-        "compliance",
-        "documentation",
-        "Excel",
-        "audit",
-        "stakeholder management"
-      ],
-      "experience": "3–5 yrs",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 66,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India"
-      ],
-      "isNew": false,
-      "firstSeen": "2026-12-20T08:47:37.048Z"
-    },
-    {
-      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Systems Analyst: Functional Payables (Oracle Fusion)- Hyderabad (Hybrid)- Third Shift",
@@ -1167,7 +1098,7 @@
       "domain": "pharma / CRO",
       "title": "Financial Analyst",
       "location": "IND-Gurugram",
-      "postedText": "Posted 19 Days Ago",
+      "postedText": "Posted 20 Days Ago",
       "externalPath": "/job/IND-Gurugram/Financial-Analyst_25110977",
       "reqId": "25110977",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/IND-Gurugram/Financial-Analyst_25110977",
@@ -1273,9 +1204,40 @@
       "source": "Workday",
       "company": "BMS",
       "domain": "pharma",
+      "title": "As-Built Model Management Analyst",
+      "location": "Hyderabad - TS - IN",
+      "postedText": "Posted 4 Days Ago",
+      "externalPath": "/job/Hyderabad---TS---IN/As-Built-Model-Management-Analyst_R1609608-1",
+      "reqId": "R1609608",
+      "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Hyderabad---TS---IN/As-Built-Model-Management-Analyst_R1609608-1",
+      "applyUrl": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Hyderabad---TS---IN/As-Built-Model-Management-Analyst_R1609608-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 56,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": false,
+      "firstSeen": "2026-12-20T08:47:37.048Z"
+    },
+    {
+      "source": "Workday",
+      "company": "BMS",
+      "domain": "pharma",
       "title": "Cost Intelligence & AI Analytics - Capital Projects",
       "location": "Hyderabad - TS - IN",
-      "postedText": "Posted 18 Days Ago",
+      "postedText": "Posted 19 Days Ago",
       "externalPath": "/job/Hyderabad---TS---IN/Cost-Intelligence---AI-Analytics---Capital-Projects_R1608286",
       "reqId": "R1608286",
       "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Hyderabad---TS---IN/Cost-Intelligence---AI-Analytics---Capital-Projects_R1608286",
@@ -1299,6 +1261,37 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-20T08:47:37.048Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "S&C GN Industry X - DERD PC - Product Compliance Transformation",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Kuala-Lumpur-Exchange-106/S-C-GN-Industry-X---DERD-PC---Product-Compliance-Transformation_R00339768",
+      "reqId": "R00339768",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kuala-Lumpur-Exchange-106/S-C-GN-Industry-X---DERD-PC---Product-Compliance-Transformation_R00339768",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kuala-Lumpur-Exchange-106/S-C-GN-Industry-X---DERD-PC---Product-Compliance-Transformation_R00339768",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹8–14 LPA",
+        "minLPA": 8,
+        "maxLPA": 14,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 28,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-21T09:46:31.795Z"
     }
   ]
 }
