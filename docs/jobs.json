@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-20T08:47:37.072Z",
+  "generatedAt": "2026-12-21T07:45:10.629Z",
   "profile": "Regulatory Analyst — chemical / pharma",
   "resumeLoaded": false,
   "candidate": null,
   "counts": {
-    "total": 43,
-    "goal": 26,
+    "total": 34,
+    "goal": 23,
     "target": 0,
-    "below": 17,
+    "below": 11,
     "overseas": 0,
-    "new": 11,
+    "new": 5,
     "strong": 0,
     "stretch": 0,
     "reach": 0
@@ -433,61 +433,24 @@
     },
     {
       "source": "Workday",
-      "company": "Syneos",
-      "domain": "pharma / CRO",
-      "title": "Sr Data Analyst I, RWE",
-      "location": "JPN-Tokyo-Remote",
-      "postedText": "Posted 24 Days Ago",
-      "externalPath": "/job/JPN-Tokyo-Remote/Sr-Data-Analyst-I--RWE_25112440",
-      "reqId": "25112440",
-      "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/JPN-Tokyo-Remote/Sr-Data-Analyst-I--RWE_25112440",
-      "applyUrl": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/JPN-Tokyo-Remote/Sr-Data-Analyst-I--RWE_25112440",
-      "description": "Sr Data Analyst I, RWE \n Syneos Health® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development and commercialization continuum, helping them navigate complexity, anticipate change and accelerate progress.   Our Clinical Solutions team members act with a drug development mindset, applying their years of experience and deep expertise to truly understand customer needs and represent those in the solutions we shape.   Whether you join us in a Functional Service Provider partnership or a Full-Service environment, you’ll collaborate with passionate problem solvers, innovating as a team to help our customers achieve their goals. We are agile and driven to deliver – for one another, our customers, and, most importantly, for those in need.   Discover what your 25,000 future colleagues already know:   Why Syneos Health • We are passionate about developing our people, through career development and progression; supportive and engaged line management; technical and therapeutic area training; peer recognition and total rewards program. • We are committed to building an inclusive culture – where you can authentically be yourself. Central to this is our purpose – Driven to Deliver – which captures the passion of our colleagues to show up each day and shape solutions that have the ability to dramatically impact someone’s life.  • We are continuously building the company we all want to work for and our customers want to work with. Why? Because we know that when we bring together smart colleagues from across the world, we can shape the future of healthcare, driving impact for customers and defining the pace of patient progress. \n \n Job Responsibilities \n \n JOB RESPONSIBILITIES AND REQUIREMENTS •    Contribute to the design of RWE studies, including protocol development, ability to lead statistical analysis plans (SAPs), and other key study documents with minimal/modest supervision; must be able to lead SAP development without supervision for “straightforward” studies, e.g., treatment patterns, purely descriptive studies. •    Apply comprehensive knowledge of real-world data sources (e.g., claims, EMR/EHR, registries, omics data, wearable data, PROs) to inform study design, feasibility assessments, and methodological decisions.  •    Strong fluency in at least one of SAS or R is mandatory. •    Perform advanced statistical analyses using SAS, R, Python, SQL, and/or other appropriate tools, ensuring data quality, reproducibility, traceability, and methodological rigor. •    Develop operational definitions, code lists, and analytical specifications aligned with study objectives and industry standards.  •    Prepare high-quality tables, figures, and listings (TFLs)  and contribute to study reports, manuscripts, and client deliverables with clear interpretation of findings and articulation of limitations.  •    Experience in providing client-facing support, including presenting planning and project updates, explaining methodologies, addressing technical questions, and contributing to strategic discussions. •    Demonstrate a consulting-oriented approach by proactively identifying risks, proposing solutions, and adapting to evolving client needs. •    Manage programming timelines and analytical workstreams across multiple concurrent projects; communicate progress, risks, and mitigation strategies effectively to internal and external stakeholders. •    Occasional support of proposal development, desk research, and exploratory analyses as needed.\n QUALIFICATION REQUIREMENTS •    Master’s degree or higher in Biostatistics, Statistics, Epidemiology, Public Health, Health Economics, Bioinformatics, Computer Science, or a related quantitative discipline, or equivalent combination of education and experience (to demonstrate experience, explicit supporting evidence is required). •    5 years (minimum of 3 years) of project-based experience conducting RWE research using secondary healthcare data sources (e.g., claims, EMR/EHR, registries, hospital databases, lab/genomic data, wearable data, PROs). •    5 years (minimum of 2 years in a consulting setting) of hands-on statistical programming experience (e.g., SAS, R, Python, SQL) in a research or consulting setting. •    Strong understanding of RWE methodologies, observational study designs, bias and confounding control methods, and data governance considerations. •    Excellent written and verbal communication skills in English, with client-facing experience and preparing deliver-ready results and presenting to stakeholders. •    Proven ability to manage multiple priorities, work independently, and deliver high-quality outputs under tight timelines. •    Demonstrated consulting mindset with the ability to translate analytical results into strategic insights and practical recommendations.  \n \n Get to know Syneos Health \n Over the past 5 years, we have worked with 94% of all Novel FDA Approved Drugs, 95% of EMA Authorized Products and over 200 Studies across 73,000 Sites and 675,000 Trial patients.\n \n No matter what your role is, you’ll take the initiative and challenge the status quo with us in a highly competitive and ever-changing environment. Learn more about Syneos Health.\n \n http://www.syneoshealth.com \n \n Additional Information \n Tasks, duties, and responsibilities as listed in this job description are not exhaustive.  The Company, at its sole discretion and with no prior notice, may assign other tasks, duties, and job responsibilities. Equivalent experience, skills, and/or education will also be considered so qualifications of incumbents may differ from those listed in the Job Description.  The Company, at its sole discretion, will determine what constitutes as equivalent to the qualifications described above.   Further, nothing contained herein should be construed to create an employment contract.  Occasionally, required skills/experiences for jobs are expressed in brief terms.  Any language contained herein is intended to fully comply with all obligations imposed by the legislation of each country in which it operates, including the implementation of the EU Equality Directive, in relation to the recruitment and employment of its employees.  The Company is committed to compliance with the Americans with Disabilities Act, including the provision of reasonable accommodations, when appropriate, to assist employees or applicants to perform the essential functions of the job.",
-      "skills": [
-        "FDA",
-        "EMA",
-        "compliance",
-        "SAP"
-      ],
-      "experience": "3+ yrs",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 90,
-      "tier": "goal",
-      "reasons": [
-        "title match",
-        "domain fit",
-        "remote",
-        "≥15 LPA"
-      ],
-      "isNew": false,
-      "firstSeen": "2026-12-03T01:07:00.215Z"
-    },
-    {
-      "source": "Workday",
-      "company": "BMS",
+      "company": "Viatris",
       "domain": "pharma",
-      "title": "Director, Advertising and Promotion Regulatory Affairs",
-      "location": "Remote - United States - US",
-      "postedText": "Posted 18 Days Ago",
-      "externalPath": "/job/Remote---United-States---US/Director--Advertising-and-Promotion-Regulatory-Affairs_R1608459",
-      "reqId": "R1608459",
-      "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Remote---United-States---US/Director--Advertising-and-Promotion-Regulatory-Affairs_R1608459",
-      "applyUrl": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Remote---United-States---US/Director--Advertising-and-Promotion-Regulatory-Affairs_R1608459",
+      "title": "Associate Manager, Regulatory Affairs",
+      "location": "United States Remote Office; Washington, District of Columbia, USA",
+      "postedText": "Posted 19 Days Ago",
+      "externalPath": "/job/Washington-District-of-Columbia-USA/Associate-Manager--Regulatory-Affairs_R5675905",
+      "reqId": "R5675905",
+      "url": "https://viatris.wd5.myworkdayjobs.com/en-US/External/job/Washington-District-of-Columbia-USA/Associate-Manager--Regulatory-Affairs_R5675905",
+      "applyUrl": "https://viatris.wd5.myworkdayjobs.com/en-US/External/job/Washington-District-of-Columbia-USA/Associate-Manager--Regulatory-Affairs_R5675905",
       "description": null,
       "skills": [
         "regulatory affairs"
       ],
       "experience": "—",
       "salary": {
-        "display": "Expected ₹30–55 LPA",
-        "minLPA": 30,
-        "maxLPA": 55,
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
         "actual": false,
         "note": "estimated from seniority + India market"
       },
@@ -500,26 +463,26 @@
         "≥15 LPA"
       ],
       "isNew": true,
-      "firstSeen": "2026-12-20T08:47:37.048Z"
+      "firstSeen": "2026-12-21T07:45:10.619Z"
     },
     {
       "source": "Workday",
-      "company": "BMS",
+      "company": "Novartis",
       "domain": "pharma",
-      "title": "Manager II, Data Analyst/Engineer",
-      "location": "Hyderabad - TS - IN",
-      "postedText": "Posted 2 Days Ago",
-      "externalPath": "/job/Hyderabad---TS---IN/Manager-II--Advanced-Capabilities-COE_R1606030",
-      "reqId": "R1606030",
-      "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Hyderabad---TS---IN/Manager-II--Advanced-Capabilities-COE_R1606030",
-      "applyUrl": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Hyderabad---TS---IN/Manager-II--Advanced-Capabilities-COE_R1606030",
+      "title": "Senior Data Analyst",
+      "location": "Hyderabad (Office)",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Hyderabad-Office/Senior-Data-Analyst_REQ-10092508",
+      "reqId": "REQ-10092508",
+      "url": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Hyderabad-Office/Senior-Data-Analyst_REQ-10092508",
+      "applyUrl": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Hyderabad-Office/Senior-Data-Analyst_REQ-10092508",
       "description": null,
       "skills": [],
       "experience": "—",
       "salary": {
-        "display": "Expected ₹20–38 LPA",
-        "minLPA": 20,
-        "maxLPA": 38,
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
         "actual": false,
         "note": "estimated from seniority + India market"
       },
@@ -532,7 +495,45 @@
         "≥15 LPA"
       ],
       "isNew": true,
-      "firstSeen": "2026-12-20T08:47:37.048Z"
+      "firstSeen": "2026-12-21T07:45:10.606Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Syneos",
+      "domain": "pharma / CRO",
+      "title": "Senior Regulatory Associate (CMC)",
+      "location": "",
+      "postedText": "Posted Today",
+      "externalPath": "/job/Senior-Regulatory-Associate--CMC-_25114946",
+      "reqId": "25114946",
+      "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/Senior-Regulatory-Associate--CMC-_25114946",
+      "applyUrl": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/Senior-Regulatory-Associate--CMC-_25114946",
+      "description": "Senior Regulatory Associate (CMC) \n Syneos Health® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development and commercialization continuum, helping them navigate complexity, anticipate change and accelerate progress.   Our Clinical Solutions team members act with a drug development mindset, applying their years of experience and deep expertise to truly understand customer needs and represent those in the solutions we shape.   Whether you join us in a Functional Service Provider partnership or a Full-Service environment, you’ll collaborate with passionate problem solvers, innovating as a team to help our customers achieve their goals. We are agile and driven to deliver – for one another, our customers, and, most importantly, for those in need.   Discover what your 25,000 future colleagues already know:   Why Syneos Health • We are passionate about developing our people, through career development and progression; supportive and engaged line management; technical and therapeutic area training; peer recognition and total rewards program. • We are committed to building an inclusive culture – where you can authentically be yourself. Central to this is our purpose – Driven to Deliver – which captures the passion of our colleagues to show up each day and shape solutions that have the ability to dramatically impact someone’s life.  • We are continuously building the company we all want to work for and our customers want to work with. Why? Because we know that when we bring together smart colleagues from across the world, we can shape the future of healthcare, driving impact for customers and defining the pace of patient progress. \n \n Job Responsibilities \n \n 3-5 years of total experience (internship can be included in total experience) \n Experience of authoring CMC sections of Post Approval variations and life cycle management activities \n Evaluation of post approval CMC change controls \n Markets experience in EU, GCC, Japan and Candana. \n JOB RESPONSIBILITIES\n Essential Functions \n For non-complex submissions, independently fulfill the following responsibilities. For complex submissions, fulfill the following responsibilities under supervision and with guidance from more senior regulatory colleagues:\n Prepares and submits full application or components of IND, marketing and lifecycle maintenance applications to ensure compliance with government acts and regulations.\n Undertakes information processing activities with extremely high reliability at high quality and in tight timelines according to standard processes and operating procedures.\n Undertake project specific activities with minimal supervision from senior colleagues within cost and time estimates/contracts.\n Preparation of records and/or logs and maintenance or update of regulatory databases as per Syneos Health and/or client requirements.\n Conducts Quality Control reviews of documents and sends out for review, tracks until final submission or delivery to client.\n Attends client meetings as needed and builds client relationship in support of projects and deliverables.\n Systematically reviews Regulatory Associates or other Senior Associate’s work, performance, and productivity tracking, coordinating with project manager and director for coordination of the project.\n Identifies risks to project delivery related to own workload and appropriate escalation. For identified non-complex issues, provide proposals for issue resolution.\n Assists in training and mentoring of team members depending upon project requirements.\n Maintenance of individual training records (Syneos Health or client related) and completion of all designated required training.\n QUALIFICATION REQUIREMENTS \n   \n BS/BA degree or equivalent practical experience.\n Experience in a work-related area preferred.\n Excellent interpersonal / communication skills.\n Advanced skills in Microsoft Office Applications.\n Strong analytical skills.\n Ability to work independently and to understand and carry out detailed instructions.\n Ability to interact with staff from multiple departments.\n Ability to work concurrently on projects, each with specific instructions that may differ from project to project.\n Fluent in speaking, writing, and reading English.\n \n Get to know Syneos Health \n Over the past 5 years, we have worked with 94% of all Novel FDA Approved Drugs, 95% of EMA Authorized Products and over 200 Studies across 73,000 Sites and 675,000 Trial patients.\n \n No matter what your role is, you’ll take the initiative and challenge the status quo with us in a highly competitive and ever-changing environment. Learn more about Syneos Health.\n \n http://www.syneoshealth.com \n \n Additional Information \n Tasks, duties, and responsibilities as listed in this job description are not exhaustive.  The Company, at its sole discretion and with no prior notice, may assign other tasks, duties, and job responsibilities. Equivalent experience, skills, and/or education will also be considered so qualifications of incumbents may differ from those listed in the Job Description.  The Company, at its sole discretion, will determine what constitutes as equivalent to the qualifications described above.   Further, nothing contained herein should be construed to create an employment contract.  Occasionally, required skills/experiences for jobs are expressed in brief terms.  Any language contained herein is intended to fully comply with all obligations imposed by the legislation of each country in which it operates, including the implementation of the EU Equality Directive, in relation to the recruitment and employment of its employees.  The Company is committed to compliance with the Americans with Disabilities Act, including the provision of reasonable accommodations, when appropriate, to assist employees or applicants to perform the essential functions of the job.",
+      "skills": [
+        "FDA",
+        "EMA",
+        "IND",
+        "CMC",
+        "variations",
+        "compliance"
+      ],
+      "experience": "3–5 yrs",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 85,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-21T07:45:10.610Z"
     },
     {
       "source": "Workday",
@@ -607,6 +608,38 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-03T01:07:00.215Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Viatris",
+      "domain": "pharma",
+      "title": "Director, Regulatory Strategist",
+      "location": "Sandwich, England, United Kingdom; Hatfield, England, United Kingdom; United Kingdom Remote Office; Northern Cross, Dublin, Ireland",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Northern-Cross-Dublin-Ireland/Director--Regulatory-Strategist_R5675490",
+      "reqId": "R5675490",
+      "url": "https://viatris.wd5.myworkdayjobs.com/en-US/External/job/Northern-Cross-Dublin-Ireland/Director--Regulatory-Strategist_R5675490",
+      "applyUrl": "https://viatris.wd5.myworkdayjobs.com/en-US/External/job/Northern-Cross-Dublin-Ireland/Director--Regulatory-Strategist_R5675490",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹30–55 LPA",
+        "minLPA": 30,
+        "maxLPA": 55,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 82,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "remote",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-21T07:45:10.619Z"
     },
     {
       "source": "Workday",
@@ -761,41 +794,6 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-05T09:40:42.855Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Syneos",
-      "domain": "pharma / CRO",
-      "title": "CRA SSU with at least 2 years of regulatory experience - Sponsor dedicated - Argentina Client Based",
-      "location": "ARG-Remote",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/ARG-Remote/CRA-SSU-with-at-least-2-years-of-regulatory-experience---Sponsor-dedicated---Argentina-Client-Based_25105638",
-      "reqId": "25105638",
-      "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/ARG-Remote/CRA-SSU-with-at-least-2-years-of-regulatory-experience---Sponsor-dedicated---Argentina-Client-Based_25105638",
-      "applyUrl": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/ARG-Remote/CRA-SSU-with-at-least-2-years-of-regulatory-experience---Sponsor-dedicated---Argentina-Client-Based_25105638",
-      "description": "CRA SSU with at least 2 years of regulatory experience - Sponsor dedicated - Argentina Client Based \n Syneos Health® is a leading fully integrated biopharmaceutical solutions organization built to accelerate customer success. We translate unique clinical, medical affairs and commercial insights into outcomes to address modern market realities.  \n Our Clinical Development model brings the customer and the patient to the center of everything that we do. We are continuously looking for ways to simplify and streamline our work to not only make Syneos Health easier to work with, but to make us easier to work for.\n \n Whether you join us in a Functional Service Provider partnership or a Full-Service environment, you’ll collaborate with passionate problem solvers, innovating as a team to help our customers achieve their goals. We are agile and driven to accelerate the delivery of therapies, because we are passionate to change lives.\n \n Discover what our 29,000 employees, across 110 countries already know: \n \n WORK HERE MATTERS EVERYWHERE \n \n Why Syneos Health\n We are passionate about developing our people, through career development and progression; supportive and engaged line management; technical and therapeutic area training; peer recognition and total rewards program.\n We are committed to our Total Self culture – where you can authentically be yourself. Our Total Self culture is what unites us globally, and we are dedicated to taking care of our people. \n We are continuously building the company we all want to work for and our customers want to work with. Why? Because when we bring together diversity of thoughts, backgrounds, cultures, and perspectives – we’re able to create a place where everyone feels like they belong. \n \n Job Responsibilities \n \n • General – Responsible for providing quality on deliverables at the country level and follows project requirements and applicable country rules, with oversight from the SSU Country Manager. • Works within the forecasted submission/approval timelines and ensures they are complied with and tracks milestone progress in agreed upon SSU tracking system in real time; if forecasted timelines are not reached provides clear rationale for delays, assists with contingency plan to mitigate impact, and escalates the issue as soon as identified. • Monitors basic financial aspects of the project and the number of hours/tasks available per contract; escalates discrepancies in a timely fashion. • Reviews and complies with Standard Operating Procedures (SOPs) and Work Instructions (WIs) in a timely manner, keeps training records updated accordingly and ensures timesheet compliance. • Ensure all relevant documents are submitted to the Trial Master File (TMF) as per Company SOP/Sponsor requirements. • Responsible for one or more of the following functions at the country level: Local Submissions Specialist - Follows the project direction provided by the designated country start-up advisor (CSA) and SAM. May serve as a point of contact for the SAM/PM (or designee) during start-up on allocated projects. Compiles and/or reviews essential document packages for site activation and may also be involved in essential document collection from site.\n Prepares and submits Central EC Applications, Local EC Applications, RA Applications, and other local regulatory authorities or hospital approval submissions as required and under supervision. Prepares ongoing submissions, amendments, and periodic notifications required by central and local EC and RA, and other local regulatory authorities as needed within the country; includes safety notifications as required by local rules, with oversight from the SSU Country Manager.\n May act as liaison and facilitator between investigational sites and functional leads for related tasks and/or issues. Oversee site activation end to end process at country/ site level.\n Local Site ID and Feasibility Support – Provides support with site selection lead and PM/SAM to ensure that the appropriate sites are selected for individual studies based on the requirements of the clinical trial.\n May be asked to perform: Local Investigator Contract and Budget Negotiator – Supports the SAM to agree on country template contract and budget. Assists in producing site-specific contracts from country template. Under supervision assist in negotiations of budget and contract with site and via Site Contracts Service Centre and SAM lead with Sponsor until resolution of issues and contract execution. Assists with quality control and arranges execution of CTAs as well as archival of documents into repositories and capture of metadata.\n \n \n \n Get to know Syneos Health \n Over the past 5 years, we have worked with 94% of all Novel FDA Approved Drugs, 95% of EMA Authorized Products and over 200 Studies across 73,000 Sites and 675,000 Trial patients.\n \n No matter what your role is, you’ll take the initiative and challenge the status quo with us in a highly competitive and ever-changing environment. Learn more about Syneos Health.\n \n http://www.syneoshealth.com \n \n Additional Information \n Tasks, duties, and responsibilities as listed in this job description are not exhaustive.  The Company, at its sole discretion and with no prior notice, may assign other tasks, duties, and job responsibilities. Equivalent experience, skills, and/or education will also be considered so qualifications of incumbents may differ from those listed in the Job Description.  The Company, at its sole discretion, will determine what constitutes as equivalent to the qualifications described above.   Further, nothing contained herein should be construed to create an employment contract.  Occasionally, required skills/experiences for jobs are expressed in brief terms.  Any language contained herein is intended to fully comply with all obligations imposed by the legislation of each country in which it operates, including the implementation of the EU Equality Directive, in relation to the recruitment and employment of its employees.  The Company is committed to compliance with the Americans with Disabilities Act, including the provision of reasonable accommodations, when appropriate, to assist employees or applicants to perform the essential functions of the job.",
-      "skills": [
-        "FDA",
-        "EMA",
-        "compliance"
-      ],
-      "experience": "2+ yrs",
-      "salary": {
-        "display": "Expected ₹8–14 LPA",
-        "minLPA": 8,
-        "maxLPA": 14,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 77,
-      "tier": "below",
-      "reasons": [
-        "title match",
-        "domain fit",
-        "remote"
-      ],
-      "isNew": false,
-      "firstSeen": "2026-12-19T06:50:48.736Z"
     },
     {
       "source": "Workday",
@@ -986,6 +984,37 @@
     },
     {
       "source": "Workday",
+      "company": "GSK",
+      "domain": "pharma",
+      "title": "Engineer - Technical SME, Engineering, EHS & Sustainability",
+      "location": "India - Telangana - Hyderabad",
+      "postedText": "Posted 2 Days Ago",
+      "externalPath": "/job/India---Telangana---Hyderabad/Engineer---Technical-SME--EHS---Sustainability_451054",
+      "reqId": "451054",
+      "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/India---Telangana---Hyderabad/Engineer---Technical-SME--EHS---Sustainability_451054",
+      "applyUrl": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/India---Telangana---Hyderabad/Engineer---Technical-SME--EHS---Sustainability_451054",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹8–14 LPA",
+        "minLPA": 8,
+        "maxLPA": 14,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 74,
+      "tier": "below",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-21T07:45:10.619Z"
+    },
+    {
+      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Country Regulatory Specialist",
@@ -1023,42 +1052,6 @@
     },
     {
       "source": "Workday",
-      "company": "Dow",
-      "domain": "chemical",
-      "title": "Implementation Specialist (Senior IT Analyst)",
-      "location": "Navi Mumbai (IND)",
-      "postedText": "Posted 3 Days Ago",
-      "externalPath": "/job/Navi-Mumbai-IND/Implementation-Specialist--Senior-IT-Analyst-_R2067635",
-      "reqId": "R2067635",
-      "url": "https://dow.wd1.myworkdayjobs.com/en-US/ExternalCareers/job/Navi-Mumbai-IND/Implementation-Specialist--Senior-IT-Analyst-_R2067635",
-      "applyUrl": "https://dow.wd1.myworkdayjobs.com/en-US/ExternalCareers/job/Navi-Mumbai-IND/Implementation-Specialist--Senior-IT-Analyst-_R2067635",
-      "description": "At Dow, we believe in putting people first and we’re passionate about delivering integrity, respect and safety to our customers, our employees and the planet.  \n Our people are at the heart of our solutions. They reflect the communities we live in and the world where we do business. Their diversity is our strength. We’re a community of relentless problem solvers grounded in a culture of accountability, agility, and candor – one that offers the daily opportunity to contribute with your perspective, transform industries and shape the future. Our purpose is simple - to urgently deliver a sustainable future for the world.\n \n \n About you and this role \n \n As an Implementation (Senior IT Anal yst) , you will support end-to-end implementations and deployments across software, infrastructure, digital transformation , and mergers, acquisitions , and divestiture projects . You will help ensure initiatives are delivered on time, within budget, and adopted smoothly by the organization. Working as part of an implementation team, you will manage the deployment of complex software or technical solutions for enterprise clients. Key responsibilities include leading implementation projects, configuring systems, managing data migration, directing testing activities , coordinating cross-functional teams, and training users to enable a seamless transition and faster time-to-value .   \n   You are responsible for applying technical expertise , established best practices, and sound judgment to analyze and resolve problems. Your performance directly influences the quality of your work and your team’s outcomes and requires adherence to established guidelines and policies.   \n   \n This role requires an understanding of the key business drivers within your discipline and function , along with the ability to expand both conceptual and practical knowledge in your area of expertise. You are expected to provide informal guidance to new team members and clearly explain complex information to.. \n Responsibilities \n Project Delivery: Drive or support end-to-end enterprise infrastructure or software deployments from kickoff to launch.   \n \n Configure Technical Solutions: Sets up advanced platform capabilities, including integrations, security requirements , data mapping, and configurations tailored to client needs.   \n \n Data Migration : Oversee the secure extraction, transformation, and loading of client data.   \n \n Manage Enterprise Clients: Act as the primary technical advisor for high-value corporate stakeholders.   \n \n Quality Assurance & Troubleshooting: Leads product test and user acceptance testing (UAT), identifies root causes for integration defects, and resolves production blockers.   \n \n Stakeholder Management: Communicates project status, timelines, and potential roadblocks to both internal executives and client stakeholders.   \n \n Standardize Operational Playbooks: Build reusable implementation templates to accelerate customer time-to-value.   \n \n Qualifications \n Bachelor s degree in IT discipline preferred or a minimum of 5 years of relevant experience. \n \n Excellent communication skills to explain complex concepts and build consensus.   \n Good to have experience into HP ALM. \n \n Your Skill s \n Analytical & Problem -Solving: Ability to analyze error trends, perform root-cause analysis, and recommend effective long-term fixes.   \n \n Communication: Exceptional capability to translate highly technical concepts to non-technical stakeholders and business users.   \n \n Technical Proficiency: Excellent understanding & practical knowledge of IT Infrastructure, operating systems, networking, integrations , application development etc. .   \n \n Project Management: Ability to coordinate software implementations, upgrades, and testing phases with minimal supervision.   \n \n Additional notes \n No relocation support is provided on the role.   \n \n \n \n \n Benefits – What Dow offers you  \n We invest in you.   \n Dow invests in total rewards programs to help you manage all aspects of you: your pay, your health, your life, your future, and your career. You bring your background, talent, and perspective to work every day in an environment that values taking ownership and speaking honestly. Dow rewards that commitment by investing in your total wellbeing – because when our people thrive, Dow wins. \n Here are just a few highlights of what you would be offered as a Dow employee: \n Equitable and market-competitive base pay and bonus opportunity across our global markets, along with locally relevant incentives. \n Benefits and programs to support your physical, mental, financial, and social well-being, to help you get the care you need...when you need it. \n Competitive retirement program that may include company-provided benefits, savings opportunities, financial planning, and educational resources to help you achieve your long term financial-goals. Employee stock purchase programs (availability varies depending on location).\n Student Debt Retirement Savings Match Program (U.S. only).Dow will take the value of monthly student debt payments and apply them as if they are contributions to the Employees’ Savings Plan (401(k)), helping employees reach the Company match.\n Robust medical and life insurance packages that offer a variety of coverage options to meet your individual needs. Travel insurance is also available in certain countries/locations.\n Opportunities to learn and grow through training and mentoring, work experiences, community involvement and team building – so you are equipped to lead with greater impact and drive meaningful results.\n Workplace culture empowering role-based flexibility to maximize personal productivity and balance personal needs. \n Competitive yearly vacation allowance.\n Paid time off for new parents (birthing and non-birthing, including adoptive and foster parents).  \n Paid time off to care for family members who are sick or injured.  \n Paid time off to support volunteering and Employee Resource Group’s (ERG) participation. \n Wellbeing Portal for all Dow employees, our one-stop shop to promote wellbeing, empowering employees to take ownership of their entire wellbeing journey.\n On-site fitness facilities to help stay healthy and active (availability varies depending on location).\n Employee discounts for online shopping, cinema tickets, gym memberships and more.\n Additionally, some of our locations might offer: Transportation allowance (availability varies depending on location)\n Meal subsidiaries/vouchers (availability varies depending on location)\n Carbon-neutral transportation incentives e.g. bike to work (availability varies depending on location)\n \n \n Join our team, we can make a difference together today.\n \n About Dow Chemical International Pvt Ltd \n Dow Chemical International Private Limited (Dow India) aims to be the most innovative, sustainable, inclusive customer-centric materials science company. The company is committed to delivering the right solutions to its customers’ challenges. With broadest technology sets spanning performance materials, industrial intermediates, and plastics Dow India delivers differentiated science-based products and solutions in high-growth segments, such as packaging, infrastructure, automobile, and consumer care.\n \n A Great Place to Work® Certified company with approximately over 1000 employees, its operations comprise of manufacturing sites, innovation center, established centers of excellence, and commercial office. As a responsible corporate, the company supports its Corporate Social Responsibility (program) with technology expertise and employee volunteerism. Dow India works with non-profit partners towards the empowerment of differently abled, women, and children in communities where it operates. The company aims to redefine the societal blueprint, by supporting holistic sustainability and circular economy initiatives.\n \n \n As part of our dedication to inclusion, Dow is committed to equal opportunities in employment .  We encourage every employee to bring their whole self to work each day to not only deliver more value, but also have a more fulfilling career. Further information regarding Dow s equal opportunities is available on www.dow.com .",
-      "skills": [
-        "REACH",
-        "quality assurance",
-        "stakeholder management"
-      ],
-      "experience": "5+ yrs",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 73,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-20T08:47:37.045Z"
-    },
-    {
-      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Sr Technical Analyst ( Go-To-Market and AI Technologies) (Salesforce/Azure)",
@@ -1092,6 +1085,44 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-03T01:07:00.215Z"
+    },
+    {
+      "source": "Workday",
+      "company": "BMS",
+      "domain": "pharma",
+      "title": "As-Built Model Management Analyst",
+      "location": "Hyderabad - TS - IN",
+      "postedText": "Posted 3 Days Ago",
+      "externalPath": "/job/Hyderabad---TS---IN/As-Built-Model-Management-Analyst_R1609608-1",
+      "reqId": "R1609608",
+      "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Hyderabad---TS---IN/As-Built-Model-Management-Analyst_R1609608-1",
+      "applyUrl": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Hyderabad---TS---IN/As-Built-Model-Management-Analyst_R1609608-1",
+      "description": "At Bristol Myers Squibb, our employees often ask, “Who are you working for?”—a question that fuels collaboration, accountability, and urgency in our work. Our purpose-driven culture inspires us to discover, develop, and deliver innovative medicines to prevail over serious diseases. We offer uniquely interesting and meaningful work, opportunities for growth, and a supportive environment that values inclusion, wellbeing, flexibility, and comprehensive benefits. This is work that transforms the lives of patients, and the careers of those who do it.\n Position Overview \n The As-Built Model Management Analyst supports Global Product Development & Supply’s (PDS) Global Technical Services (GTS) group in enabling the BMS digital transformation initiative. Part of the centralized GTS hub in Hyderabad, the role operates as a trusted extension of the US-based Strategy & Operations and Global Facilities Organization (GFO) teams. Sitting at the intersection of capital delivery, engineering data, and facilities operations, it ensures that data created during construction becomes a lasting, usable asset after handover.\n Purpose of the Role \n This role shortens the time from project close-out to a fully usable facilities record and closes the data gaps that force facilities teams to rebuild asset information from scratch. The incumbent will establish the as-built handover standard for a global network, delivering faster handover, lower lifecycle costs, better audit readiness, and reliable asset records. As the critical bridge between capital project delivery and facilities operations, the role turns third-party contractor data into standardized, maintainable records in BMS’s facilities systems, while supporting similar initiatives with a continuous improvement mindset.\n Key Responsibilities \n Automate, Validate & Transfer\n Standardize and progressively automate the transfer of as-built data (e.g., from AutoCAD, Revit, Navisworks, SmartPlant into BMS platforms) using scripting, templates, and integration workflows to reduce manual effort and turnaround time\n Validate data completeness and integrity at each transfer and after handover, logging source, destination, version, and timestamp\n Work directly with external contractors to obtain, reconcile, and confirm final deliverables\n Data Translation & Normalization\n Translate project data structures, naming conventions, and formats into BMS facilities standards\n Convert project-centric records (equipment tags, P&IDs, layout drawings) into operational data suitable for CMMS, BIM, or CAFM platforms\n Resolve discrepancies between contractor deliverables and BMS data schemas\n Apply BMS taxonomy, classification, and metadata standards to all ingested records\n Facilities Data Integration & Handover\n Own and standardize the handover process from capital project close-out to facilities operations\n Partner with Facilities Operations to keep as-built data accessible, accurate, and usable for maintenance and space management\n Lead data quality audits and continuous improvement initiatives\n Data Governance & Quality\n Apply data governance practices (quality checks, documentation, access control, stewardship) to ensure the accuracy, integrity, and compliance of as-built data\n Refine, track and report handover KPIs, such as cycle time, data completeness, and discrepancies per project\n Capture lessons learned and best practices for contractor data deliverables in a central repository\n Handle confidential and sensitive information with discretion, in line with organizational policies and applicable regulations\n Stakeholder Coordination\n Serve as primary contact among contractors, capital project managers, and facilities/IT teams for data handover\n Communicate BMS data requirements and standards to contractors at project initiation\n Coordinate with contractors and teams across Europe and the US, with some working-hour overlap as needed\n Partner with the Senior Technical Lead, BIM & Digital Building Assets, who owns the standards, the federated As Maintained models, and the quality bar, and is the escalation point for this role\n Other Initiatives\n Support future Technical Services initiatives as needed\n Stay current on AI, analytics, and digital operations trends, and implement improvements to as-built data workflows\n Reporting Relationship\n Reports to the Associate Director, Global Technical Services Global Capabilities Center (or designee)\n Works collaboratively with the Senior Technical Lead, BIM & Digital Building Assets, GFO and Facilities Operations teams, capital project managers, IT, and external contractors\n Work Timing & Schedule\n Core Hours: 11:30 AM to 8:00 PM IST (Monday–Friday)\n Mid-day shift provides a consistent 3 to 4-hour overlap with the US Eastern team for collaboration and daily syncs, with a high degree of autonomy for the rest of the workday\n Qualifications & Experience \n Required\n Bachelor’s degree in Engineering, Architecture, Facilities Management, Construction Management, Information Management, or a related field\n 3–5 years of experience in facilities data management, engineering documentation, or capital project support\n Proficiency in Autodesk BIM/CAD tools (Revit, AutoCAD, Navisworks) or equivalent\n Experience with CMMS (e.g., Maximo, Archibus, ServiceNow FM) or CAFM systems\n Familiarity with data migration methodologies and ETL concepts\n Strong working knowledge of asset data structures, equipment hierarchies, and facilities taxonomies\n Strong communication and stakeholder management skills, with the ability to explain data requirements clearly to contractors and senior leaders\n Self-starter comfortable in a global capability center model with US–India collaboration, managing multiple priorities, and delivering to service levels with an operational excellence mindset\n Preferred\n Experience in pharmaceutical, biotech, or GMP-regulated environments, or a demonstrated ability to learn them quickly\n Familiarity with ISO 19650 or COBie\n Experience with capital project handover and contractor data deliverable requirements\n Knowledge of facilities master data governance\n Autodesk certification or platform experience in BIM/CAD model management or data exchange\n Scripting (Python/SQL) or Power Automate experience\n Value to the Organization \n This role enables faster, data-driven handover and facilities decisions, improves asset record reliability and audit readiness, and increases transparency across Bristol Myers Squibb. It supports digital transformation, cost optimization, and capital efficiency.\n Why You Should Apply \n You will help patients in their fight against serious diseases\n You will be part of a company that encourages excellence and innovation, respects diversity, develops leaders and values its employees\n You will have a rare opportunity to shape how automation and analytics transform facilities management across a global network\n You’ll get a competitive salary and a great benefits package including an annual bonus\n #LI-Hybrid \n We hire for skills and capabilities, not just credentials – if this role excites you, but doesn’t perfectly match your resume, we encourage you to apply anyway. \n How We Work \n Where you work matters – because collaboration, innovation and patient impact happen in many settings. Our roles are structured across four work models: site-essential, site-by-design, field-based and remote-by-design. The model assigned to this role is based on its core responsibilities. Learn more at https://careers.bms.com/ways-of-working. \n Supporting People with Disabilities \n BMS is dedicated to ensuring that people with disabilities can excel through a transparent recruitment process, reasonable workplace accommodations/adjustments and ongoing support in their roles. Applicants can request a reasonable workplace accommodation/adjustment prior to accepting a job offer. If you require reasonable accommodations/adjustments in completing this application, or in any part of the recruitment process, direct your inquiries to  adastaffingsupport bms.com . Visit  careers.bms.com/eeo-accessibility  to access our complete Equal Employment Opportunity statement.\n Candidate Rights \n BMS will consider qualified applicants with arrest and conviction records, pursuant to applicable laws in your area.\n For roles based in Los Angeles County only:  If you live in or expect to work from Los Angeles County if hired for this position, please visit this page for important additional information:  https://careers.bms.com/california-residents/ \n For roles based in Washington State only: If you live in or expect to work from Washington State if hired for this position, please visit this page for important information about the Washington Fair Chance Act.\n Data Protection \n We will never request payments, financial information, or social security numbers during our application or recruitment process. Learn more about protecting yourself at  https://careers.bms.com/fraud-protection .\n Any data processed in connection with role applications will be treated in accordance with applicable data privacy policies and regulations.\n If this posting is missing required information required by local law or incorrect, contact BMS at  TAEnablement bms.com with the Job Title and Requisition number. Do not send application-related inquiries to this email. To check your application status, please login to your Candidate Home Account.\n \nR1609608 : As-Built Model Management Analyst",
+      "skills": [
+        "GMP",
+        "compliance",
+        "documentation",
+        "Excel",
+        "audit",
+        "stakeholder management"
+      ],
+      "experience": "3–5 yrs",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 66,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": false,
+      "firstSeen": "2026-12-20T08:47:37.048Z"
     },
     {
       "source": "Workday",
@@ -1240,67 +1271,6 @@
     },
     {
       "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Specialist I, QMDM",
-      "location": "Chennai (Guindy), India",
-      "postedText": "Posted 10 Days Ago",
-      "externalPath": "/job/Chennai-Guindy-India/Specialist-I--QMDM_R21084-1",
-      "reqId": "R21084",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Specialist-I--QMDM_R21084-1",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Specialist-I--QMDM_R21084-1",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 59,
-      "tier": "below",
-      "reasons": [
-        "title match",
-        "India"
-      ],
-      "isNew": false,
-      "firstSeen": "2026-12-20T06:58:31.571Z"
-    },
-    {
-      "source": "Workday",
-      "company": "BMS",
-      "domain": "pharma",
-      "title": "As-Built Model Management Analyst",
-      "location": "Hyderabad - TS - IN",
-      "postedText": "Posted 3 Days Ago",
-      "externalPath": "/job/Hyderabad---TS---IN/As-Built-Model-Management-Analyst_R1609608-1",
-      "reqId": "R1609608",
-      "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Hyderabad---TS---IN/As-Built-Model-Management-Analyst_R1609608-1",
-      "applyUrl": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Hyderabad---TS---IN/As-Built-Model-Management-Analyst_R1609608-1",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 56,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-20T08:47:37.048Z"
-    },
-    {
-      "source": "Workday",
       "company": "BMS",
       "domain": "pharma",
       "title": "Cost Intelligence & AI Analytics - Capital Projects",
@@ -1327,264 +1297,8 @@
         "domain fit",
         "India"
       ],
-      "isNew": true,
-      "firstSeen": "2026-12-20T08:47:37.048Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Senior Analyst - Statutory Audit",
-      "location": "Hyderabad GBS, India",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Senior-Analyst--Accounting_R22323",
-      "reqId": "R22323",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst--Accounting_R22323",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst--Accounting_R22323",
-      "description": null,
-      "skills": [
-        "audit"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 54,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-20T08:47:37.047Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Senior Specialist - Ingredient Compliance",
-      "location": "Mumbai, India",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
-      "reqId": "R22376",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
-      "description": null,
-      "skills": [
-        "compliance"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 54,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "India",
-        "≥15 LPA"
-      ],
       "isNew": false,
-      "firstSeen": "2026-12-20T06:58:31.571Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Senior Analyst- Inventory & Cost Accounting",
-      "location": "Hyderabad GBS, India",
-      "postedText": "Posted 13 Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Senior-Analyst---Senior-Analyst--Inventory---Cost-Accounting_R20422",
-      "reqId": "R20422",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst---Senior-Analyst--Inventory---Cost-Accounting_R20422",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst---Senior-Analyst--Inventory---Cost-Accounting_R20422",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 52,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": true,
       "firstSeen": "2026-12-20T08:47:37.048Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Analyst",
-      "location": "Hyderabad GBS, India",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Analyst_R12063",
-      "reqId": "R12063",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst_R12063",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst_R12063",
-      "description": "Job Summary \nAre you passionate about service excellence? Would you love to work for a global organization that is doing more good for people and planet? \n \n IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products.\n \n Global Business Services: Delivering streamlined, scalable support—enhancing efficiency, compliance and service excellence across the company.\n \n The role is based in Hyderabad, India(hybrid role). Be part of a creative, solution-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration.\n \n Where You’ll Make a Difference \n Perform daily GR-IR account reconciliations using SAP and Blackline, ensuring timely resolution of open items.\n Monitor GR-IR balances, review aged items, and collaborate with Procurement, Accounts Payable, and Receiving teams to resolve mismatches.\n Prepare and maintain reconciliation documentation for audits, ensuring compliance with internal controls and accounting standards.\n Support internal and external audits by providing reports, explanations, and acting as the focal point for auditor communications.\n Review account reconciliations in Blackline, analyze trends, complete fluctuation analysis, and manage process metrics for transparency.\n Organize monthly briefings with GPOs, implement policy updates, and participate in process improvement initiatives to enhance efficiency.\n Identify and escalate reconciliation issues, perform root cause analysis, and assist in implementing corrective actions.\n Act as the focal point for external financial and statutory filings, ensuring compliance with US GAAP, local accounting principles, and legal requirements.\n Propose and implement practical solutions and new ideas to improve work processes, reduce complexity, and drive continuous improvement.\n \n What Makes You the Right Fit \n Qualified Accountant (CA, CMA, CPA, CIMA, ACCA) with a bachelor’s degree in commerce.\n 0–2 years of experience in GL reconciliation with strong technical accounting skills.\n Proficient in Excel (including basic Macros), Blackline, and Microsoft Office Suite (Excel, Word, PowerPoint).\n Working knowledge of US GAAP, IFRS, and sound understanding of SAP FICO.\n Strong analytical ability to summarize processes and information clearly and concisely.\n Excellent communication skills, both verbal and written, with clarity in thought process.\n Ability to share knowledge and collaborate professionally across teams.\n Demonstrates initiative and adaptability to work in a fast-paced environment during peak periods.\n Proactive in proposing ideas and solutions to improve processes and drive efficiency.\n \n How Would You Stand Out? \n Positive attitude with zeal to learn new things and ability to handle heavy or varied workload.\n Strong in accounting and analytical skills.\n Capable to challenge status quo for process improvement.\n \n Why Choose Us? \n Hybrid model(3 days/week).\n Two-way transportation.\n Learning and development programs.\n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
-      "skills": [
-        "compliance",
-        "documentation",
-        "SAP",
-        "Excel"
-      ],
-      "experience": "0–2 yrs",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 49,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-20T08:47:37.046Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Quality Analyst",
-      "location": "Hyderabad GBS, India",
-      "postedText": "Posted 3 Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Senior-Process-Coordinator_R21490",
-      "reqId": "R21490",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Process-Coordinator_R21490",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Process-Coordinator_R21490",
-      "description": "Job Summary \nAre you passionate about service excellence? Would you love to work for a global organization that is doing more good for people and planet? IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products. Global Business Services: Delivering streamlined, scalable support—enhancing efficiency, compliance and service excellence across the company. The role is based in Hyderabad, India(hybrid role). Be part of a creative, solution-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration. \n \n IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products.\n  \n Global Business Services: Delivering streamlined, scalable support—enhancing efficiency, compliance and service excellence across the company.\n  \n The role is based in Hyderabad, India(hybrid role). Be part of a creative, solution-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration.\n  \n Where You’ll Make a Difference \n Ensure end‑to‑end quality and compliance across operational processes\n Identify risks early and prevent repeat defects\n Strengthen controls through data‑driven insights\n Support audit readiness and process stability\n Drive continuous improvement and standardization\n What Makes You the Right Fit \n Strong experience in Quality Assurance, Audit, or Controls\n Hands‑on expertise in Quality Reviews, RCA & CAPA\n Solid understanding of SOPs, risk, compliance, and controls\n High attention to detail with analytical mindset\n Ability to collaborate and challenge constructively\n How Would You Stand Out? \n Proven success in reducing error and rework rates\n Experience managing quality dashboards and audit trackers\n Exposure to process transitions, SOP validations, or control testing\n Certifications like Six Sigma / Quality Frameworks\n Proactive mindset toward continuous improvement\n  \n Why Choose Us? \n Opportunity to work with a global, purpose‑driven organization\n Strong focus on quality, governance, and operational excellence\n Collaborative, inclusive, and growth‑oriented culture\n Exposure to cross‑functional stakeholders and global processes\n Platform to make a measurable impact\n   IFF is an Equal Opportunity Employer. \n   \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability. Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more \n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
-      "skills": [
-        "compliance",
-        "quality assurance",
-        "audit"
-      ],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 47,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-20T08:47:37.046Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Analyst II, READI",
-      "location": "Chennai (Guindy), India",
-      "postedText": "Posted 10 Days Ago",
-      "externalPath": "/job/Chennai-Guindy-India/Analyst-II--READI_R22517",
-      "reqId": "R22517",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Analyst-II--READI_R22517",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Analyst-II--READI_R22517",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 41,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "India"
-      ],
-      "isNew": false,
-      "firstSeen": "2026-12-20T06:58:31.571Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Financial Cost Analyst – Corporate Functions (SG&A)",
-      "location": "Hyderabad GBS, India",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Financial-Cost-Analyst---Corporate-Functions--SG-A-_R23433",
-      "reqId": "R23433",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Financial-Cost-Analyst---Corporate-Functions--SG-A-_R23433",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Financial-Cost-Analyst---Corporate-Functions--SG-A-_R23433",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 41,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-20T08:47:37.048Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Governance Analyst - Procurement",
-      "location": "Hyderabad GBS, India",
-      "postedText": "Posted 16 Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Governance-Analyst---Procurement_R22011-1",
-      "reqId": "R22011",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Governance-Analyst---Procurement_R22011-1",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Governance-Analyst---Procurement_R22011-1",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 41,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-20T08:47:37.047Z"
     }
   ]
 }
