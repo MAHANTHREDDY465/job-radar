@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T09:29:29.983Z",
+  "generatedAt": "2026-12-25T07:59:07.107Z",
   "profile": "Regulatory Analyst — chemical / pharma",
   "resumeLoaded": false,
   "candidate": null,
   "counts": {
-    "total": 29,
-    "goal": 21,
+    "total": 39,
+    "goal": 23,
     "target": 0,
-    "below": 8,
+    "below": 16,
     "overseas": 0,
-    "new": 0,
+    "new": 10,
     "strong": 0,
     "stretch": 0,
     "reach": 0
@@ -1013,6 +1013,44 @@
     },
     {
       "source": "Workday",
+      "company": "Corteva",
+      "domain": "agriscience / crop chemical",
+      "title": "Credit Analyst",
+      "location": "Hyderabad, Telangana, India",
+      "postedText": "Posted 3 Days Ago",
+      "externalPath": "/job/Hyderabad-Telangana-India/Credit-Analyst_248576W",
+      "reqId": "248576W",
+      "url": "https://corteva.wd5.myworkdayjobs.com/en-US/Corteva/job/Hyderabad-Telangana-India/Credit-Analyst_248576W",
+      "applyUrl": "https://corteva.wd5.myworkdayjobs.com/en-US/Corteva/job/Hyderabad-Telangana-India/Credit-Analyst_248576W",
+      "description": "Position: Credit Analyst\n Location: Hyderabad Job Type: Permanent \n Shift Timings: 9:30 AM to 6:30 PM \n 1. Position Summary \n The role is responsible for evaluating customer creditworthiness, managing credit exposure, driving timely collections, and minimizing overdue receivables while maintaining strong relationships with customers, distributors, dealers, and Commercial teams.\n The candidate will have a strong understanding of credit and collections processes, customer account management, and the seasonal dynamics of the agricultural market. The role requires effective collaboration with internal and external stakeholders to optimize working capital, mitigate financial risks, and support sustainable business growth.\n 2. Required Knowledge, Skills & Competencies \n Strong interpersonal, communication, and negotiation skills to engage effectively with customers, distributors, Commercial teams, and banking partners.\n Excellent analytical and problem-solving abilities to assess customer creditworthiness, payment behavior, collection trends, and financial risks.\n Ability to prioritize competing responsibilities, meet deadlines, and work effectively in a fast-paced business environment.\n Proficiency in Microsoft Office applications, particularly Excel, Outlook, Word, and PowerPoint, for data analysis, reporting, and business communication.\n Working knowledge of SAP Accounts Receivable (AR) for customer account analysis, transaction monitoring, reconciliations, and reporting.\n Understanding of credit risk assessment, accounts receivable aging, collections management, and working capital metrics such as DSO and past-due balances.\n Awareness of agricultural business environment, including seasonal demand, distributor and dealer networks, inventory liquidation, and market-related collection challenges.\n Strong attention to detail, accountability, and commitment to compliance with company policies and internal controls.\n Continuous improvement mindset with an interest in automation, digital tools, and process optimization.\n 3. Essential Duties & Responsibilities \n A. Credit Risk Assessment & Management \n Evaluate customer creditworthiness through financial analysis, payment history, credit reports, and business performance.\n Review and recommend appropriate customer credit limits and payment terms in accordance with company credit policies.\n Conduct periodic credit reviews for distributors, dealers, and other channel partners to assess financial stability and repayment capacity.\n Monitor customer credit exposure, credit limit utilization, and payment behavior to identify emerging risks.\n Provide timely credit risk insights and recommendations to Sales and Commercial teams to support informed business decisions.\n Ensure compliance with credit approval procedures, authorization limits, and internal control requirements.\n B. Collections & Accounts Receivable Management \n Execute proactive collection strategies to achieve monthly and quarterly collection targets while minimizing overdue receivables.\n Engage directly with customers through calls, emails, and follow-ups to secure timely payments and resolve outstanding balances.\n Collaborate closely with local Sales, Commercial teams, and banking partners to facilitate collections and resolve payment-related challenges.\n Monitor accounts receivable aging, past-due balances, and customer payment commitments, ensuring timely follow-up and escalation.\n Coordinate customer cheque collections, bank deposits, and related documentation to ensure timely processing and accurate recording of receipts.\n Identify high-risk and long-outstanding receivables and coordinate appropriate recovery actions with relevant stakeholders.\n Ensure collection activities comply with company policies, applicable regulations, and established ethical standards.\n C. Customer Account Reconciliation & Dispute Resolution \n Investigate and resolve customer payment disputes, deductions, short payments, and reconciliation differences.\n Partner with Customer Service, Sales, Commercial, and Finance teams to address billing discrepancies, pricing disputes, claims, and credit note issues.\n Perform periodic customer account reconciliations and obtain balance confirmations to maintain accurate receivable records.\n Coordinate with Cash Application teams to resolve unapplied receipts, unidentified payments, and allocation discrepancies.\n Maintain accurate customer account information, collection records, payment commitments, and supporting documentation.\n Ensure timely resolution of disputes to prevent unnecessary aging and improve collection efficiency.\n D. Collection Forecasting, Reporting & Performance Monitoring \n Prepare and maintain accurate weekly and monthly collection forecasts based on customer commitments, historical payment patterns, and market conditions.\n Monitor actual collections against forecasts, investigate variances, and recommend corrective actions.\n Prepare regular reports on accounts receivable aging, overdue balances, customer credit exposure, and collection performance.\n Analyze key performance indicators, including: Days Sales Outstanding (DSO)\n Past-Due (PD) balances and percentages\n Collection performance against targets\n Collection forecast accuracy\n Customer credit exposure and utilization\n High-risk and long-outstanding receivables\n \n Identify collection trends, payment risks, and improvement opportunities, providing actionable insights to Finance and Commercial leadership.\n Support working capital optimization through improved collections, overdue reduction, and effective receivables management.\n E. Compliance, Internal Controls & Audit Support \n Ensure compliance with company credit policies, collection procedures, approval matrices, and internal control standards.\n Maintain accurate and complete documentation supporting credit assessments, collection activities, and customer account transactions.\n Identify control gaps and operational risks, recommending appropriate corrective measures.\n Support internal and external audits by providing required reports, reconciliations, and supporting documentation.\n Ensure timely escalation of significant credit risks, collection issues, and policy exceptions.\n F. Process Improvement, Automation & Digital Transformation \n Identify opportunities to simplify, standardize, and improve credit and collection processes.\n Contribute innovative ideas to enhance collection effectiveness, reporting accuracy, and operational efficiency.\n Support automation initiatives involving AR reporting, customer follow-ups, collection forecasting, and credit risk monitoring.\n Leverage SAP, Excel, Power BI, and other available digital tools to improve data analysis and decision-making.\n Participate in continuous improvement and digital transformation projects supporting Credit & Collections operations.\n 4. Educational Qualifications & Experience \n Education \n Bachelor s degree in Commerce, Finance, Accounting, Business Administration, or a related discipline.\n MBA in Finance, CA Inter, or CMA qualification will be an added advantage.\n Experience \n Preferably 3–6 years of relevant experience in Credit Management, Accounts Receivable, Collections, or related Finance operations.\n Exposure to customer credit assessments, collection forecasting, and receivables management.\n Experience collaborating with Sales, Commercial, and Finance stakeholders",
+      "skills": [
+        "compliance",
+        "documentation",
+        "SAP",
+        "Excel",
+        "audit",
+        "data analysis"
+      ],
+      "experience": "3–6 yrs",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 66,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-25T07:59:06.897Z"
+    },
+    {
+      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Systems Analyst: Functional Payables (Oracle Fusion)- Hyderabad (Hybrid)- Third Shift",
@@ -1155,6 +1193,280 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-04T03:37:12.566Z"
+    },
+    {
+      "source": "Workday",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Specialist I, QMDM",
+      "location": "Chennai (Guindy), India",
+      "postedText": "Posted 14 Days Ago",
+      "externalPath": "/job/Chennai-Guindy-India/Specialist-I--QMDM_R21084-1",
+      "reqId": "R21084",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Specialist-I--QMDM_R21084-1",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Specialist-I--QMDM_R21084-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 59,
+      "tier": "below",
+      "reasons": [
+        "title match",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-25T07:59:06.901Z"
+    },
+    {
+      "source": "Workday",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Senior Analyst - Statutory Audit",
+      "location": "Hyderabad GBS, India",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Hyderabad-GBS-India/Senior-Analyst--Accounting_R22323",
+      "reqId": "R22323",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst--Accounting_R22323",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst--Accounting_R22323",
+      "description": null,
+      "skills": [
+        "audit"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 54,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-25T07:59:06.900Z"
+    },
+    {
+      "source": "Workday",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Senior Analyst- Inventory & Cost Accounting",
+      "location": "Hyderabad GBS, India",
+      "postedText": "Posted 17 Days Ago",
+      "externalPath": "/job/Hyderabad-GBS-India/Senior-Analyst---Senior-Analyst--Inventory---Cost-Accounting_R20422",
+      "reqId": "R20422",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst---Senior-Analyst--Inventory---Cost-Accounting_R20422",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst---Senior-Analyst--Inventory---Cost-Accounting_R20422",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 52,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-25T07:59:06.900Z"
+    },
+    {
+      "source": "Workday",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Analyst",
+      "location": "Hyderabad GBS, India",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Hyderabad-GBS-India/Analyst_R12063",
+      "reqId": "R12063",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst_R12063",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst_R12063",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 41,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-25T07:59:06.900Z"
+    },
+    {
+      "source": "Workday",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Analyst - Inventory and Cost Accounting",
+      "location": "Hyderabad GBS, India",
+      "postedText": "Posted Yesterday",
+      "externalPath": "/job/Hyderabad-GBS-India/Analyst---Inventory-and-Cost-Accounting_R24604",
+      "reqId": "R24604",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst---Inventory-and-Cost-Accounting_R24604",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst---Inventory-and-Cost-Accounting_R24604",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 41,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-25T07:59:06.901Z"
+    },
+    {
+      "source": "Workday",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Analyst II, READI",
+      "location": "Chennai (Guindy), India",
+      "postedText": "Posted 14 Days Ago",
+      "externalPath": "/job/Chennai-Guindy-India/Analyst-II--READI_R22517",
+      "reqId": "R22517",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Analyst-II--READI_R22517",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Analyst-II--READI_R22517",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 41,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-25T07:59:06.900Z"
+    },
+    {
+      "source": "Workday",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Financial Cost Analyst – Corporate Functions (SG&A)",
+      "location": "Hyderabad GBS, India",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Hyderabad-GBS-India/Financial-Cost-Analyst---Corporate-Functions--SG-A-_R23433",
+      "reqId": "R23433",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Financial-Cost-Analyst---Corporate-Functions--SG-A-_R23433",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Financial-Cost-Analyst---Corporate-Functions--SG-A-_R23433",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 41,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-25T07:59:06.901Z"
+    },
+    {
+      "source": "Workday",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Governance Analyst - Procurement",
+      "location": "Hyderabad GBS, India",
+      "postedText": "Posted 20 Days Ago",
+      "externalPath": "/job/Hyderabad-GBS-India/Governance-Analyst---Procurement_R22011-1",
+      "reqId": "R22011",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Governance-Analyst---Procurement_R22011-1",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Governance-Analyst---Procurement_R22011-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 41,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-25T07:59:06.900Z"
+    },
+    {
+      "source": "Workday",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Quality Analyst",
+      "location": "Hyderabad GBS, India",
+      "postedText": "Posted 7 Days Ago",
+      "externalPath": "/job/Hyderabad-GBS-India/Senior-Process-Coordinator_R21490",
+      "reqId": "R21490",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Process-Coordinator_R21490",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Process-Coordinator_R21490",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 41,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-25T07:59:06.900Z"
     }
   ]
 }
