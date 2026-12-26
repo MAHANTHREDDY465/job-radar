@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-25T09:34:32.452Z",
+  "generatedAt": "2026-12-26T07:42:56.223Z",
   "profile": "Regulatory Analyst — chemical / pharma",
   "resumeLoaded": false,
   "candidate": null,
   "counts": {
-    "total": 38,
-    "goal": 25,
+    "total": 30,
+    "goal": 21,
     "target": 0,
-    "below": 13,
+    "below": 9,
     "overseas": 0,
-    "new": 8,
+    "new": 1,
     "strong": 0,
     "stretch": 0,
     "reach": 0
@@ -1013,134 +1013,6 @@
     },
     {
       "source": "Workday",
-      "company": "Dow",
-      "domain": "chemical",
-      "title": "Implementation Specialist (Senior IT Analyst)",
-      "location": "Navi Mumbai (IND)",
-      "postedText": "Posted 8 Days Ago",
-      "externalPath": "/job/Navi-Mumbai-IND/Implementation-Specialist--Senior-IT-Analyst-_R2067635",
-      "reqId": "R2067635",
-      "url": "https://dow.wd1.myworkdayjobs.com/en-US/ExternalCareers/job/Navi-Mumbai-IND/Implementation-Specialist--Senior-IT-Analyst-_R2067635",
-      "applyUrl": "https://dow.wd1.myworkdayjobs.com/en-US/ExternalCareers/job/Navi-Mumbai-IND/Implementation-Specialist--Senior-IT-Analyst-_R2067635",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 67,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-25T09:34:32.411Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Sanofi",
-      "domain": "pharma",
-      "title": "Sr. Accounting Analyst - A2R, Closing & Reporting",
-      "location": "Hyderabad",
-      "postedText": "Posted Yesterday",
-      "externalPath": "/job/Hyderabad/Sr-Accounting-Analyst---A2R--Closing---Reporting_R2884454",
-      "reqId": "R2884454",
-      "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Hyderabad/Sr-Accounting-Analyst---A2R--Closing---Reporting_R2884454",
-      "applyUrl": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Hyderabad/Sr-Accounting-Analyst---A2R--Closing---Reporting_R2884454",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 67,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-25T09:34:32.417Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Sanofi",
-      "domain": "pharma",
-      "title": "Sr.Accounting Analyst - A2R - Intercompany CoE",
-      "location": "Hyderabad",
-      "postedText": "Posted Yesterday",
-      "externalPath": "/job/Hyderabad/SrAccounting-Analyst---A2R---Intercompany-CoE_R2884340",
-      "reqId": "R2884340",
-      "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Hyderabad/SrAccounting-Analyst---A2R---Intercompany-CoE_R2884340",
-      "applyUrl": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Hyderabad/SrAccounting-Analyst---A2R---Intercompany-CoE_R2884340",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 67,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-25T09:34:32.417Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Sanofi",
-      "domain": "pharma",
-      "title": "Sr.Accounting Analyst - A2R - Intercompany CoE",
-      "location": "Hyderabad",
-      "postedText": "Posted Yesterday",
-      "externalPath": "/job/Hyderabad/SrAccounting-Analyst---A2R---Intercompany-CoE_R2884343",
-      "reqId": "R2884343",
-      "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Hyderabad/SrAccounting-Analyst---A2R---Intercompany-CoE_R2884343",
-      "applyUrl": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Hyderabad/SrAccounting-Analyst---A2R---Intercompany-CoE_R2884343",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 67,
-      "tier": "goal",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India",
-        "≥15 LPA"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-25T09:34:32.417Z"
-    },
-    {
-      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Systems Analyst: Functional Payables (Oracle Fusion)- Hyderabad (Hybrid)- Third Shift",
@@ -1286,158 +1158,34 @@
     },
     {
       "source": "Workday",
-      "company": "Corteva",
-      "domain": "agriscience / crop chemical",
-      "title": "Credit Analyst",
-      "location": "Hyderabad, Telangana, India",
-      "postedText": "Posted 4 Days Ago",
-      "externalPath": "/job/Hyderabad-Telangana-India/Credit-Analyst_248576W",
-      "reqId": "248576W",
-      "url": "https://corteva.wd5.myworkdayjobs.com/en-US/Corteva/job/Hyderabad-Telangana-India/Credit-Analyst_248576W",
-      "applyUrl": "https://corteva.wd5.myworkdayjobs.com/en-US/Corteva/job/Hyderabad-Telangana-India/Credit-Analyst_248576W",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "S&C GN Industry X - DERD PC - Product Compliance Transformation",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Kuala-Lumpur-Exchange-106/S-C-GN-Industry-X---DERD-PC---Product-Compliance-Transformation_R00339768",
+      "reqId": "R00339768",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kuala-Lumpur-Exchange-106/S-C-GN-Industry-X---DERD-PC---Product-Compliance-Transformation_R00339768",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kuala-Lumpur-Exchange-106/S-C-GN-Industry-X---DERD-PC---Product-Compliance-Transformation_R00339768",
       "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 56,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India"
+      "skills": [
+        "compliance"
       ],
-      "isNew": false,
-      "firstSeen": "2026-12-25T07:59:06.897Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Sanofi",
-      "domain": "pharma",
-      "title": "Intercompany COE - Operational Analyst",
-      "location": "Hyderabad",
-      "postedText": "Posted Yesterday",
-      "externalPath": "/job/Hyderabad/Intercompany-COE---Operational-Analyst_R2884339",
-      "reqId": "R2884339",
-      "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Hyderabad/Intercompany-COE---Operational-Analyst_R2884339",
-      "applyUrl": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Hyderabad/Intercompany-COE---Operational-Analyst_R2884339",
-      "description": null,
-      "skills": [],
       "experience": "—",
       "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
+        "display": "Expected ₹8–14 LPA",
+        "minLPA": 8,
+        "maxLPA": 14,
         "actual": false,
         "note": "estimated from seniority + India market"
       },
-      "score": 56,
+      "score": 28,
       "tier": "below",
       "reasons": [
-        "partial title match",
-        "domain fit",
-        "India"
+        "partial title match"
       ],
       "isNew": true,
-      "firstSeen": "2026-12-25T09:34:32.417Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Sanofi",
-      "domain": "pharma",
-      "title": "Intercompany COE - Operational Analyst",
-      "location": "Hyderabad",
-      "postedText": "Posted Yesterday",
-      "externalPath": "/job/Hyderabad/Intercompany-COE---Operational-Analyst_R2884338",
-      "reqId": "R2884338",
-      "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Hyderabad/Intercompany-COE---Operational-Analyst_R2884338",
-      "applyUrl": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Hyderabad/Intercompany-COE---Operational-Analyst_R2884338",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 56,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-25T09:34:32.417Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Sanofi",
-      "domain": "pharma",
-      "title": "Operations Analyst",
-      "location": "Hyderabad",
-      "postedText": "Posted Yesterday",
-      "externalPath": "/job/Hyderabad/Operations-Analyst_R2884336",
-      "reqId": "R2884336",
-      "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Hyderabad/Operations-Analyst_R2884336",
-      "applyUrl": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Hyderabad/Operations-Analyst_R2884336",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 56,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-25T09:34:32.417Z"
-    },
-    {
-      "source": "Workday",
-      "company": "Sanofi",
-      "domain": "pharma",
-      "title": "Operations Analyst - A2R - Intercompany CoE",
-      "location": "Hyderabad",
-      "postedText": "Posted Yesterday",
-      "externalPath": "/job/Hyderabad/Operations-Analyst---A2R---Intercompany-CoE_R2884348",
-      "reqId": "R2884348",
-      "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Hyderabad/Operations-Analyst---A2R---Intercompany-CoE_R2884348",
-      "applyUrl": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Hyderabad/Operations-Analyst---A2R---Intercompany-CoE_R2884348",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 56,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "domain fit",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-25T09:34:32.417Z"
+      "firstSeen": "2026-12-26T07:42:56.185Z"
     }
   ]
 }
