@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-26T07:42:56.223Z",
+  "generatedAt": "2026-12-26T09:09:30.942Z",
   "profile": "Regulatory Analyst — chemical / pharma",
   "resumeLoaded": false,
   "candidate": null,
   "counts": {
-    "total": 30,
-    "goal": 21,
+    "total": 49,
+    "goal": 32,
     "target": 0,
-    "below": 9,
+    "below": 17,
     "overseas": 0,
-    "new": 1,
+    "new": 20,
     "strong": 0,
     "stretch": 0,
     "reach": 0
@@ -22,7 +22,7 @@
       "domain": "specialty chemical",
       "title": "Manager Product Stewardship",
       "location": "IN-HYDERABAD-DIVYASHREE",
-      "postedText": "Posted 7 Days Ago",
+      "postedText": "Posted 8 Days Ago",
       "externalPath": "/job/IN-HYDERABAD-DIVYASHREE/Manager-Product-Stewardship_2026-0391",
       "reqId": "2026 - 0391",
       "url": "https://ashland.wd12.myworkdayjobs.com/en-US/AshlandCareers1/job/IN-HYDERABAD-DIVYASHREE/Manager-Product-Stewardship_2026-0391",
@@ -68,11 +68,51 @@
     },
     {
       "source": "Workday",
+      "company": "Novartis",
+      "domain": "pharma",
+      "title": "Associate Director, Team Lead - Global Regulatory Submission Management, Regulatory Affairs Documentation",
+      "location": "Hyderabad (Office)",
+      "postedText": "Posted 3 Days Ago",
+      "externalPath": "/job/Hyderabad-Office/Associate-Director--Team-Lead---Global-Regulatory-Submission-Management--Regulatory-Affairs-Documentation_REQ-10095492",
+      "reqId": "REQ-10095492",
+      "url": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Hyderabad-Office/Associate-Director--Team-Lead---Global-Regulatory-Submission-Management--Regulatory-Affairs-Documentation_REQ-10095492",
+      "applyUrl": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Hyderabad-Office/Associate-Director--Team-Lead---Global-Regulatory-Submission-Management--Regulatory-Affairs-Documentation_REQ-10095492",
+      "description": "Job Description Summary \nA leadership position in Development Regulatory Affairs Operations accountable for leading a multidimensional group of people across regions & globally along with delivery of cross functional submission documentation, overseeing publishing activities and dispatch of compliant, complex worldwide regulatory submissions in support of NVS global product portfolios. This person will work in close collaboration with the respective regulatory affairs (RA) Lead and provides end-to-end operational support for assigned regulatory portfolio and submissions across development, registration and post-approval phases.  \n Job Description \n Major Accountabilities \n Provide strategic leadership and line management to a global team of Submission Managers, Submission Publishers, and Resource Planners within Regulatory Operations, aligned with Novartis Mission and Values.\n Lead the development and implementation of operational efficiencies, including oversight of strategic publishing partners, vendors, and third-party service providers.\n Establish a robust governance framework to ensure the timely compilation, management, and submission of high-quality, regulatory-compliant global Health Authority (HA) submissions.\n Provide strategic and technical guidance to project teams on global regulatory submission requirements, standards, and best practices.\n Monitor evolving global Health Authority requirements, influence regulatory policies, and develop proactive strategies to ensure organizational readiness and compliance.\n Drive continuous improvement in global submission processes, compliance standards, operational procedures, and supporting tools to enhance efficiency and effectiveness.\n Ensure cross-functional business, IT, and external partners consistently adhere to established regulatory submission standards, documentation policies, and operating procedures.\n Oversee the management, maintenance, validation, and compliance of global Regulatory Systems and tools, ensuring effective document control, electronic records management, and regulatory information retention.\n Provide strategic oversight of clinical trial regulatory activities, ensuring timely, accurate, and compliant Clinical Trial Application (CTA) submissions in accordance with EU Clinical Trials Regulation (EU CTR), local regulatory requirements, and global timelines.\n Lead the administration and oversight of the Clinical Trials Information System (CTIS), including coordination of EU CTA compilation, submission, and management of regulatory communications with Health Authorities and Ethics Committees in collaboration with cross-functional study teams.\n Essential Requirements \n Experience: Minimum 10–12 years of experience in Regulatory Affairs within the pharmaceutical industry, with extensive knowledge of global regulatory practices and drug development processes.\n Regulatory Expertise: Comprehensive knowledge of global Health Authority requirements, regulatory submission formats, electronic submission guidelines, publishing processes, and worldwide CTA/CTR requirements, including CTIS management.\n Technical Proficiency: Extensive experience with regulatory submission management software, IT systems, document management systems, data management systems, and electronic publishing tools.\n Leadership & Project Management: Proven experience in people management, leading cross-functional teams, managing complex projects, driving organizational change, and coordinating regulatory activities.\n Communication & Stakeholder Management: Strong interpersonal, negotiation, business writing, communication, and presentation skills, with demonstrated ability to influence stakeholders and lead effective discussions.\n Problem-Solving & Compliance: Strong analytical, innovative, and independent problem-solving capabilities, with experience in regulatory compliance, internal audits, process improvements, and training.\n  \n Skills Desired \nData Analysis, Document Management, Life Science, Proactive Behavior, Process Improvements, Regulatory Compliance, Waterfall Model",
+      "skills": [
+        "regulatory submission",
+        "health authority",
+        "compliance",
+        "documentation",
+        "data analysis",
+        "stakeholder management",
+        "regulatory affairs"
+      ],
+      "experience": "10–12 yrs",
+      "salary": {
+        "display": "Expected ₹30–55 LPA",
+        "minLPA": 30,
+        "maxLPA": 55,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 100,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-26T09:09:30.705Z"
+    },
+    {
+      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Sr Regulatory Associate",
       "location": "IND-Remote",
-      "postedText": "Posted Yesterday",
+      "postedText": "Posted 2 Days Ago",
       "externalPath": "/job/IND-Remote/Regulatory-Consultant_25106907",
       "reqId": "25106907",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/IND-Remote/Regulatory-Consultant_25106907",
@@ -116,7 +156,7 @@
       "domain": "pharma / CRO",
       "title": "CMC Product Lead (Regulatory Consultant in Argentina)",
       "location": "ARG-Remote",
-      "postedText": "Posted 17 Days Ago",
+      "postedText": "Posted 18 Days Ago",
       "externalPath": "/job/ARG-Remote/CMC-Product-Lead--Regulatory-Consultant-in-Argentina-_25114941-1",
       "reqId": "25114941",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/ARG-Remote/CMC-Product-Lead--Regulatory-Consultant-in-Argentina-_25114941-1",
@@ -192,7 +232,7 @@
       "domain": "pharma / CRO",
       "title": "RA Regulatory Lead (Regulatory Consultant in Argentina)",
       "location": "ARG-Remote",
-      "postedText": "Posted 17 Days Ago",
+      "postedText": "Posted 18 Days Ago",
       "externalPath": "/job/ARG-Remote/RA-Regulatory-Lead--Regulatory-Consultant-in-Argentina-_25114939",
       "reqId": "25114939",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/ARG-Remote/RA-Regulatory-Lead--Regulatory-Consultant-in-Argentina-_25114939",
@@ -272,7 +312,7 @@
       "domain": "pharma / CRO",
       "title": "Regulatory Labelling Product Lead (Regulatory Consultant in Argentina)",
       "location": "ARG-Remote",
-      "postedText": "Posted 17 Days Ago",
+      "postedText": "Posted 18 Days Ago",
       "externalPath": "/job/ARG-Remote/Regulatory-Labelling-Product-Lead--Regulatory-Consultant-in-Argentina-_25114947",
       "reqId": "25114947",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/ARG-Remote/Regulatory-Labelling-Product-Lead--Regulatory-Consultant-in-Argentina-_25114947",
@@ -438,7 +478,7 @@
       "domain": "pharma / CRO",
       "title": "Sr. / Principal Medical Writer (Regulatory focus) - Sponsor-dedicated; NA/CAN/UK",
       "location": "CAN-Remote",
-      "postedText": "Posted 24 Days Ago",
+      "postedText": "Posted 25 Days Ago",
       "externalPath": "/job/CAN-Remote/Sr---Principal-Medical-Writer--Regulatory-focus----Sponsor-dedicated--NA-CAN-UK_25115166",
       "reqId": "25115166",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/CAN-Remote/Sr---Principal-Medical-Writer--Regulatory-focus----Sponsor-dedicated--NA-CAN-UK_25115166",
@@ -477,11 +517,113 @@
     },
     {
       "source": "Workday",
+      "company": "GSK",
+      "domain": "pharma",
+      "title": "Senior Principal - Product Owner - EUC/MDM",
+      "location": "Hyderabad Wework Krishe Emerald",
+      "postedText": "Posted 3 Days Ago",
+      "externalPath": "/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---Product-Owner---EUC-MDM_449010-1",
+      "reqId": "449010",
+      "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---Product-Owner---EUC-MDM_449010-1",
+      "applyUrl": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---Product-Owner---EUC-MDM_449010-1",
+      "description": "Business Introduction GSK remains committed to achieving bold commercial ambitions for the future. By 2031, we aim to deliver £40 billion in annual sales, leveraging our existing strong performance momentum to significantly increase our positive impact on the health of billions of patients globally. Our Ahead Together strategy is centred on early intervention to prevent and alter the course of disease, thereby protecting people and supporting healthcare systems. Our diverse portfolio consists of vaccines, specialty medicines, and general medicines. Through continuous innovation and a dedicated focus on scientific and technical excellence, we strive to develop and launch new, groundbreaking treatments that address critical health challenges. Own the product for how 50,000 employees across [X] countries get, use and are supported on their devices — with particular depth on the mobile estate: iOS and Android, corporate-owned and BYOD, standard knowledge-worker devices and the field, clinical, lab and manufacturing devices that behave nothing like them.  \n This is a product role, not a project role. The Senior Product Owner owns the vision, the backlog and the outcomes — deciding what gets built and why, in what order, and being accountable for whether it actually improved anything. Success is measured in adoption, effort saved and experience improved, not in tickets closed or features shipped.  \n The role sits between three constituencies that rarely agree: employees who want their devices to just work, Security who want them locked down, and Finance who want them cheaper. Turning that tension into a prioritised, defensible backlog is the core of the job.  \n Key Responsibilities   \n Own and articulate the product vision for end user services and mobile device management — a clear statement of what the service will be in 18 months and why that matters to the business.  \n Maintain a rolling roadmap that balances new capability, technical debt, security and compliance obligations, and experience improvement; keep it honest about capacity.  \n Translate the EUC strategy and architecture direction into a sequenced, deliverable product backlog.  \n Own the business case and benefits realisation for product investment; be accountable for the value claimed, not just the spend approved.  \n Own, refine and prioritise the product backlog as the single source of truth for the squad; make prioritisation calls transparently and defend them.  \n Write clear user stories and acceptance criteria that engineers can build from and testers can verify — specific about the outcome, not prescriptive about the solution.  \n Lead sprint planning, refinement, review and retrospective alongside the Scrum Master; accept or reject work against acceptance criteria.  \n Manage dependencies across adjacent squads — identity, security, networking, service management — and escalate early when they threaten delivery.  \n Own the release and change approach for user-visible change, including pilot rings, communications and rollback triggers.  \n Be the voice of the employee in every prioritisation conversation, and hold the evidence to back it: research, telemetry, ticket analysis and direct observation.  \n Run continuous discovery — user interviews, shadowing in the field and on the shop floor, surveys, usability testing — with the populations who are least like head office.  \n Convert digital experience (DEX) telemetry and service desk data into prioritised, root-cause-addressing backlog items; treat every recurring ticket category as a product defect until proven otherwise.  \n Own adoption: define what good adoption looks like before launch, measure it after, and act when it does not materialise.  \n Own the product for the mobile estate: enrolment and provisioning experience, BYOD vs. corporate-owned models, app catalogue and distribution, and the employee-facing side of mobile security policy.  \n Own the BYOD proposition end to end — the privacy commitment, the employee terms, the enrolment journey and the trust that makes people willing to participate.  \n Manage the mobile OS release cycle as a recurring product event: annual iOS and Android major releases, beta assessment, compatibility validation and controlled rollout.  \n Own the product relationship with mobile carriers, MDM platform vendors and app suppliers.  \n Build and maintain relationships across business units, regions and functions; run a stakeholder forum or product council that makes trade-offs visible rather than fought in private.  \n Partner with Cyber Security to land control changes in ways employees will accept and comply with — security outcomes delivered through good product design rather than mandate.  \n Engage works councils, employee representatives and Privacy where mobile telemetry, BYOD or device monitoring is in scope.  \n Report on product performance to senior stakeholders in outcome terms.  \n Professional Qualifications   \n Bachelor s degree in a relevant discipline, or equivalent demonstrable professional experience.  \n Product ownership certifications desirable (e.g., Certified Scrum Product Owner (CSPO), SAFe POPM, Professional Scrum Product Owner (PSPO), ITIL v4 Foundation, Microsoft Endpoint Administrator Associate).  \n Area of Specialisation   \n Product ownership at scale for end user services and mobile device management, with direct working familiarity with an enterprise MDM/UEM platform (e.g., Microsoft Intune).  \n Mobile estate strategy across iOS and Android, corporate-owned and BYOD, standard knowledge-worker devices and specialised field, clinical, lab and manufacturing devices.  \n Digital employee experience (DEX) and service-desk-driven product improvement, using telemetry and ticket analysis to prioritise root-cause fixes.  \n Related Experience Required   \n Overall 15 years and 12 years in technology delivery, including 5 years as a Product Owner or Product Manager with genuine backlog authority (not a business analyst writing another team s requirements).  \n Product or service ownership serving 10,000 users across multiple countries.  \n Demonstrable hands-on product experience in end user computing, digital workplace or mobile device management — including direct familiarity with an enterprise MDM/UEM platform.  \n Sustained experience owning a backlog for a cross-functional agile squad, through multiple release cycles, in a scaled delivery environment.  \n Track record of using user research and quantitative telemetry to drive prioritisation, with a specific example of a decision the data changed.  \n A demonstrable product outcome delivered and measured — adoption, experience, effort or cost — not merely a feature shipped.  \n Proven ability to manage senior and conflicting stakeholders across business units and regions, and to hold a prioritisation decision under pressure.  \n Fluent English; credible with both engineers and executives in a global matrixed organisation.  \n Willingness to travel internationally, approximately [10–15]% of the time — including to sites, labs and field locations where the devices are actually used.  \n Desirable:  \n Experience in a regulated industry — pharmaceutical, life sciences, biotech, financial services or healthcare — including GxP-validated systems and the change control that comes with them.  \n Product ownership for specialised or frontline mobile devices: rugged handhelds, lab and clinical devices, field-force tablets, shared/kiosk devices, scanners and shop-floor endpoints.  \n Experience with deskless and frontline worker populations — employees without a corporate laptop, whose primary device is shared or personal.  \n Works council and employee-representation engagement, particularly on BYOD, mobile telemetry and device monitoring.  \n Mobile app product experience — internal app store curation, in-house mobile app lifecycle, MAM policy design.  \n Experience delivering a major platform migration or transition as a product owner — MDM platform change, MSP transition, or BYOD programme launch.  \n Service design or UX research background; journey mapping and service blueprinting.  \n Carrier and telecom management — mobile contracts, eSIM, international roaming, expense management.  \n AI-enabled workplace tooling product experience — Copilot, virtual agents, AI-assisted support deflection.  \n Accessibility and assistive technology as a designed-in part of the device proposition.  \n Sustainability — device longevity, refurbishment and circular IT built into the product roadmap.  \n Skills/Background \n Deep product craft across backlog ownership, outcome-based requirements, continuous discovery, and value definition and measurement.  \n Endpoint management platform fluency (Microsoft Intune or comparable MDM/UEM tooling) — enough to have credible conversations with engineers and challenge estimates.  \n Understanding of endpoint security fundamentals — conditional access, compliance policy, encryption — and the trade-offs each imposes on the user.  \n Fluency in agile delivery tooling (Azure DevOps, Jira, ServiceNow) — able to run a backlog others can actually read.  \n Influence without authority — landing decisions across engineering, security, service delivery, regions and vendors through evidence and relationship.  \n Communication — equally credible in a sprint refinement and in a steering committee; able to translate technical constraint into business consequence.  \n Comfort with conflict — the role exists at the intersection of security, cost and experience, and someone is always disappointed.  \n Bias to evidence — willing to change position when the data contradicts a strongly held view, including their own.  \n #AGTech\n Skills \nAgile Leadership, Agile Methodology, Backlogs, Cross-Functional Teamwork, Design Thinking, DevOps, GxPs, Mobile Device Management (MDM), Platform Development, Process Diagrams, Product Ownership, Product Strategies, Project Management, Requirements Gathering, Services Management, Software Development, User Experience (UX), User Research, User Story  \n  \n \n Why GSK? \n Uniting science, technology and talent to get ahead of disease together. \n \n GSK is a global biopharma company with a purpose to unite science, technology and talent to get ahead of disease together. We aim to positively impact the health of 2.5 billion people by the end of the decade, as a successful, growing company where people can thrive. We get ahead of disease by preventing and treating it with innovation in specialty medicines and vaccines. We focus on four therapeutic areas: respiratory, immunology and inflammation; oncology; HIV; and infectious diseases – to impact health at scale.\n \n People and patients around the world count on the medicines and vaccines we make, so we’re committed to creating an environment where our people can thrive and focus on what matters most. Our culture of being ambitious for patients, accountable for impact and doing the right thing is the foundation for how, together, we deliver for patients, shareholders and our people.\n \n Inclusion at GSK: \n As an employer committed to Inclusion, we encourage you to reach out if you need any adjustments during the recruitment process.\n \n Please contact our Recruitment Team at IN.recruitment-adjustments gsk.com to discuss your needs.\n \n Important notice to Employment businesses/ Agencies \n GSK does not accept referrals from employment businesses and/or employment agencies in respect of the vacancies posted on this site. All employment businesses/agencies are required to contact GSK s commercial and general procurement/human resources department to obtain prior written authorization before referring any candidates to GSK. The obtaining of prior written authorization is a condition precedent to any agreement (verbal or written) between the employment business/ agency and GSK. In the absence of such written authorization being obtained any actions undertaken by the employment business/agency shall be deemed to have been performed without the consent or contractual agreement of GSK. GSK shall therefore not be liable for any fees arising from such actions or any fees arising from any referrals by employment businesses/agencies in respect of the vacancies posted on this site.\n \n It has come to our attention that the names of GlaxoSmithKline or GSK or our group companies are being used in connection with bogus job advertisements or through unsolicited emails asking candidates to make some payments for recruitment opportunities and interview. Please be advised that such advertisements and emails are not connected with the GlaxoSmithKline group in any way.\n \n GlaxoSmithKline does not charge any fee whatsoever for recruitment process. Please do not make payments to any individuals / entities in connection with recruitment with any GlaxoSmithKline (or GSK) group company at any worldwide location. Even if they claim that the money is refundable. \n \n If you come across unsolicited email from email addresses not ending in gsk.com or job advertisements which state that you should contact an email address that does not end in “gsk.com”, you should disregard the same and inform us by emailing askus gsk.com , so that we can confirm to you if the job is genuine.",
+      "skills": [
+        "REACH",
+        "GxP",
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 91,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-26T09:09:30.721Z"
+    },
+    {
+      "source": "Workday",
+      "company": "GSK",
+      "domain": "pharma",
+      "title": "Senior Analyst/Lead/Senior Lead -Quality Regulatory Intelligence",
+      "location": "Bengaluru Luxor North Tower",
+      "postedText": "Posted 5 Days Ago",
+      "externalPath": "/job/Bengaluru-Luxor-North-Tower/Senior-Analyst-Lead-Senior-Lead--Quality-Regulatory-Intelligence_452742",
+      "reqId": "452742",
+      "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Senior-Analyst-Lead-Senior-Lead--Quality-Regulatory-Intelligence_452742",
+      "applyUrl": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Senior-Analyst-Lead-Senior-Lead--Quality-Regulatory-Intelligence_452742",
+      "description": null,
+      "skills": [
+        "regulatory intelligence"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 87,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-26T09:09:30.722Z"
+    },
+    {
+      "source": "Workday",
+      "company": "GSK",
+      "domain": "pharma",
+      "title": "Senior Principal - Product Owner - EUC/MDM",
+      "location": "Hyderabad Wework Krishe Emerald",
+      "postedText": "Posted 3 Days Ago",
+      "externalPath": "/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---Product-Owner---EUC-MDM_449009",
+      "reqId": "449009",
+      "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---Product-Owner---EUC-MDM_449009",
+      "applyUrl": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---Product-Owner---EUC-MDM_449009",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 85,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-26T09:09:30.722Z"
+    },
+    {
+      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Senior Regulatory Associate (CMC)",
       "location": "",
-      "postedText": "Posted 4 Days Ago",
+      "postedText": "Posted 5 Days Ago",
       "externalPath": "/job/Senior-Regulatory-Associate--CMC-_25114946",
       "reqId": "25114946",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/Senior-Regulatory-Associate--CMC-_25114946",
@@ -593,7 +735,7 @@
       "domain": "pharma / CRO",
       "title": "Regulatory Consultant",
       "location": "",
-      "postedText": "Posted 4 Days Ago",
+      "postedText": "Posted 5 Days Ago",
       "externalPath": "/job/Regulatory-Consultant_25114938",
       "reqId": "25114938",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/Regulatory-Consultant_25114938",
@@ -636,7 +778,7 @@
       "domain": "pharma / CRO",
       "title": "Regulatory Consultant (RA Biologics exp / EU market)",
       "location": "",
-      "postedText": "Posted 8 Days Ago",
+      "postedText": "Posted 9 Days Ago",
       "externalPath": "/job/Regulatory-Consultant---EU-Centralized-Regulatory-Procedure-experience---office-based-_25112537",
       "reqId": "25112537",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/Regulatory-Consultant---EU-Centralized-Regulatory-Procedure-experience---office-based-_25112537",
@@ -678,7 +820,7 @@
       "domain": "pharma / CRO",
       "title": "Senior Medical Writer (Regulatory writing)",
       "location": "",
-      "postedText": "Posted 2 Days Ago",
+      "postedText": "Posted 3 Days Ago",
       "externalPath": "/job/Senior-Medical-Writer--Regulatory-writing-_25114936",
       "reqId": "25114936",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/Senior-Medical-Writer--Regulatory-writing-_25114936",
@@ -719,7 +861,7 @@
       "domain": "specialty chemical",
       "title": "Senior Associate/Analyst- GL Accounting",
       "location": "IN-HYDERABAD-DIVYASHREE",
-      "postedText": "Posted 28 Days Ago",
+      "postedText": "Posted 29 Days Ago",
       "externalPath": "/job/IN-HYDERABAD-DIVYASHREE/Senior-Associate-Analyst--GL-Accounting_2026-0686",
       "reqId": "2026 - 0686",
       "url": "https://ashland.wd12.myworkdayjobs.com/en-US/AshlandCareers1/job/IN-HYDERABAD-DIVYASHREE/Senior-Associate-Analyst--GL-Accounting_2026-0686",
@@ -750,6 +892,45 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-05T09:40:42.855Z"
+    },
+    {
+      "source": "Workday",
+      "company": "GSK",
+      "domain": "pharma",
+      "title": "Principal Manufacturing Systems Analyst",
+      "location": "Bengaluru Luxor North Tower",
+      "postedText": "Posted 2 Days Ago",
+      "externalPath": "/job/Bengaluru-Luxor-North-Tower/Principal-Manufacturing-Systems-Analyst_448979",
+      "reqId": "448979",
+      "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Principal-Manufacturing-Systems-Analyst_448979",
+      "applyUrl": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Principal-Manufacturing-Systems-Analyst_448979",
+      "description": "About the Team: \n  \n Enterprise Systems is the backbone of GSK’s internal operations in Digital & Tech, enabling GSK Global Functions teams such as Finance, Procurement, HR, Legal, Compliance, WREF, CGA and Corporate Secretariat to run seamlessly. This team designs and delivers cutting-edge digital platforms that power critical processes, ensuring efficiency, compliance, and scalability across the enterprise.  \n    \n Enterprise Systems Management & Business Operations delivers digital solutions that support Enterprise Systems running as a high-performing organisation. This team drives financial discipline, operational rigour and strategic alignment across the ES portfolio that safeguard GSK’s integrity and reputation globally. By joining this team, you’ll help shape systems that support thousands of employees worldwide, driving innovation and reliability in the tools that keep GSK moving forward. \n Job Purpose  \n The Manufacturing Systems Analyst is the subject-matter expert for manufacturing systems, manufacturing processes and the data generated across shop-floor, laboratory and manufacturing-operations environments. The role develops a detailed understanding of how equipment, automation, historians, MES/MOM, LIMS/LES, PAT and related systems create, transform and consume data, and ensures that information is usable by Manufacturing, MSAT, Quality, CMC and R&D stakeholders. \n The role analyses data flows across ISA-95 (International Society of Automation standard 95) Levels 2, 3 and 5 and translates manufacturing and scientific needs into clear requirements, process models, source-to-target mappings, contextualization rules, data-quality controls and acceptance criteria. The job holder works closely with FIL, automation, OT, application, data, cloud and architecture teams, providing the manufacturing-data expertise needed to design integrations and data products that preserve batch, material, asset, process, sample, method, timestamp, unit, quality and provenance context. \n The role acts as the bridge between manufacturing and technical teams, supporting discovery, design, testing, deployment, issue investigation, and continuous improvement. It develops reusable manufacturing data definitions, mappings, analysis methods, documentation and training, while promoting consistent interpretation and use of manufacturing data across sites, products and programs. \n Key Responsibilities  \n Analyze end-to-end business processes, system interactions and data flows across ISA-95 Level 2 equipment and control systems, Level 3 manufacturing operations systems, and Level 5 enterprise, analytics, cloud and R&D platforms. \n Use approved AI tools in your day-to-day work to improve your own productivity and your team’s ways of working, sharing what works and applying sound judgement, including validating outputs and following GSK’s Responsible AI, privacy and security requirements. \n Hold mappings, interface definitions and test scenarios under version control, peer-review them before release, and run scripted data-reconciliation and regression checks with the evidence kept with the change. \n Lead functional and data investigations across manufacturing systems, escalating promptly where batch execution, product quality, patient supply, data integrity or scientific interpretation may be affected. \n Define functional interface requirements and detailed manufacturing data mappings for automation, historians, MES (Manufacturing Execution System)/MOM (Manufacturing Operations Management), LIMS (Laboratory Information Management System)/LES (Laboratory Execution System) , PAT (Process Analytical Technology), laboratory instruments, asset systems and enterprise or scientific data platforms. \n Analyze manufacturing records, events, tags, messages, logs, metadata and data-quality results to identify missing context, inconsistent definitions, mapping defects, data loss, duplication, timing issues and opportunities for improvement. \n Coach site analysts, engineers, data stewards and super users in manufacturing-system processes, data interpretation, contextualization, testing and issue diagnosis. \n Lead manufacturing-systems analysis and data workstreams across multiple projects, releases or sites. \n Review and approve functional requirements, process models, data mappings, interface specifications, test scenarios, traceability and validation evidence for the assigned scope. \n Provide manufacturing-process and data expertise during complex incidents, releases and stabilization, coordinating business SMEs, site teams, technical teams and suppliers. \n Assess functional and data risks and ensure mitigation addresses process control, GxP compliance, data integrity, traceability, usability, resilience and supportability. \n Maintain reusable manufacturing-data definitions, canonical and semantic mappings, ISA-95-aligned models, namespace conventions, business rules, data-quality rules and analysis templates. \n Document the functional use, source structures and data semantics of industrial interfaces such as OPC UA, MQTT/Sparkplug B, APIs (Application Programming Interface), message queues, files and databases, and support technical teams in selecting appropriate integration approaches. \n Develop and govern contextualization and semantic mappings from equipment tags and process signals to assets, materials, batches, process steps, samples, methods and products using metadata, master data, ontologies and knowledge-graph-ready relationships. \n Specify and verify how manufacturing and laboratory data must be made available to enterprise and R&D consumers while retaining source, timestamp, unit of measure, quality status, lineage, batch and equipment context. \n Partner with CMC, MSAT (Manufacturing Science and Technology), Data Science and R&D teams to translate scientific and process-analysis needs into scalable integration services and consumable, well-described data products. \n Define business and data requirements for completeness, ordering, reconciliation, duplicate handling, late-arriving data, traceability and recovery where connectivity or downstream services may be interrupted. \n Ensure manufacturing-system and data requirements reflect applicable access, segregation, security, privacy, retention, audit-trail and controlled-change expectations. \n Lead functional risk assessments, requirements of traceability, data verification, user acceptance testing and validation support using a risk-based approach appropriate to GxP and data-integrity requirements. \n Coordinate business readiness, cutover verification, data reconciliation, hypercare and transition to service, including data ownership, issue triage, support procedures and escalation paths. \n Support formal technical assurance, audits and inspections and ensure corrective actions are evidence based. \n Translate lessons from manufacturing-systems analysis and data investigations into improved requirements, data definitions and cross-team analysis practices. \n Key Relationships / Customers  \n Business and Site Stakeholders  \n Manufacturing, Quality, Laboratory, Supply Chain and MSAT stakeholders \n Site engineers, automation teams, super users and key users \n Business Process Owners and operational risk owners \n Digital & Technology Stakeholders  \n Product Managers and Product Owners \n Solution and Enterprise Architects \n Engineering, DevOps, Data and Integration teams \n Service Managers, Cyber Security and Infrastructure teams \n Validation, Quality and technical assurance teams \n Other  \n Technology vendors \n System integrators and specialist engineering partners \n Managed service and support providers \n  \n Basic Qualifications: \n Bachelor s or Master s degree in Engineering, Computer Science, Information Technology, Automation, Data, Life Sciences, or a relevant technical discipline.\n Minimum 5 years of experience as a manufacturing systems analyst, business systems analyst, manufacturing-data analyst, MES/LIMS analyst, automation or process-data SME supporting manufacturing or laboratory systems and data environments.\n Experience leading manufacturing-systems analysis, requirements gathering, and data-definition activities for a product family, platform, programme, or multiple sites.\n Experience reviewing or approving business and functional requirements, process models, data mappings, interface specifications, test scripts, traceability documentation, and validation evidence.\n Experience leading functional or data root-cause investigations involving manufacturing systems, interfaces, workflows, master data, and operational records.\n Experience coordinating Manufacturing, MSAT, Quality, Laboratory, Data, Engineering, site, and supplier teams through discovery, design, testing, deployment, and stabilization activities.\n Experience performing technical risk assessments and defining or tracking mitigations covering security, data integrity, resilience, compliance, and supportability.\n Experience coaching engineers or creating reusable standards, patterns, guidance, or knowledge materials based on implementation experience and lessons learned.\n Experience preparing or providing technical documentation and evidence for audits, inspections, or formal technical assurance activities.\n Experience analyzing data flows and documenting functional requirements, source-to-target mappings, and acceptance criteria between ISA-95 Level 2 systems such as PLC, SCADA, DCS, equipment, instruments, PAT, and historians and Level 3 platforms such as MES/MOM, LIMS/LES, EBR, scheduling, quality, and maintenance systems.\n Experience translating Manufacturing, MSAT, CMC, or R&D information needs into documented requirements for Level 3 manufacturing data consumed by Level 5 enterprise, cloud, analytics, data lakehouse, ontology, or knowledge graph platforms, including assessment of data fitness, context, and lineage.\n Experience analyzing data structures, semantics, quality, and interface constraints associated with OPC UA, MQTT or Sparkplug B, REST APIs, message brokers/event streaming, SQL, time-series data, and secure file or database exchange, and using that analysis to define requirements or assess interface suitability with technical specialists.\n Experience defining manufacturing information requirements and reviewing canonical models, Unified Namespace structures, topic/naming conventions, schema evolution, metadata, and master-data mappings for semantic consistency, traceability, and business use.\n Experience defining requirements and mappings that retain batch, material, asset, process, sample, method, timestamp, unit, quality, and provenance context across source and consuming systems.\n Experience defining business scenarios and data acceptance criteria for integration, performance, store-and-forward, retry, and recovery testing, and reviewing reconciliation and observability results against defined criteria for data completeness, ordering, timeliness, and integrity.\n Experience working with cloud or edge data platforms, data pipelines, version-controlled requirements or mappings, release processes, and operational support activities.\n   \n Preferred Qualifications: \n LIMS, LES, laboratory instruments, sample/method data.\n OPC UA, MQTT, Sparkplug B.\n REST APIs, message brokers, event streaming/queues.\n UNS (Unified Namespace) , canonical information models, semantic interoperability.\n SQL, data profiling, reconciliation and analysis.\n Practical scripting capability is desirable.\n Manufacturing data flowing to cloud/enterprise platforms.\n Scientific metadata, semantic modelling, ontology mapping, knowledge graphs.\n Metadata, master data, genealogy, lineage, time-series/event data.\n Especially regulated manufacturing/laboratory environments.\n Cloud, integration, automation, data, validation, cyber security or engineering certifications.\n  \n #AGTech \n #GSK-LI \n Skills \nApplication Integrations, Application Programming Interface (API) Security, CI/CD, Cloud Engineering, Configuration Management (CM), Database Management, Data Engineering, Data Integration, Front-End Development, Internet of Things (IoT), Mobile Development, RESTful API Design, Security System Design, Software Development Life Cycle (SDLC), Version Control, Web Development  \n  \n \n Why GSK? \n Uniting science, technology and talent to get ahead of disease together. \n \n GSK is a global biopharma company with a purpose to unite science, technology and talent to get ahead of disease together. We aim to positively impact the health of 2.5 billion people by the end of the decade, as a successful, growing company where people can thrive. We get ahead of disease by preventing and treating it with innovation in specialty medicines and vaccines. We focus on four therapeutic areas: respiratory, immunology and inflammation; oncology; HIV; and infectious diseases – to impact health at scale.\n \n People and patients around the world count on the medicines and vaccines we make, so we’re committed to creating an environment where our people can thrive and focus on what matters most. Our culture of being ambitious for patients, accountable for impact and doing the right thing is the foundation for how, together, we deliver for patients, shareholders and our people.\n \n Inclusion at GSK: \n As an employer committed to Inclusion, we encourage you to reach out if you need any adjustments during the recruitment process.\n \n Please contact our Recruitment Team at IN.recruitment-adjustments gsk.com to discuss your needs.\n \n Important notice to Employment businesses/ Agencies \n GSK does not accept referrals from employment businesses and/or employment agencies in respect of the vacancies posted on this site. All employment businesses/agencies are required to contact GSK s commercial and general procurement/human resources department to obtain prior written authorization before referring any candidates to GSK. The obtaining of prior written authorization is a condition precedent to any agreement (verbal or written) between the employment business/ agency and GSK. In the absence of such written authorization being obtained any actions undertaken by the employment business/agency shall be deemed to have been performed without the consent or contractual agreement of GSK. GSK shall therefore not be liable for any fees arising from such actions or any fees arising from any referrals by employment businesses/agencies in respect of the vacancies posted on this site.\n \n It has come to our attention that the names of GlaxoSmithKline or GSK or our group companies are being used in connection with bogus job advertisements or through unsolicited emails asking candidates to make some payments for recruitment opportunities and interview. Please be advised that such advertisements and emails are not connected with the GlaxoSmithKline group in any way.\n \n GlaxoSmithKline does not charge any fee whatsoever for recruitment process. Please do not make payments to any individuals / entities in connection with recruitment with any GlaxoSmithKline (or GSK) group company at any worldwide location. Even if they claim that the money is refundable. \n \n If you come across unsolicited email from email addresses not ending in gsk.com or job advertisements which state that you should contact an email address that does not end in “gsk.com”, you should disregard the same and inform us by emailing askus gsk.com , so that we can confirm to you if the job is genuine.",
+      "skills": [
+        "REACH",
+        "CMC",
+        "GxP",
+        "compliance",
+        "documentation",
+        "audit"
+      ],
+      "experience": "5+ yrs",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 77,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-26T09:09:30.720Z"
     },
     {
       "source": "Workday",
@@ -944,7 +1125,7 @@
       "domain": "pharma / CRO",
       "title": "Country Regulatory Specialist",
       "location": "",
-      "postedText": "Posted 21 Days Ago",
+      "postedText": "Posted 22 Days Ago",
       "externalPath": "/job/Country-Regulatory-Specialist_25114615",
       "reqId": "25114615",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/Country-Regulatory-Specialist_25114615",
@@ -974,6 +1155,42 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-05T09:40:42.856Z"
+    },
+    {
+      "source": "Workday",
+      "company": "GSK",
+      "domain": "pharma",
+      "title": "Associate Director, Product Owner - Compliance",
+      "location": "Hyderabad Wework Krishe Emerald",
+      "postedText": "Posted Yesterday",
+      "externalPath": "/job/Hyderabad-Wework-Krishe-Emerald/Associate-Director--Product-Owner---Compliance_448838",
+      "reqId": "448838",
+      "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Associate-Director--Product-Owner---Compliance_448838",
+      "applyUrl": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Associate-Director--Product-Owner---Compliance_448838",
+      "description": "Job Purpose: \n The Associate Director, Product Owner - Compliance is responsible for maximising the value of a set of compliance technology products across the Legal, Compliance & WREF domain by translating business needs into a prioritised backlog and leading delivery across the product lifecycle, within strategic and financial guardrails set by the Director, Compliance Product Manager and Senior Director of Legal, Compliance & WREF Digital & Tech. They work closely with business stakeholders to define outcomes and ensure delivered functionality is usable, secure, compliant, supportable, and aligned to product strategy. \n The Compliance Product Owner guides Product Analysts and works with delivery teams to ensure requirements are clear, value-driven, and data-informed, while overseeing iterative delivery that improves product performance, adoption, and operational readiness.\n This role operates under GSK s Performance with Choice hybrid working approach, typically expecting 2–3 days per week in the office, with the specific pattern agreed between the successful candidate and their manager based on role and team needs. Key Responsibilities: \n Partner with business stakeholders to understand functional needs, refine requirements, and define product outcomes that support business priorities, within guardrails set by the Director, Compliance Product Manager and Senior Director of Legal, Compliance & WREF Digital & Tech.\n Own and manage the Product backlog (e.g. Jira, ADO etc), for all Compliance products ensuring requirements (e.g., epics, features, user stories) are well-defined and supported by minimum data inputs (e.g., cost drivers, user volumes, risk/sensitivity, process impact, dependencies).\n Make prioritisation decisions for the Product backlog based on value, cost, risk, business continuity, and resource capacity, escalating only where strategic trade-offs are required by the Director, Compliance Product Manager\n Lead the Product team’s delivery activities, guiding Product Analysts and working with Engineers, Architects, and Testers to ensure solutions are fit-for-purpose, secure, compliant, supportable, and aligned to architectural standards.\n Drive operational readiness by applying a delivery readiness checklist covering support model requirements, training needs, continuity planning, configuration/runbook documentation, release notes, and user onboarding.\n Define and maintain the Product performance dashboard, tracking adoption, cycle time/throughput, stability/defects, UX signals (e.g., CSAT, SUS, completion rates), and support effort; use performance insights to drive continuous improvement.\n Ensure product changes follow required the digital & tech management system (DTMS) security controls, risk assessments, data handling policies, and regulated change processes, obtaining approvals from relevant SMEs where required.\n Support Solution Architects to assess design options and manage cross-Product dependencies, contract/interface impacts, and sequencing needs to support interoperability and consistent business outcomes.\n Act as an escalation point for the Product team and business users on functional product issues, guiding decisions within agreed financial, risk, and architectural guardrails set by the Director, Compliance Product Manager and Director, Domain Architecture.\n Contribute to the improvement of delivery practices within the Product, promoting agile (i.e. SaFe, Scrum etc), iterative, value-driven, and data-led ways of working, including meaningful measurement of benefits and operational impact.\n Support the Director, Compliance Product Manager with the development of bold, data lead roadmaps for the Compliance tech stack and partner to ensure our tech stack is top quartile in this space\n Be the aligned Tech Business Partner to the Compliance Risk Analytics & Monitoring team – ensuring their data products are best in class and driving a data and insights lead transformation for compliance\n   \n Required Skills: \n Bachelor s or Master s degree in a relevant field (e.g., Computer Science, Information Technology, or Engineering), or equivalent experience.\n Industry certifications highly desirable (e.g. Agile Methodologies, CPM).\n Knowledge of Compliance domains within large FTSE organisation and familiarity with the technology platforms that enable Risk & Compliance business processes\n Knowledge of systems/platforms such as OneTrust, ServiceNow, Databricks, Certa, Harvey, Legora \n Knowledge of deploying agentic capabilities for compliance functions. \n 15 to 19 years of experience working in product delivery, digital solutions, business systems, or process-led technology roles.\n Proven experience defining and prioritising functional requirements (e.g., epics, features, user stories) and managing a product backlog.\n Experience working within Enterprise technology, particularly aligned to the Compliance function\n Experience working directly with business stakeholders to translate needs into feasible, value-led technology changes.\n Demonstrated ability to make prioritisation decisions based on business value, process impact, risk, cost, and technology constraints.\n Experience leading delivery teams or analysts through the product lifecycle, from refinement and design through testing, release, and adoption.\n Familiarity with enterprise governance requirements such as change control, security, data protection, and regulatory/compliance considerations.\n Exposure to continuous improvement approaches (e.g., automation, process simplification, user-centred enhancements) that uplift product adoption, stability, or user experience.\n Experience working within agile delivery environments and using iterative planning, delivery, and release practices.\n  \n Preferred Skills: \n Strong communication and influencing skills, able to explain technology constraints clearly and support stakeholders in making informed product decisions.\n Skilled in coaching and guiding Product Analysts and delivery team members to ensure requirements, documentation, and solutions meet business needs and compliance expectations.\n Able to interpret business processes, user feedback, and operational data to identify opportunities for process simplification, automation, and improved user experience.\n Comfortable working within structured governance, security, and data protection requirements, ensuring product changes remain controlled, supportable, and compliant.\n Strong analytical mindset, able to weigh value, risk, complexity, and cost to make prioritisation decisions and sequence backlog items appropriately.\n Skills \nAgentic AI, Agile Delivery, Agile Methodology, AI Compliance, Change Controls, Data Analytics, Product Management, Product Strategies, Requirements Gathering, Technology Compliance, Third Party Risk Management  \n  \n \n Why GSK? \n Uniting science, technology and talent to get ahead of disease together. \n \n GSK is a global biopharma company with a purpose to unite science, technology and talent to get ahead of disease together. We aim to positively impact the health of 2.5 billion people by the end of the decade, as a successful, growing company where people can thrive. We get ahead of disease by preventing and treating it with innovation in specialty medicines and vaccines. We focus on four therapeutic areas: respiratory, immunology and inflammation; oncology; HIV; and infectious diseases – to impact health at scale.\n \n People and patients around the world count on the medicines and vaccines we make, so we’re committed to creating an environment where our people can thrive and focus on what matters most. Our culture of being ambitious for patients, accountable for impact and doing the right thing is the foundation for how, together, we deliver for patients, shareholders and our people.\n \n Inclusion at GSK: \n As an employer committed to Inclusion, we encourage you to reach out if you need any adjustments during the recruitment process.\n \n Please contact our Recruitment Team at IN.recruitment-adjustments gsk.com to discuss your needs.\n \n Important notice to Employment businesses/ Agencies \n GSK does not accept referrals from employment businesses and/or employment agencies in respect of the vacancies posted on this site. All employment businesses/agencies are required to contact GSK s commercial and general procurement/human resources department to obtain prior written authorization before referring any candidates to GSK. The obtaining of prior written authorization is a condition precedent to any agreement (verbal or written) between the employment business/ agency and GSK. In the absence of such written authorization being obtained any actions undertaken by the employment business/agency shall be deemed to have been performed without the consent or contractual agreement of GSK. GSK shall therefore not be liable for any fees arising from such actions or any fees arising from any referrals by employment businesses/agencies in respect of the vacancies posted on this site.\n \n It has come to our attention that the names of GlaxoSmithKline or GSK or our group companies are being used in connection with bogus job advertisements or through unsolicited emails asking candidates to make some payments for recruitment opportunities and interview. Please be advised that such advertisements and emails are not connected with the GlaxoSmithKline group in any way.\n \n GlaxoSmithKline does not charge any fee whatsoever for recruitment process. Please do not make payments to any individuals / entities in connection with recruitment with any GlaxoSmithKline (or GSK) group company at any worldwide location. Even if they claim that the money is refundable. \n \n If you come across unsolicited email from email addresses not ending in gsk.com or job advertisements which state that you should contact an email address that does not end in “gsk.com”, you should disregard the same and inform us by emailing askus gsk.com , so that we can confirm to you if the job is genuine.",
+      "skills": [
+        "REACH",
+        "compliance",
+        "documentation"
+      ],
+      "experience": "15–19 yrs",
+      "salary": {
+        "display": "Expected ₹30–55 LPA",
+        "minLPA": 30,
+        "maxLPA": 55,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 73,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-26T09:09:30.719Z"
     },
     {
       "source": "Workday",
@@ -1010,6 +1227,70 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-03T01:07:00.215Z"
+    },
+    {
+      "source": "Workday",
+      "company": "GSK",
+      "domain": "pharma",
+      "title": "Senior Analyst / Lead / Senior Lead – Planning & Forecasting Analyst",
+      "location": "India - Karnataka - Bengaluru",
+      "postedText": "Posted 5 Days Ago",
+      "externalPath": "/job/India---Karnataka---Bengaluru/Senior-Analyst---Lead---Senior-Lead---Planning---Forecasting-Analyst_452125",
+      "reqId": "452125",
+      "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/India---Karnataka---Bengaluru/Senior-Analyst---Lead---Senior-Lead---Planning---Forecasting-Analyst_452125",
+      "applyUrl": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/India---Karnataka---Bengaluru/Senior-Analyst---Lead---Senior-Lead---Planning---Forecasting-Analyst_452125",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 67,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-26T09:09:30.722Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Sanofi",
+      "domain": "pharma",
+      "title": "Senior Analyst - Data & Process Management",
+      "location": "Hyderabad",
+      "postedText": "Posted 30 Days Ago",
+      "externalPath": "/job/Hyderabad/Senior-Analyst---Data---Process-Management_R2880352",
+      "reqId": "R2880352",
+      "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Hyderabad/Senior-Analyst---Data---Process-Management_R2880352",
+      "applyUrl": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Hyderabad/Senior-Analyst---Data---Process-Management_R2880352",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 67,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-26T09:09:30.704Z"
     },
     {
       "source": "Workday",
@@ -1054,7 +1335,7 @@
       "domain": "pharma / CRO",
       "title": "Financial Analyst",
       "location": "IND-Gurugram",
-      "postedText": "Posted 24 Days Ago",
+      "postedText": "Posted 25 Days Ago",
       "externalPath": "/job/IND-Gurugram/Financial-Analyst_25110977",
       "reqId": "25110977",
       "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/IND-Gurugram/Financial-Analyst_25110977",
@@ -1158,19 +1439,78 @@
     },
     {
       "source": "Workday",
-      "company": "Accenture",
-      "domain": "consulting / MDM / analytics",
-      "title": "S&C GN Industry X - DERD PC - Product Compliance Transformation",
-      "location": "",
-      "postedText": "Posted 30+ Days Ago",
-      "externalPath": "/job/Kuala-Lumpur-Exchange-106/S-C-GN-Industry-X---DERD-PC---Product-Compliance-Transformation_R00339768",
-      "reqId": "R00339768",
-      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kuala-Lumpur-Exchange-106/S-C-GN-Industry-X---DERD-PC---Product-Compliance-Transformation_R00339768",
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kuala-Lumpur-Exchange-106/S-C-GN-Industry-X---DERD-PC---Product-Compliance-Transformation_R00339768",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Specialist I, QMDM",
+      "location": "Chennai (Guindy), India",
+      "postedText": "Posted 16 Days Ago",
+      "externalPath": "/job/Chennai-Guindy-India/Specialist-I--QMDM_R21084-1",
+      "reqId": "R21084",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Specialist-I--QMDM_R21084-1",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Specialist-I--QMDM_R21084-1",
       "description": null,
-      "skills": [
-        "compliance"
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 59,
+      "tier": "below",
+      "reasons": [
+        "title match",
+        "India"
       ],
+      "isNew": true,
+      "firstSeen": "2026-12-26T09:09:30.704Z"
+    },
+    {
+      "source": "Workday",
+      "company": "BMS",
+      "domain": "pharma",
+      "title": "As-Built Model Management Analyst",
+      "location": "Hyderabad - TS - IN",
+      "postedText": "Posted 9 Days Ago",
+      "externalPath": "/job/Hyderabad---TS---IN/As-Built-Model-Management-Analyst_R1609608-1",
+      "reqId": "R1609608",
+      "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Hyderabad---TS---IN/As-Built-Model-Management-Analyst_R1609608-1",
+      "applyUrl": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Hyderabad---TS---IN/As-Built-Model-Management-Analyst_R1609608-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 56,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-26T09:09:30.705Z"
+    },
+    {
+      "source": "Workday",
+      "company": "BMS",
+      "domain": "pharma",
+      "title": "Cost Intelligence & AI Analytics - Capital Projects",
+      "location": "Hyderabad - TS - IN",
+      "postedText": "Posted 24 Days Ago",
+      "externalPath": "/job/Hyderabad---TS---IN/Cost-Intelligence---AI-Analytics---Capital-Projects_R1608286",
+      "reqId": "R1608286",
+      "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Hyderabad---TS---IN/Cost-Intelligence---AI-Analytics---Capital-Projects_R1608286",
+      "applyUrl": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Hyderabad---TS---IN/Cost-Intelligence---AI-Analytics---Capital-Projects_R1608286",
+      "description": null,
+      "skills": [],
       "experience": "—",
       "salary": {
         "display": "Expected ₹8–14 LPA",
@@ -1179,13 +1519,292 @@
         "actual": false,
         "note": "estimated from seniority + India market"
       },
-      "score": 28,
+      "score": 56,
       "tier": "below",
       "reasons": [
-        "partial title match"
+        "partial title match",
+        "domain fit",
+        "India"
       ],
       "isNew": true,
-      "firstSeen": "2026-12-26T07:42:56.185Z"
+      "firstSeen": "2026-12-26T09:09:30.705Z"
+    },
+    {
+      "source": "Workday",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Senior Analyst - Statutory Audit",
+      "location": "Hyderabad GBS, India",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Hyderabad-GBS-India/Senior-Analyst--Accounting_R22323",
+      "reqId": "R22323",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst--Accounting_R22323",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst--Accounting_R22323",
+      "description": null,
+      "skills": [
+        "audit"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 54,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-26T09:09:30.704Z"
+    },
+    {
+      "source": "Workday",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Senior Specialist - Ingredient Compliance",
+      "location": "Mumbai, India",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
+      "reqId": "R22376",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Mumbai-India/Senior-Specialist---Ingredient-Compliance_R22376",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 54,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-26T09:09:30.704Z"
+    },
+    {
+      "source": "Workday",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Senior Analyst- Inventory & Cost Accounting",
+      "location": "Hyderabad GBS, India",
+      "postedText": "Posted 19 Days Ago",
+      "externalPath": "/job/Hyderabad-GBS-India/Senior-Analyst---Senior-Analyst--Inventory---Cost-Accounting_R20422",
+      "reqId": "R20422",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst---Senior-Analyst--Inventory---Cost-Accounting_R20422",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst---Senior-Analyst--Inventory---Cost-Accounting_R20422",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 52,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-26T09:09:30.704Z"
+    },
+    {
+      "source": "Workday",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Analyst",
+      "location": "Hyderabad GBS, India",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Hyderabad-GBS-India/Analyst_R12063",
+      "reqId": "R12063",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst_R12063",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst_R12063",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 41,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-26T09:09:30.704Z"
+    },
+    {
+      "source": "Workday",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Analyst - Inventory and Cost Accounting",
+      "location": "Hyderabad GBS, India",
+      "postedText": "Posted 3 Days Ago",
+      "externalPath": "/job/Hyderabad-GBS-India/Analyst---Inventory-and-Cost-Accounting_R24604",
+      "reqId": "R24604",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst---Inventory-and-Cost-Accounting_R24604",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst---Inventory-and-Cost-Accounting_R24604",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 41,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-26T09:09:30.704Z"
+    },
+    {
+      "source": "Workday",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Analyst II, READI",
+      "location": "Chennai (Guindy), India",
+      "postedText": "Posted 16 Days Ago",
+      "externalPath": "/job/Chennai-Guindy-India/Analyst-II--READI_R22517",
+      "reqId": "R22517",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Analyst-II--READI_R22517",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Analyst-II--READI_R22517",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 41,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-26T09:09:30.704Z"
+    },
+    {
+      "source": "Workday",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Financial Cost Analyst – Corporate Functions (SG&A)",
+      "location": "Hyderabad GBS, India",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Hyderabad-GBS-India/Financial-Cost-Analyst---Corporate-Functions--SG-A-_R23433",
+      "reqId": "R23433",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Financial-Cost-Analyst---Corporate-Functions--SG-A-_R23433",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Financial-Cost-Analyst---Corporate-Functions--SG-A-_R23433",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 41,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-26T09:09:30.704Z"
+    },
+    {
+      "source": "Workday",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Governance Analyst - Procurement",
+      "location": "Hyderabad GBS, India",
+      "postedText": "Posted 22 Days Ago",
+      "externalPath": "/job/Hyderabad-GBS-India/Governance-Analyst---Procurement_R22011-1",
+      "reqId": "R22011",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Governance-Analyst---Procurement_R22011-1",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Governance-Analyst---Procurement_R22011-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 41,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-26T09:09:30.704Z"
+    },
+    {
+      "source": "Workday",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Quality Analyst",
+      "location": "Hyderabad GBS, India",
+      "postedText": "Posted 9 Days Ago",
+      "externalPath": "/job/Hyderabad-GBS-India/Senior-Process-Coordinator_R21490",
+      "reqId": "R21490",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Process-Coordinator_R21490",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Process-Coordinator_R21490",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 41,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-26T09:09:30.704Z"
     }
   ]
 }
