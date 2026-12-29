@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-29T08:45:36.122Z",
+  "generatedAt": "2026-12-29T10:07:11.260Z",
   "profile": "Regulatory Analyst — chemical / pharma",
   "resumeLoaded": false,
   "candidate": null,
   "counts": {
-    "total": 39,
-    "goal": 24,
+    "total": 92,
+    "goal": 59,
     "target": 0,
-    "below": 15,
+    "below": 33,
     "overseas": 0,
-    "new": 10,
+    "new": 53,
     "strong": 0,
     "stretch": 0,
     "reach": 0
@@ -143,8 +143,145 @@
         "India",
         "≥15 LPA"
       ],
-      "isNew": true,
+      "isNew": false,
       "firstSeen": "2026-12-29T08:45:36.092Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Regulatory Affairs Manager (CMC)",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Regulatory-Affairs-Manager--CMC-_R-224460",
+      "reqId": "R-224460",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Regulatory-Affairs-Manager--CMC-_R-224460",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Regulatory-Affairs-Manager--CMC-_R-224460",
+      "description": null,
+      "skills": [
+        "CMC",
+        "regulatory affairs"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 94,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.231Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Regulatory Compliance Change Assessor - Manager",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Regulatory-Compliance-Change-Assessor---Manager_R-203258",
+      "reqId": "R-203258",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Regulatory-Compliance-Change-Assessor---Manager_R-203258",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Regulatory-Compliance-Change-Assessor---Manager_R-203258",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 92,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.231Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Regulatory Compliance Change Assessor - Manager",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Regulatory-Compliance-Change-Assessor---Manager_R-203257",
+      "reqId": "R-203257",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Regulatory-Compliance-Change-Assessor---Manager_R-203257",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Regulatory-Compliance-Change-Assessor---Manager_R-203257",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 92,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.231Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Sr Mgr Regulatory Affairs",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Sr-Mgr-Regulatory-Affairs_R-221826",
+      "reqId": "R-221826",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Sr-Mgr-Regulatory-Affairs_R-221826",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Sr-Mgr-Regulatory-Affairs_R-221826",
+      "description": null,
+      "skills": [
+        "regulatory affairs"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 92,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.231Z"
     },
     {
       "source": "Workday",
@@ -513,6 +650,661 @@
     },
     {
       "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Regulatory Affairs Manager (CMC)",
+      "location": "United States - Remote",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/United-States---Remote/Regulatory-Affairs-Manager--CMC-_R-261059-1",
+      "reqId": "R-261059",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Regulatory-Affairs-Manager--CMC-_R-261059-1",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Regulatory-Affairs-Manager--CMC-_R-261059-1",
+      "description": null,
+      "skills": [
+        "CMC",
+        "regulatory affairs"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 91,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "remote",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.231Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Senior Business Analyst – Clinical Data Foundation",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Senior-Business-Analyst---Clinical-Data-Foundation_R-239050",
+      "reqId": "R-239050",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Senior-Business-Analyst---Clinical-Data-Foundation_R-239050",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Senior-Business-Analyst---Clinical-Data-Foundation_R-239050",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 90,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.232Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Sr Associate Business Analyst",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Sr-Associate-Business-Analyst_R-252522",
+      "reqId": "R-252522",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Sr-Associate-Business-Analyst_R-252522",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Sr-Associate-Business-Analyst_R-252522",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 90,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.233Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Director, Global Regulatory Affairs – Cardiometabolic Disorders",
+      "location": "United States - Remote",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/United-States---Remote/Director--Global-Regulatory-Affairs---Cardiometabolic-Disorders_R-258855",
+      "reqId": "R-258855",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Director--Global-Regulatory-Affairs---Cardiometabolic-Disorders_R-258855",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Director--Global-Regulatory-Affairs---Cardiometabolic-Disorders_R-258855",
+      "description": null,
+      "skills": [
+        "regulatory affairs"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹30–55 LPA",
+        "minLPA": 30,
+        "maxLPA": 55,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 89,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "remote",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.231Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Global Regulatory Affairs Director - Inflammation and Rare Disease",
+      "location": "United States - Remote",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/United-States---Remote/Global-Regulatory-Affairs-Director---Inflammation-and-Rare-Disease_R-256634",
+      "reqId": "R-256634",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Global-Regulatory-Affairs-Director---Inflammation-and-Rare-Disease_R-256634",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Global-Regulatory-Affairs-Director---Inflammation-and-Rare-Disease_R-256634",
+      "description": null,
+      "skills": [
+        "regulatory affairs"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹30–55 LPA",
+        "minLPA": 30,
+        "maxLPA": 55,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 89,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "remote",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.231Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Regulatory Affairs Senior Manager – Regional Regulatory Lead",
+      "location": "United States - Remote",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/United-States---Remote/Regulatory-Affairs-Senior-Manager---Regional-Regulatory-Lead_R-260851",
+      "reqId": "R-260851",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Regulatory-Affairs-Senior-Manager---Regional-Regulatory-Lead_R-260851",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Regulatory-Affairs-Senior-Manager---Regional-Regulatory-Lead_R-260851",
+      "description": null,
+      "skills": [
+        "regulatory affairs"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 89,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "remote",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.231Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Parexel",
+      "domain": "pharma / CRO",
+      "title": "Senior Regulatory Affairs Associate/Consultant - Canadian Regulatory Strategy",
+      "location": "Canada-Ontario-Remote",
+      "postedText": "Posted 11 Days Ago",
+      "externalPath": "/job/Canada-Ontario-Remote/Senior-Regulatory-Affairs-Associate-Consultant---Canadian-Regulatory-Strategy_R0000043953-1",
+      "reqId": "R0000043953",
+      "url": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/Canada-Ontario-Remote/Senior-Regulatory-Affairs-Associate-Consultant---Canadian-Regulatory-Strategy_R0000043953-1",
+      "applyUrl": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/Canada-Ontario-Remote/Senior-Regulatory-Affairs-Associate-Consultant---Canadian-Regulatory-Strategy_R0000043953-1",
+      "description": null,
+      "skills": [
+        "regulatory affairs"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 89,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "remote",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.231Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Parexel",
+      "domain": "pharma / CRO",
+      "title": "Senior Regulatory Affairs Consultant - Ad Promo Strategist (Manager, Ad Promo - Health Canada expertise))",
+      "location": "Canada-Ontario-Remote",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Canada-Ontario-Remote/Senior-Regulatory-Affairs-Consultant---Ad-Promo-Strategist--Manager--Ad-Promo---Health-Canada-expertise--_R0000043679",
+      "reqId": "R0000043679",
+      "url": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/Canada-Ontario-Remote/Senior-Regulatory-Affairs-Consultant---Ad-Promo-Strategist--Manager--Ad-Promo---Health-Canada-expertise--_R0000043679",
+      "applyUrl": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/Canada-Ontario-Remote/Senior-Regulatory-Affairs-Consultant---Ad-Promo-Strategist--Manager--Ad-Promo---Health-Canada-expertise--_R0000043679",
+      "description": null,
+      "skills": [
+        "regulatory affairs"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 89,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "remote",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.231Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Parexel",
+      "domain": "pharma / CRO",
+      "title": "US Regulatory Strategist - Senior Regulatory Affairs Associate / Regulatory Affairs Consultant",
+      "location": "United States - Remote",
+      "postedText": "Posted 11 Days Ago",
+      "externalPath": "/job/United-States---Remote/US-Regulatory-Strategist---Senior-Regulatory-Affairs-Associate---Regulatory-Affairs-Consultant_R0000043952-1",
+      "reqId": "R0000043952",
+      "url": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/US-Regulatory-Strategist---Senior-Regulatory-Affairs-Associate---Regulatory-Affairs-Consultant_R0000043952-1",
+      "applyUrl": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/US-Regulatory-Strategist---Senior-Regulatory-Affairs-Associate---Regulatory-Affairs-Consultant_R0000043952-1",
+      "description": null,
+      "skills": [
+        "regulatory affairs"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 89,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "remote",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.231Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Associate Director, Biomedical Data Stewardship (Standards Lead)",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Senior-Manager--Biomedical-Data-Stewardship_R-238046",
+      "reqId": "R-238046",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Senior-Manager--Biomedical-Data-Stewardship_R-238046",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Senior-Manager--Biomedical-Data-Stewardship_R-238046",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹30–55 LPA",
+        "minLPA": 30,
+        "maxLPA": 55,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 85,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.231Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Global Regulatory Writing Manager",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Global-Regulatory-Writing-Manager_R-203647",
+      "reqId": "R-203647",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Global-Regulatory-Writing-Manager_R-203647",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Global-Regulatory-Writing-Manager_R-203647",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 85,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.231Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Senior Manager - P2P Operational lead and AP Regulatory",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Senior-Manager---P2P-Operational-lead-and-AP-Regulatory_R-258774",
+      "reqId": "R-258774",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Senior-Manager---P2P-Operational-lead-and-AP-Regulatory_R-258774",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Senior-Manager---P2P-Operational-lead-and-AP-Regulatory_R-258774",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 85,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.231Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Senior Manager - Regulatory Data Management",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Senior-Manager---Regulatory-Data-Management_R-202319",
+      "reqId": "R-202319",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Senior-Manager---Regulatory-Data-Management_R-202319",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Senior-Manager---Regulatory-Data-Management_R-202319",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 85,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.231Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Senior Manager Process Development - Technical and Regulatory Authoring",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 14 Days Ago",
+      "externalPath": "/job/India---Hyderabad/Senior-Manager-Process-Development---Technical-and-Regulatory-Authoring_R-262281",
+      "reqId": "R-262281",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Senior-Manager-Process-Development---Technical-and-Regulatory-Authoring_R-262281",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Senior-Manager-Process-Development---Technical-and-Regulatory-Authoring_R-262281",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 85,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.231Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Sr Associate Master Data Management",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Sr-Associate-Master-Data-Management_R-249529",
+      "reqId": "R-249529",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Sr-Associate-Master-Data-Management_R-249529",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Sr-Associate-Master-Data-Management_R-249529",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 85,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.232Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Sr Associate, Master Data Management",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Sr-Associate--Master-Data-Management_R-257182",
+      "reqId": "R-257182",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Sr-Associate--Master-Data-Management_R-257182",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Sr-Associate--Master-Data-Management_R-257182",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 85,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.232Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Sr. Associate Systems and Master Data Management",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 19 Days Ago",
+      "externalPath": "/job/India---Hyderabad/Sr-Associate-Systems-and-Master-Data-Management_R-264328",
+      "reqId": "R-264328",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Sr-Associate-Systems-and-Master-Data-Management_R-264328",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Sr-Associate-Systems-and-Master-Data-Management_R-264328",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 85,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.232Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Sr. Associate Systems and Master Data Management",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 9 Days Ago",
+      "externalPath": "/job/India---Hyderabad/Sr-Associate-Systems-and-Master-Data-Management_R-262269",
+      "reqId": "R-262269",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Sr-Associate-Systems-and-Master-Data-Management_R-262269",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Sr-Associate-Systems-and-Master-Data-Management_R-262269",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 85,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.232Z"
+    },
+    {
+      "source": "Workday",
+      "company": "GSK",
+      "domain": "pharma",
+      "title": "Senior Principal - Product Owner - EUC/MDM",
+      "location": "Hyderabad Wework Krishe Emerald",
+      "postedText": "Posted 6 Days Ago",
+      "externalPath": "/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---Product-Owner---EUC-MDM_449010-1",
+      "reqId": "449010",
+      "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---Product-Owner---EUC-MDM_449010-1",
+      "applyUrl": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---Product-Owner---EUC-MDM_449010-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 85,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.248Z"
+    },
+    {
+      "source": "Workday",
+      "company": "GSK",
+      "domain": "pharma",
+      "title": "Senior Principal - Product Owner - EUC/MDM",
+      "location": "Hyderabad Wework Krishe Emerald",
+      "postedText": "Posted 6 Days Ago",
+      "externalPath": "/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---Product-Owner---EUC-MDM_449009",
+      "reqId": "449009",
+      "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---Product-Owner---EUC-MDM_449009",
+      "applyUrl": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---Product-Owner---EUC-MDM_449009",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 85,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.248Z"
+    },
+    {
+      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Senior Regulatory Associate (CMC)",
@@ -548,6 +1340,40 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-21T07:45:10.610Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Parexel",
+      "domain": "pharma / CRO",
+      "title": "Senior / Global Regulatory Labeling Strategist",
+      "location": "United States - Remote",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/United-States---Remote/Senior---Global-Regulatory-Labeling-Strategist_R0000048107",
+      "reqId": "R0000048107",
+      "url": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/Senior---Global-Regulatory-Labeling-Strategist_R0000048107",
+      "applyUrl": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/Senior---Global-Regulatory-Labeling-Strategist_R0000048107",
+      "description": null,
+      "skills": [
+        "labeling"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 84,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "remote",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.231Z"
     },
     {
       "source": "Workday",
@@ -622,6 +1448,103 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-03T01:07:00.215Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Regulatory Promotion Reviewer - Associate Director",
+      "location": "United States - Remote",
+      "postedText": "Posted 13 Days Ago",
+      "externalPath": "/job/United-States---Remote/Regulatory-Promotion-Reviewer---Associate-Director_R-264866-1",
+      "reqId": "R-264866",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Regulatory-Promotion-Reviewer---Associate-Director_R-264866-1",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Regulatory-Promotion-Reviewer---Associate-Director_R-264866-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹30–55 LPA",
+        "minLPA": 30,
+        "maxLPA": 55,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 82,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "remote",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.231Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Parexel",
+      "domain": "pharma / CRO",
+      "title": "Associate Director, Regulatory Advertising & Promotion (work from home)",
+      "location": "United States - Remote",
+      "postedText": "Posted 14 Days Ago",
+      "externalPath": "/job/United-States---Remote/Associate-Director--Regulatory-Advertising---Promotion--work-from-home-_R0000048345",
+      "reqId": "R0000048345",
+      "url": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/Associate-Director--Regulatory-Advertising---Promotion--work-from-home-_R0000048345",
+      "applyUrl": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/Associate-Director--Regulatory-Advertising---Promotion--work-from-home-_R0000048345",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹30–55 LPA",
+        "minLPA": 30,
+        "maxLPA": 55,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 82,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "remote",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.231Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Regulatory Affairs Mgr",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Regulatory-Affairs-Mgr_R-221693",
+      "reqId": "R-221693",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Regulatory-Affairs-Mgr_R-221693",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Regulatory-Affairs-Mgr_R-221693",
+      "description": null,
+      "skills": [
+        "regulatory affairs"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹8–14 LPA",
+        "minLPA": 8,
+        "maxLPA": 14,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 81,
+      "tier": "below",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.231Z"
     },
     {
       "source": "Workday",
@@ -748,6 +1671,161 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-24T07:47:29.177Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Associate IS Business Analyst",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Associate-IS-Business-Analyst_R-256745",
+      "reqId": "R-256745",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Associate-IS-Business-Analyst_R-256745",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Associate-IS-Business-Analyst_R-256745",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 79,
+      "tier": "below",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.233Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Business Analyst, Process Intelligence",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Business-Analyst--Process-Intelligence_R-243128-1",
+      "reqId": "R-243128",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Business-Analyst--Process-Intelligence_R-243128-1",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Business-Analyst--Process-Intelligence_R-243128-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 79,
+      "tier": "below",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.232Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Reference Data Governance Specialist",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Reference-Data-Governance-Specialist_R-251342-1",
+      "reqId": "R-251342",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Reference-Data-Governance-Specialist_R-251342-1",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Reference-Data-Governance-Specialist_R-251342-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 79,
+      "tier": "below",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.232Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Specialist Business Analyst (Pi Data Historian)",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Specialist-Business-Analyst--Pi-Data-Historian-_R-230775",
+      "reqId": "R-230775",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Specialist-Business-Analyst--Pi-Data-Historian-_R-230775",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Specialist-Business-Analyst--Pi-Data-Historian-_R-230775",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 79,
+      "tier": "below",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.232Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Specialist IS Business Analyst",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Specialist-IS-Business-Analyst_R-253540",
+      "reqId": "R-253540",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Specialist-IS-Business-Analyst_R-253540",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Specialist-IS-Business-Analyst_R-253540",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 79,
+      "tier": "below",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.233Z"
     },
     {
       "source": "Workday",
@@ -939,6 +2017,39 @@
     },
     {
       "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Regulatory Labeling Mgr",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Regulatory-Labeling-Mgr_R-255152",
+      "reqId": "R-255152",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Regulatory-Labeling-Mgr_R-255152",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Regulatory-Labeling-Mgr_R-255152",
+      "description": null,
+      "skills": [
+        "labeling"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹8–14 LPA",
+        "minLPA": 8,
+        "maxLPA": 14,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 76,
+      "tier": "below",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.231Z"
+    },
+    {
+      "source": "Workday",
       "company": "Syneos",
       "domain": "pharma / CRO",
       "title": "Sr Tech Vendor Relations Analyst- Hyderabad (hybrid)",
@@ -973,6 +2084,99 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-05T09:40:42.872Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Associate, Regulatory Writing",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 14 Days Ago",
+      "externalPath": "/job/India---Hyderabad/Associate--Regulatory-Writing_R-264326",
+      "reqId": "R-264326",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Associate--Regulatory-Writing_R-264326",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Associate--Regulatory-Writing_R-264326",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 74,
+      "tier": "below",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.231Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Data Steward",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Data-Steward_R-216588",
+      "reqId": "R-216588",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Data-Steward_R-216588",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Data-Steward_R-216588",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹8–14 LPA",
+        "minLPA": 8,
+        "maxLPA": 14,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 74,
+      "tier": "below",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.232Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Systems and Master Data Management Specialist",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Systems-and-Master-Data-Management-Specialist_R-253958",
+      "reqId": "R-253958",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Systems-and-Master-Data-Management-Specialist_R-253958",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Systems-and-Master-Data-Management-Specialist_R-253958",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 74,
+      "tier": "below",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.232Z"
     },
     {
       "source": "Workday",
@@ -1046,6 +2250,341 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-03T01:07:00.215Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Parexel",
+      "domain": "pharma / CRO",
+      "title": "Senior Market Development Analyst (Inside Sales Representative)",
+      "location": "United Kingdom-Sheffield-Remote",
+      "postedText": "Posted 8 Days Ago",
+      "externalPath": "/job/United-Kingdom-Sheffield-Remote/Senior-Market-Development-Analyst_R0000046386",
+      "reqId": "R0000046386",
+      "url": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-Kingdom-Sheffield-Remote/Senior-Market-Development-Analyst_R0000046386",
+      "applyUrl": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-Kingdom-Sheffield-Remote/Senior-Market-Development-Analyst_R0000046386",
+      "description": "When our values align, there s no limit to what we can achieve.   At Parexel, we all share the same goal - to improve the world s health. From clinical trials to regulatory, consulting, and market access, every clinical development solution we provide is underpinned by something special - a deep conviction in what we do.\n Each of us, no matter what we do at Parexel, contributes to the development of a therapy that ultimately will benefit a patient. We take our work personally, we do it with empathy and we re committed to making a difference.\n \n \n Parexel is in the business of improving the world’s health. We do this by providing a suite of biopharmaceutical services that help clients across the world transform scientific discoveries into new treatments.  We believe in our values, Patients First, Quality, Respect, Empowerment & Accountability. \n We are currently looking to recruit an experienced Senior Market Development Analyst (Inside Sales Representative) to be an integral part of our innovative and successful Inside Sales Group for Parexel s Mid/Large BioPharma accounts. \n This position will be based in the UK and can be fully remote and offers home based working, where you will work and collaborate with international peers and colleagues. As the Senior Market Development Analyst (Inside Sales Representative) you will support the Business Development function by applying the key capabilities to a defined portfolio of mid/large accounts, business units, and stakeholder groups. You will work work closely with Client Relationship Directors (CRDs), account owners, and VP-level BD leadership.\n This role combines account research, stakeholder intelligence, outreach coordination, CRM discipline, and follow-up support to identify whitespace and help progress opportunities with new and existing customers. \n You will contribute key insights and recommendations to account planning and opportunity progression, while the account owner remains accountable for overall account strategy, commercial decisions, executive relationships, negotiation, and opportunity ownership. Key Accountabilities: \n Account Research and Planning \n • Research assigned mid/large accounts, including business priorities, organizational structures, therapeutic areas, product development portfolios, and relevant market activity\n • Maintain accurate account intelligence, stakeholder maps, opportunity trackers, and follow-up documentation\n • Evaluate funding, pipeline, organizational, and other relevant business signals to inform account priorities\n • Identify whitespace, expansion opportunities, and relevant buying centers within assigned accounts\n • Support the development of account-specific engagement plans in partnership with the Sales team\n Client Relationship Management and Team Support \n • Analyze existing client organizations to understand hierarchies, influencers, buying centers, relationship pathways, and opportunities to expand Parexel’s footprint\n Support account reviews, opportunity discussions, campaign planning, and other account-team activities with timely research and actionable insights\n • Coordinate information and handoffs across Sales, Marketing, Operations, and subject-matter experts as appropriate\n • Support continuous relationship development to help position Parexel as a full-service partner\n Account Engagement Support \n • Identify and anticipate opportunities to deliver additional solutions to existing customers\n • Develop a strong understanding of client product development portfolios, business priorities, and pain points\n • Prepare account briefs, stakeholder summaries, meeting preparation materials, personalized outreach, and follow-up recommendations\n • Support engagement with key stakeholders across relevant functions within sponsor organizations, in coordination with the account team\n • Use LinkedIn Sales Navigator, Gong Engage, and equivalent tools to support coordinated outreach and document engagement outcomes\n Reporting and Analytics \n • Develop and maintain recurring reports and dashboards that track account research, engagement activity, opportunity support, and relevant market development KPIs\n • Analyze data from Salesforce, Citeline, Zymewire, and other sources to identify account-level trends, business signals, whitespace, and opportunities\n • Present findings, proposed strategies, and recommended next steps to account teams and BD leadership in a clear and concise format\n • Support ad hoc analytical requests from CRDs, account owners, and VP BD as needed\n • Contribute to continuous improvement of reporting processes, account intelligence, and data quality standards.\n Skills :\n • Proficiency in Salesforce CRM, including pipeline tracking and reporting\n • Experience with market intelligence platforms such as Citeline and Zymewire\n • Familiarity with sales engagement tools such as Gong Engage or equivalent\n • Proficiency with LinkedIn Sales Navigator for prospect identification and outreach\n • Strong command of MS Office/365, including Excel and PowerPoint\n • Ability to analyze and interpret market and commercial data\n • Experience building reports and dashboards to support sales performance tracking\n • Understanding of CRO industry dynamics and clinical development outsourcing models\n • Strong written and verbal communication skills\n • Ability to synthesize complex information into clear, concise summaries\n • Effective collaboration and stakeholder management skills\n • Strong organizational skills and attention to detail\n • Ability to manage multiple priorities in a fast-paced commercial environment\n • Self-motivated with a proactive approach to identifying opportunities\n • Comfortable working independently as an individual contributor\n Knowledge and Experience : \n • Strong previous sales experience in market development, inside sales, business development analytics, or a related commercial role.\n • Previous sales development, lead generation and sales profiling experience is required. \n • Prior experience in a CRO, life sciences, consulting company, or comparable commercial environment is preferred but not required\n • Demonstrated experience using CRM platforms and market intelligence tools to support pipeline development\n • Familiarity with the mid/large pharma and biotech sponsor segment preferred\n • Experience preparing materials and reports for senior commercial stakeholders\n • Up to 15% travel may be required\n Education :\n • Bachelor s degree in Life Sciences, Business, Marketing, or a related field required\n • Advanced degree (MBA or MS) a plus\n • Relevant certifications in sales, CRM platforms, or market analytics are beneficial.\n In return we will be able to offer you a structured career pathway and development within the role including awareness and understanding of the industry. Your hard work will be rewarded with a competitive salary, bonus, and a benefits package including holiday, pension and other leading-edge benefits that you would expect with a company of this type. Apply today to begin your Parexel journey! \n #LI-LG2",
+      "skills": [
+        "documentation",
+        "Excel",
+        "stakeholder management"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 70,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "remote",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.231Z"
+    },
+    {
+      "source": "Workday",
+      "company": "GSK",
+      "domain": "pharma",
+      "title": "Associate Director, Product Owner - Compliance",
+      "location": "Hyderabad Wework Krishe Emerald",
+      "postedText": "Posted Yesterday",
+      "externalPath": "/job/Hyderabad-Wework-Krishe-Emerald/Associate-Director--Product-Owner---Compliance_448838",
+      "reqId": "448838",
+      "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Associate-Director--Product-Owner---Compliance_448838",
+      "applyUrl": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Associate-Director--Product-Owner---Compliance_448838",
+      "description": null,
+      "skills": [
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹30–55 LPA",
+        "minLPA": 30,
+        "maxLPA": 55,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 69,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.248Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Content Data Analytics Manager",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Content-Data-Analytics-Manager_R-259412",
+      "reqId": "R-259412",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Content-Data-Analytics-Manager_R-259412",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Content-Data-Analytics-Manager_R-259412",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 67,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.232Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Senior Associate, Data Analytics & Automation Analyst - AXP",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 19 Days Ago",
+      "externalPath": "/job/India---Hyderabad/Senior-Associate--Data-Analytics---Automation-Analyst---AXP_R-262272",
+      "reqId": "R-262272",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Senior-Associate--Data-Analytics---Automation-Analyst---AXP_R-262272",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Senior-Associate--Data-Analytics---Automation-Analyst---AXP_R-262272",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 67,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.232Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Sr Associate Data Analytics",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Sr-Associate-Data-Analytics_R-252848-1",
+      "reqId": "R-252848",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Sr-Associate-Data-Analytics_R-252848-1",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Sr-Associate-Data-Analytics_R-252848-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 67,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.232Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Sr Associate Data Analytics & Reporting",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Sr-Associate-Data-Analytics---Reporting_R-255157",
+      "reqId": "R-255157",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Sr-Associate-Data-Analytics---Reporting_R-255157",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Sr-Associate-Data-Analytics---Reporting_R-255157",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 67,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.232Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Sr. Associate, Content Ops Analytics",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Sr-Associate---Content-Data-Analyst--Global-Strategy---Metrics-_R-240426",
+      "reqId": "R-240426",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Sr-Associate---Content-Data-Analyst--Global-Strategy---Metrics-_R-240426",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Sr-Associate---Content-Data-Analyst--Global-Strategy---Metrics-_R-240426",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 67,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.232Z"
+    },
+    {
+      "source": "Workday",
+      "company": "GSK",
+      "domain": "pharma",
+      "title": "Principal Manufacturing Systems Analyst",
+      "location": "Bengaluru Luxor North Tower",
+      "postedText": "Posted 5 Days Ago",
+      "externalPath": "/job/Bengaluru-Luxor-North-Tower/Principal-Manufacturing-Systems-Analyst_448979",
+      "reqId": "448979",
+      "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Principal-Manufacturing-Systems-Analyst_448979",
+      "applyUrl": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Principal-Manufacturing-Systems-Analyst_448979",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 67,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.248Z"
+    },
+    {
+      "source": "Workday",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Specialist I, QMDM",
+      "location": "Chennai (Guindy), India",
+      "postedText": "Posted 19 Days Ago",
+      "externalPath": "/job/Chennai-Guindy-India/Specialist-I--QMDM_R21084-1",
+      "reqId": "R21084",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Specialist-I--QMDM_R21084-1",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Specialist-I--QMDM_R21084-1",
+      "description": "Job Summary \nAre you passionate about service excellence? Would you love to work for a global organization that is doing more good for people and planet? IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products. Global Business Services: Delivering streamlined, scalable support—enhancing efficiency, compliance and service excellence across the company. The role is based in Chennai, India(hybrid role). Be part of a creative, solution-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration. \n \n Where You ll Make a Difference \n Ensure the accuracy, consistency, and integrity of Material and Quality Master Data across global manufacturing sites.\n Support critical business operations by maintaining high-quality master data that enables product creation, manufacturing, regulatory compliance, and customer satisfaction.\n Contribute to new product development by managing quality documentation, specifications, statements, and reports required by customers.\n Drive continuous improvement initiatives and support global master data transition projects across multiple regions.\n Collaborate with cross-functional stakeholders to resolve data issues, improve processes, and enhance operational efficiency.\n Play a key role in ensuring compliance with internal quality standards, regulatory requirements, and global business policies.\n What Makes You the Right Fit \n Bachelor s degree in Science, Chemistry, Food Technology, Engineering, Supply Chain, Business Administration, or a related field.\n Experience in Master Data Management, Quality Management, Supply Chain, Manufacturing Operations, or related business functions.\n Knowledge of SAP Material Master, Quality Management processes, and enterprise data management principles.\n Strong analytical and problem-solving skills with a high attention to detail.\n Ability to manage multiple priorities while maintaining accuracy and meeting service level agreements (SLAs).\n Excellent communication and stakeholder management skills with the ability to work across global teams and functions.\n Customer-focused mindset with a commitment to delivering high-quality service and support.\n How Would You Stand Out? \n Experience working with SAP Master Data Governance (MDG), Material Master, or Quality Management modules.\n Exposure to global manufacturing environments and cross-regional master data operations.\n Knowledge of regulatory documentation, religious certifications, tariff codes, trade compliance, or product compliance processes.\n Experience supporting data migration, system implementations, or master data transition projects.\n Proven track record of driving process improvements, automation initiatives, and data quality enhancements.\n Ability to train users, develop documentation, and support continuous improvement initiatives across the organization.\n Why Choose Us? \n At IFF, you ll be part of a global team that is shaping the future of food, beverage, health, biosciences, and consumer products. We foster a culture of innovation, collaboration, and continuous learning where every contribution matters. You ll have the opportunity to work on impactful global projects, collaborate with diverse teams across regions, and develop expertise in master data, quality management, and business operations while contributing to solutions that touch millions of lives every day.\n \n IFF is an Equal Opportunity Employer. \n   \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability. Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more \n   \n \n \n \n \n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
+      "skills": [
+        "compliance",
+        "documentation",
+        "SAP",
+        "stakeholder management"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 67,
+      "tier": "below",
+      "reasons": [
+        "title match",
+        "India"
+      ],
+      "isNew": false,
+      "firstSeen": "2026-12-29T08:45:36.090Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Corteva",
+      "domain": "agriscience / crop chemical",
+      "title": "Credit Analyst",
+      "location": "Hyderabad, Telangana, India",
+      "postedText": "Posted 8 Days Ago",
+      "externalPath": "/job/Hyderabad-Telangana-India/Credit-Analyst_248576W",
+      "reqId": "248576W",
+      "url": "https://corteva.wd5.myworkdayjobs.com/en-US/Corteva/job/Hyderabad-Telangana-India/Credit-Analyst_248576W",
+      "applyUrl": "https://corteva.wd5.myworkdayjobs.com/en-US/Corteva/job/Hyderabad-Telangana-India/Credit-Analyst_248576W",
+      "description": "Position: Credit Analyst\n Location: Hyderabad Job Type: Permanent \n Shift Timings: 9:30 AM to 6:30 PM \n 1. Position Summary \n The role is responsible for evaluating customer creditworthiness, managing credit exposure, driving timely collections, and minimizing overdue receivables while maintaining strong relationships with customers, distributors, dealers, and Commercial teams.\n The candidate will have a strong understanding of credit and collections processes, customer account management, and the seasonal dynamics of the agricultural market. The role requires effective collaboration with internal and external stakeholders to optimize working capital, mitigate financial risks, and support sustainable business growth.\n 2. Required Knowledge, Skills & Competencies \n Strong interpersonal, communication, and negotiation skills to engage effectively with customers, distributors, Commercial teams, and banking partners.\n Excellent analytical and problem-solving abilities to assess customer creditworthiness, payment behavior, collection trends, and financial risks.\n Ability to prioritize competing responsibilities, meet deadlines, and work effectively in a fast-paced business environment.\n Proficiency in Microsoft Office applications, particularly Excel, Outlook, Word, and PowerPoint, for data analysis, reporting, and business communication.\n Working knowledge of SAP Accounts Receivable (AR) for customer account analysis, transaction monitoring, reconciliations, and reporting.\n Understanding of credit risk assessment, accounts receivable aging, collections management, and working capital metrics such as DSO and past-due balances.\n Awareness of agricultural business environment, including seasonal demand, distributor and dealer networks, inventory liquidation, and market-related collection challenges.\n Strong attention to detail, accountability, and commitment to compliance with company policies and internal controls.\n Continuous improvement mindset with an interest in automation, digital tools, and process optimization.\n 3. Essential Duties & Responsibilities \n A. Credit Risk Assessment & Management \n Evaluate customer creditworthiness through financial analysis, payment history, credit reports, and business performance.\n Review and recommend appropriate customer credit limits and payment terms in accordance with company credit policies.\n Conduct periodic credit reviews for distributors, dealers, and other channel partners to assess financial stability and repayment capacity.\n Monitor customer credit exposure, credit limit utilization, and payment behavior to identify emerging risks.\n Provide timely credit risk insights and recommendations to Sales and Commercial teams to support informed business decisions.\n Ensure compliance with credit approval procedures, authorization limits, and internal control requirements.\n B. Collections & Accounts Receivable Management \n Execute proactive collection strategies to achieve monthly and quarterly collection targets while minimizing overdue receivables.\n Engage directly with customers through calls, emails, and follow-ups to secure timely payments and resolve outstanding balances.\n Collaborate closely with local Sales, Commercial teams, and banking partners to facilitate collections and resolve payment-related challenges.\n Monitor accounts receivable aging, past-due balances, and customer payment commitments, ensuring timely follow-up and escalation.\n Coordinate customer cheque collections, bank deposits, and related documentation to ensure timely processing and accurate recording of receipts.\n Identify high-risk and long-outstanding receivables and coordinate appropriate recovery actions with relevant stakeholders.\n Ensure collection activities comply with company policies, applicable regulations, and established ethical standards.\n C. Customer Account Reconciliation & Dispute Resolution \n Investigate and resolve customer payment disputes, deductions, short payments, and reconciliation differences.\n Partner with Customer Service, Sales, Commercial, and Finance teams to address billing discrepancies, pricing disputes, claims, and credit note issues.\n Perform periodic customer account reconciliations and obtain balance confirmations to maintain accurate receivable records.\n Coordinate with Cash Application teams to resolve unapplied receipts, unidentified payments, and allocation discrepancies.\n Maintain accurate customer account information, collection records, payment commitments, and supporting documentation.\n Ensure timely resolution of disputes to prevent unnecessary aging and improve collection efficiency.\n D. Collection Forecasting, Reporting & Performance Monitoring \n Prepare and maintain accurate weekly and monthly collection forecasts based on customer commitments, historical payment patterns, and market conditions.\n Monitor actual collections against forecasts, investigate variances, and recommend corrective actions.\n Prepare regular reports on accounts receivable aging, overdue balances, customer credit exposure, and collection performance.\n Analyze key performance indicators, including: Days Sales Outstanding (DSO)\n Past-Due (PD) balances and percentages\n Collection performance against targets\n Collection forecast accuracy\n Customer credit exposure and utilization\n High-risk and long-outstanding receivables\n \n Identify collection trends, payment risks, and improvement opportunities, providing actionable insights to Finance and Commercial leadership.\n Support working capital optimization through improved collections, overdue reduction, and effective receivables management.\n E. Compliance, Internal Controls & Audit Support \n Ensure compliance with company credit policies, collection procedures, approval matrices, and internal control standards.\n Maintain accurate and complete documentation supporting credit assessments, collection activities, and customer account transactions.\n Identify control gaps and operational risks, recommending appropriate corrective measures.\n Support internal and external audits by providing required reports, reconciliations, and supporting documentation.\n Ensure timely escalation of significant credit risks, collection issues, and policy exceptions.\n F. Process Improvement, Automation & Digital Transformation \n Identify opportunities to simplify, standardize, and improve credit and collection processes.\n Contribute innovative ideas to enhance collection effectiveness, reporting accuracy, and operational efficiency.\n Support automation initiatives involving AR reporting, customer follow-ups, collection forecasting, and credit risk monitoring.\n Leverage SAP, Excel, Power BI, and other available digital tools to improve data analysis and decision-making.\n Participate in continuous improvement and digital transformation projects supporting Credit & Collections operations.\n 4. Educational Qualifications & Experience \n Education \n Bachelor s degree in Commerce, Finance, Accounting, Business Administration, or a related discipline.\n MBA in Finance, CA Inter, or CMA qualification will be an added advantage.\n Experience \n Preferably 3–6 years of relevant experience in Credit Management, Accounts Receivable, Collections, or related Finance operations.\n Exposure to customer credit assessments, collection forecasting, and receivables management.\n Experience collaborating with Sales, Commercial, and Finance stakeholders",
+      "skills": [
+        "compliance",
+        "documentation",
+        "SAP",
+        "Excel",
+        "audit",
+        "data analysis"
+      ],
+      "experience": "3–6 yrs",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 66,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.222Z"
     },
     {
       "source": "Workday",
@@ -1196,13 +2735,153 @@
       "source": "Workday",
       "company": "IFF",
       "domain": "flavors / fragrances / ingredients",
-      "title": "Specialist I, QMDM",
+      "title": "Senior Analyst- Inventory & Cost Accounting",
+      "location": "Hyderabad GBS, India",
+      "postedText": "Posted 22 Days Ago",
+      "externalPath": "/job/Hyderabad-GBS-India/Senior-Analyst---Senior-Analyst--Inventory---Cost-Accounting_R20422",
+      "reqId": "R20422",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst---Senior-Analyst--Inventory---Cost-Accounting_R20422",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst---Senior-Analyst--Inventory---Cost-Accounting_R20422",
+      "description": "Job Summary \nAre you passionate about service excellence? Would you love to work for a global organization that is doing more good for people and planet? IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences. We deliver sustainable innovations that elevate everyday products. Food Ingredients: Innovating improved nutritional profiles, better taste and texture, and greater cost efficiency to meet the needs of global food and beverage manufacturers. The role is based in Hyderabad, India(hybrid role). Be part of a creative, solution-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration. \n \n \n Where You ll Make a Difference \n Drive accurate inventory accounting and valuation processes that directly impact financial reporting.\n Support month-end and year-end close activities, ensuring timely and compliant reporting.\n Partner with manufacturing, supply chain, and finance teams to improve inventory visibility and control.\n Analyze inventory cost drivers, variances, and reconciliations to identify improvement opportunities.\n Contribute to process optimization initiatives that enhance efficiency, compliance, and data accuracy.\n Support audit readiness by maintaining robust documentation and controls.\n Key Responsibilities\n Record financial transactions accurately in the ERP system in accordance with established guidelines.\n Prepare and review account reconciliations to ensure accuracy and completeness.\n Analyze financial data and provide meaningful insights to support decision-making.\n Prepare reports and presentations to support financial analysis and reporting.\n Support supervisors and senior team members on projects and ongoing tasks.\n Monitor and analyze inventory volume drivers including production settlements, WBS, and internal order allocations.\n Support allocation cycles and cost flow impacting inventory and cost of goods sold.\n Execute and support actual costing runs and inventory valuation activities.\n Analyze purchase price variances (PPV) and production variances, identifying root causes.\n Process and validate manual inventory postings (goods in transit, accruals, corrections).\n Perform inventory reconciliations (subledger vs GL) and manage backlog resolution.\n Investigate inventory discrepancies including quantity/value mismatches and negative stock.\n Support period-end close activities including settlements, variance analysis, and reporting.\n Ensure proper documentation and support for audit requirements related to inventory.\n Support allocation cycle governance and closing cockpit activities.\n Identify and support process improvements in inventory accounting and reporting.\n What Makes You the Right Fit? \n Bachelor s degree in Accounting, Finance, Business Administration, or a related field.\n 2-5 years of experience in accounting, inventory accounting, cost accounting, or shared services environments.\n Strong knowledge of accounting principles, reconciliations, financial reporting, and inventory processes.\n Analytical mindset with the ability to identify trends, variances, and process gaps.\n Excellent attention to detail and commitment to accuracy.\n Strong communication and stakeholder management skills.\n Ability to work independently while collaborating effectively across teams.\n How Would You Stand Out? \n Experience supporting manufacturing or supply chain finance environments.\n Hands-on experience with inventory valuation, actual costing, standard costing, and variance analysis.\n Knowledge of SAP or other ERP platforms.\n Experience with process improvement, automation, or continuous improvement initiatives.\n Familiarity with audit support, compliance controls, and financial governance processes.\n Proven ability to manage multiple priorities in a fast-paced global environment.\n Why Choose Us? \n Opportunity to build expertise in inventory accounting and costing within a global organization.\n Collaborative environment with exposure to Finance, Operations, and Supply Chain teams.\n Diverse career growth and learning opportunities.\n Chance to work on impactful projects that improve financial processes and controls.\n Inclusive culture focused on innovation, continuous improvement, and professional development.\n Meaningful role contributing to business performance and operational excellence.\n \n Important Information Regarding This Position For your awareness, IFF has announced its intention to sell its Food Ingredients Business to CVC Capital Partners. The sale is presently expected to close in the first half of 2027, pending regulatory approvals and other closing conditions. The Food Ingredient business unit will remain a part of IFF until close and, at such time, it will transition to CVC Capital Partners. In applying for this position, you acknowledge your awareness that the position is a part of the Food Ingredient business unit and has been identified to transition to CVC Capital Partners. We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability. Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more\n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
+      "skills": [
+        "compliance",
+        "documentation",
+        "SAP",
+        "audit",
+        "stakeholder management"
+      ],
+      "experience": "2–5 yrs",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 62,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": false,
+      "firstSeen": "2026-12-29T08:45:36.091Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Parexel",
+      "domain": "pharma / CRO",
+      "title": "Data Surveillance Analyst",
+      "location": "United States - Remote",
+      "postedText": "Posted 27 Days Ago",
+      "externalPath": "/job/United-States---Remote/Data-Surveillance-Analyst_R0000048133",
+      "reqId": "R0000048133",
+      "url": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/Data-Surveillance-Analyst_R0000048133",
+      "applyUrl": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/United-States---Remote/Data-Surveillance-Analyst_R0000048133",
+      "description": "When our values align, there s no limit to what we can achieve.   At Parexel, we all share the same goal - to improve the world s health. From clinical trials to regulatory, consulting, and market access, every clinical development solution we provide is underpinned by something special - a deep conviction in what we do.\n \n Each of us, no matter what we do at Parexel, contributes to the development of a therapy that ultimately will benefit a patient. We take our work personally, we do it with empathy and we re committed to making a difference.\n \n \n Parexel FSP has an exciting opportunity for a candidate with a background in data management. The Data Surveillance Analyst (DSA) is responsible for analyzing scientific and operational data to support the Data Surveillance process and reviewing project-specific Quality Tolerance Limits. They assist in developing Data Surveillance Plans (DSPs) and conduct defined project reviews. The DSA also attends internal and external Data Surveillance meetings, where they present relevant findings to the project team. \n Key Accountabilities \n Data Surveillance Plan Development and Technology Configuration: \n Support the development of a robust Data Surveillance Plan, including Key Risk Indicators, Quality Tolerance Limits, and central statistical analysis.\n Configure and Maintain Data Surveillance technologies (e.g., Clue Points Central Monitoring Platform).\n Create data import mapping for all data sources.\n Create and set-up standard and bespoke KRIs.\n Create and set-up statistical analysis parameters.\n  \n Data Surveillance Review: \n Review relevant data via the scoped technologies and additional sources as required to support reviews designated for the DS Analyst per the project specific Data Surveillance Plan, including project specific Quality Tolerance Limits.\n Document findings from Data Surveillance activities in the DS Findings Form, Issue Tracking system(s) and other as appropriate.\n Provide feedback and work with Technology teams to identify potential solutions that match the business and technology strategy.\n Apply working knowledge and judgment to identify and evaluate potential data quality trend, outliers and emergent issues.\n Determine and implement appropriate follow-up action with the input of other / relevant parties and / or guidance provided, if applicable.\n Actively participate in Investigator and other external or internal meetings and audits & regulatory inspections as required. \n Recognize impact of study non-compliance/issues/delays/data quality signals and communicate/promptly escalate to FL any site and/or study issues that require immediate action.\n Maintain a positive, results orientated work environment, building partnerships and collaborative relationships, communicating with team(s) in an open, balanced, objective manner, modeling the HPC values.\n Work with team members to meet project goals and encourage the support of team members where required.\n Maintain a working knowledge of and ensure compliance with applicable ICH-GCP Guidelines, international and local regulations, Parexel SOPs, other Parexel / Sponsor training requirements and study.\n Refresh technologies for each review cycle per DS Plan\n Perform core reviews per DS Plan\n Document instances of atypical data per DS Plan\n Collaborate with DS Team Members to correlate findings from various sources\n Support PL with DS Review meeting, driving reviews and decisions as needed and agreeing on actions.\n Engage DS Team to compile signals/actions into client ready list.\n Support documentation of actions in Clue Points Issue Management system (links to VV for any on-site interventions required).\n Complete, share, and file Central Monitoring Report.\n All other duties as assigned by management.\n  \n Skills: \n Comprehensive knowledge of Parexel RBQM processes and data surveillance methods\n Familiarity with centralized monitoring and Data Driven Monitoring practices\n Proficient in data analysis, trend identification, and issue triage\n Basic understanding of SDTM domains and data operations concepts\n Basic SAS programming skills\n Proficient in relevant software: CTMS, EDMS, MS Office, and Parexel-specific technologies\n Client-focused with strong quality orientation\n Effective in matrix and global virtual team environments\n Excellent interpersonal and communication skills, including presentation abilities\n Strong time management and multitasking capabilities\n Ability to work independently with minimal supervision\n  \n Knowledge and Experience:  \n 2 or more years of relevant medical, clinical or data management work experience recommended\n Experience of working within an adaptive monitoring design study, and/or participating in a Central Monitoring/Data Surveillance process highly recommended.\n Basic SAS programming and/or SQL script writing required\n  \n Education: \n Educated to a degree level (medical, biological science, pharmacy and/or data analytics, preferred) or relevant clinical, technology or business equivalent.\n #LI-KW1\n \n EEO Disclaimer Parexel is an equal opportunity employer.  Qualified applicants will receive consideration for employment without regard to legally protected status, which in the US includes race, color, religion, sex, sexual orientation, gender identity, national origin, disability or protected veteran status.",
+      "skills": [
+        "ICH",
+        "compliance",
+        "documentation",
+        "data analysis"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 61,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "remote"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.229Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Parexel",
+      "domain": "pharma / CRO",
+      "title": "Investigator Financial Analyst II",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Investigator-Financial-Analyst-II_R0000047065",
+      "reqId": "R0000047065",
+      "url": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/India---Hyderabad/Investigator-Financial-Analyst-II_R0000047065",
+      "applyUrl": "https://parexel.wd1.myworkdayjobs.com/en-US/Parexel_External_Careers/job/India---Hyderabad/Investigator-Financial-Analyst-II_R0000047065",
+      "description": "When our values align, there s no limit to what we can achieve.   At Parexel, we all share the same goal - to improve the world s health. From clinical trials to regulatory, consulting, and market access, every clinical development solution we provide is underpinned by something special - a deep conviction in what we do.\n Each of us, no matter what we do at Parexel, contributes to the development of a therapy that ultimately will benefit a patient. We take our work personally, we do it with empathy and we re committed to making a difference.\n \n \n About Parexel \n Parexel is a leading global clinical development partner delivering insights-driven clinical and consulting solutions to the life sciences industry. With 22,000 employees worldwide, we partner with biopharmaceutical companies and research sites to design and deliver patient-focused clinical trials that broaden access and make research a care option for anyone, anywhere.\n We work with focus, agility, and shared purpose, moving with urgency to address patient needs and accelerate the delivery of new therapies. We embrace bold thinking, adapt quickly to change, and continually raise the bar for the speed and quality of clinical research. We are expanding our team and seeking talented individuals to help drive industry leading innovation, With Heart.\n About the Role \n We are seeking an Investigator Financial Analyst II to join our Finance team in Hyderabad in a hybrid capacity. As an Investigator Financial Analyst II, you will support clinical research activities that advance new treatments for patients. This position plays a key role in investigator payment forecasting, project financial analysis, budget management, and the accuracy of accruals and reconciliations. You ll collaborate with clinical, finance, and client teams, follow established financial processes, and contribute to study financial management from post-award budget setup through database lock and reconciliation.\n Responsibilities include leading the monthly investigator payment forecast cycle and managing investigator budgets, accruals, and reconciliations across assigned projects, with opportunities to deepen your expertise and influence study financial outcomes.\n You ll join a fast-paced, growth-oriented environment focused on making a meaningful impact through investigator payment forecasting, financial analysis, and budget management. With diverse teams and continuous learning opportunities, the Investigator Financial Analyst II can explore career paths and expand skills across clinical research finance.\n Key Responsibilities \n Lead the monthly investigator payment forecast cycle, including review of accruals, costs incurred, contracts signed, and patients enrolled.\n Meet with clients, clinical team members, and other stakeholders to gather information and explain the financial impact of observed clinical conduct.\n Ensure supporting documentation is available and forecasts align with operational plans. Complete variance analyses with insight, and identify, document, and manage risks to the project forecast and budget.\n Monitor investigator budget balance sheet positions across the project portfolio, and work with project teams to keep balances current, improving days sales outstanding (DSO) and cash flow.\n Play a key role in initiating, building, and reviewing change in scope activity. Work with project teams to set appropriate budgets, and maintain and update simpler project budgets in relevant tools from post-award onward, including analysis of scope changes.\n Create accurate, transparent, and timely financial analysis that supports project teams in decision making. Clearly articulate the financial implications of business choices, and provide retrospective analysis and forward-looking actions on simpler projects and contract types.\n Provide updates on the financial status of investigator payments for assigned projects, and respond to client financial reporting needs, including project reporting, forecasting, and transactional details.\n Maintain project accrual data for investigator payments (accrued liability), and provide investigator reconciliation upon database lock and intermittent reconciliations as needed (left to pay).\n Work with the Investigator Payments Organization to troubleshoot budget, accrual, reporting, forecasting, and payment issues arising on projects.\n Candidate Profile \n You ll thrive in this role if you bring:\n Strengths in financial analysis, forecasting, and budget management\n Experience working in a clinical research environment\n Good interpersonal, oral, and written communication skills, and the ability to work with a virtual team across locations and cultures\n A strong customer focus and the ability to interact professionally within a client organization\n A commitment to high quality work and consistent performance\n Comfort working with web-based IT systems and Microsoft Excel, PowerPoint, and Word\n Required Qualifications \n Master s in Finance or Post Graduation in Commerce or Finance\n Minimum of 2 years of industry experience in finance, with experience performing financial reconciliations\n Experience providing outstanding customer service\n Experience in a clinical research environment\n Strong communication, organization, and time management skills, with the ability to manage multiple and varied tasks, prioritize workload, and meet daily metrics or team objectives\n We believe in flexibility, growth, and creating space for people to do their best work. Join us and be part of a team where your contributions help shape the future of clinical research.\n If this job doesn t sound like the next step in your career, but perhaps you know of someone who d be a perfect fit, send them the link to apply!",
+      "skills": [
+        "documentation",
+        "Excel"
+      ],
+      "experience": "2+ yrs",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 60,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.230Z"
+    },
+    {
+      "source": "Workday",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Analyst II, READI",
       "location": "Chennai (Guindy), India",
       "postedText": "Posted 19 Days Ago",
-      "externalPath": "/job/Chennai-Guindy-India/Specialist-I--QMDM_R21084-1",
-      "reqId": "R21084",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Specialist-I--QMDM_R21084-1",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Specialist-I--QMDM_R21084-1",
+      "externalPath": "/job/Chennai-Guindy-India/Analyst-II--READI_R22517",
+      "reqId": "R22517",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Analyst-II--READI_R22517",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Analyst-II--READI_R22517",
+      "description": "Job Summary \nIFF is a global leader in Flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products. Global Business Services: Delivering streamlined, scalable support—enhancing efficiency, compliance and service excellence across the company. The role is based in Chennai , India . Be part of a solution oriented and advanced team where together we can achieve greatness and make a real impact. Your potential is our inspiration. \n \n Where You ll Make a Difference \n Deliver expert analytical support to global manufacturing, quality, and innovation teams.\n Interpret GC and GC-MS data to drive quality and material disposition decisions.\n Investigate quality deviations, OOS results, and customer complaints to minimize risk.\n Partner with cross-functional stakeholders to resolve technical and quality challenges.\n Support continuous improvement and digital initiatives that enhance operational efficiency.\n What Makes You the Right Fit \n Bachelor’s degree in Chemistry, Analytical Chemistry, Biotechnology, Food Science, or a related field.\n 2 years of experience in analytical laboratories, quality, or chromatography-based roles.\n Hands-on experience with GC and/or GC-MS instrumentation and data interpretation.\n Strong problem-solving, analytical thinking, and root-cause investigation skills.\n Excellent communication skills with the ability to work across global teams.\n How Would You Stand Out? \n Experience with Power BI, SQL, Python, Power Automate, or similar analytics tools.\n Knowledge of statistical analysis, trend monitoring, and data-driven decision-making.\n Experience building dashboards, KPI reports, or automated reporting solutions.\n Exposure to laboratory informatics, digital transformation, or automation projects.\n Background in flavors, fragrances, food, pharmaceutical, or specialty chemical industries.\n Why Choose Us? \n Join a global leader in Taste, Scent, Food Ingredients, and Health & Biosciences.\n Work with diverse international teams on impactful business-critical projects.\n Gain exposure to advanced analytical technologies and global quality operations.\n Access continuous learning, career growth, and professional development opportunities.\n Be part of an innovative, collaborative culture focused on scientific excellence and customer success.\n IFF is an Equal Opportunity Employer. \n   \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability. Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more \n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
+      "skills": [
+        "compliance"
+      ],
+      "experience": "2 yrs",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 58,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": false,
+      "firstSeen": "2026-12-29T08:45:36.091Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Associate IS Prog Analyst",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Associate-IS-Prog-Analyst_R-233098",
+      "reqId": "R-233098",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Associate-IS-Prog-Analyst_R-233098",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Associate-IS-Prog-Analyst_R-233098",
       "description": null,
       "skills": [],
       "experience": "—",
@@ -1213,14 +2892,139 @@
         "actual": false,
         "note": "estimated from seniority + India market"
       },
-      "score": 59,
+      "score": 56,
       "tier": "below",
       "reasons": [
-        "title match",
+        "partial title match",
+        "domain fit",
         "India"
       ],
       "isNew": true,
-      "firstSeen": "2026-12-29T08:45:36.090Z"
+      "firstSeen": "2026-12-29T10:07:11.233Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Epidemiology Analyst",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Epidemiology-Analyst_R-236957",
+      "reqId": "R-236957",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Epidemiology-Analyst_R-236957",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Epidemiology-Analyst_R-236957",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 56,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.232Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Epidemiology Analyst",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Sr-Associate--observational-research_R-257861",
+      "reqId": "R-257861",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Sr-Associate--observational-research_R-257861",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Sr-Associate--observational-research_R-257861",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 56,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.232Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Specialist Data Analytics",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Manager--Information-Systems_R-243721",
+      "reqId": "R-243721",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Manager--Information-Systems_R-243721",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Manager--Information-Systems_R-243721",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 56,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.232Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Amgen",
+      "domain": "pharma",
+      "title": "Specialist IS Analyst",
+      "location": "India - Hyderabad",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/India---Hyderabad/Specialist-IS-Analyst_R-236618",
+      "reqId": "R-236618",
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Specialist-IS-Analyst_R-236618",
+      "applyUrl": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Specialist-IS-Analyst_R-236618",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 56,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2026-12-29T10:07:11.232Z"
     },
     {
       "source": "Workday",
@@ -1252,38 +3056,43 @@
         "India",
         "≥15 LPA"
       ],
-      "isNew": true,
+      "isNew": false,
       "firstSeen": "2026-12-29T08:45:36.091Z"
     },
     {
       "source": "Workday",
       "company": "IFF",
       "domain": "flavors / fragrances / ingredients",
-      "title": "Senior Analyst- Inventory & Cost Accounting",
+      "title": "Governance Analyst - Procurement",
       "location": "Hyderabad GBS, India",
-      "postedText": "Posted 22 Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Senior-Analyst---Senior-Analyst--Inventory---Cost-Accounting_R20422",
-      "reqId": "R20422",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst---Senior-Analyst--Inventory---Cost-Accounting_R20422",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Analyst---Senior-Analyst--Inventory---Cost-Accounting_R20422",
-      "description": null,
-      "skills": [],
-      "experience": "—",
+      "postedText": "Posted 25 Days Ago",
+      "externalPath": "/job/Hyderabad-GBS-India/Governance-Analyst---Procurement_R22011-1",
+      "reqId": "R22011",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Governance-Analyst---Procurement_R22011-1",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Governance-Analyst---Procurement_R22011-1",
+      "description": "Job Summary \nAre you passionate about service excellence? Would you love to work for a global organization that is doing more good for people and planet? \n \n IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products.\n Global Business Services: Delivering streamlined, scalable support—enhancing efficiency, compliance and service excellence across the company.\n The role is based in Hyderabad, India(hybrid role). Be part of a creative, solution-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration.\n Where You ll Make a Difference \n Strengthen procurement governance and compliance practices.\n Support SOX controls, audits, and risk mitigation activities.\n Drive process improvements through control assessments and data analysis.\n Ensure adherence to procurement policies and regulatory requirements.\n What Makes You the Right Fit \n 4-7 years of experience in Procurement Controls, Governance, Audit, or Internal Controls.\n Strong understanding of SOX, KCA, DOA, SOD, and compliance frameworks.\n Experience with SAP, SRM, eProcurement tools, and audit coordination.\n Excellent analytical, stakeholder management, and communication skills.\n How Would You Stand Out? \n Professional certifications such as CIA, CPA, CISA, CRMA, or Six Sigma.\n Experience with Zycus and advanced procurement technologies.\n Proven track record of leading remediation projects and process improvements.\n Exposure to global procurement operations and multinational environments.\n Why Choose Us? \n Opportunity to work in a global procurement and governance environment.\n Exposure to cross-functional stakeholders and international operations.\n Career growth in compliance, risk management, and procurement transformation.\n Collaborative culture focused on innovation, governance, and continuous improvement.\n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
+      "skills": [
+        "compliance",
+        "SAP",
+        "audit",
+        "data analysis",
+        "stakeholder management"
+      ],
+      "experience": "4–7 yrs",
       "salary": {
-        "display": "Expected ₹15–26 LPA",
-        "minLPA": 15,
-        "maxLPA": 26,
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
         "actual": false,
         "note": "estimated from seniority + India market"
       },
-      "score": 52,
-      "tier": "goal",
+      "score": 51,
+      "tier": "below",
       "reasons": [
         "partial title match",
-        "India",
-        "≥15 LPA"
+        "India"
       ],
-      "isNew": true,
+      "isNew": false,
       "firstSeen": "2026-12-29T08:45:36.091Z"
     },
     {
@@ -1297,9 +3106,14 @@
       "reqId": "R12063",
       "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst_R12063",
       "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst_R12063",
-      "description": null,
-      "skills": [],
-      "experience": "—",
+      "description": "Job Summary \nAre you passionate about service excellence? Would you love to work for a global organization that is doing more good for people and planet? \n \n IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products.\n \n Global Business Services: Delivering streamlined, scalable support—enhancing efficiency, compliance and service excellence across the company.\n \n The role is based in Hyderabad, India(hybrid role). Be part of a creative, solution-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration.\n \n Where You’ll Make a Difference \n Perform daily GR-IR account reconciliations using SAP and Blackline, ensuring timely resolution of open items.\n Monitor GR-IR balances, review aged items, and collaborate with Procurement, Accounts Payable, and Receiving teams to resolve mismatches.\n Prepare and maintain reconciliation documentation for audits, ensuring compliance with internal controls and accounting standards.\n Support internal and external audits by providing reports, explanations, and acting as the focal point for auditor communications.\n Review account reconciliations in Blackline, analyze trends, complete fluctuation analysis, and manage process metrics for transparency.\n Organize monthly briefings with GPOs, implement policy updates, and participate in process improvement initiatives to enhance efficiency.\n Identify and escalate reconciliation issues, perform root cause analysis, and assist in implementing corrective actions.\n Act as the focal point for external financial and statutory filings, ensuring compliance with US GAAP, local accounting principles, and legal requirements.\n Propose and implement practical solutions and new ideas to improve work processes, reduce complexity, and drive continuous improvement.\n \n What Makes You the Right Fit \n Qualified Accountant (CA, CMA, CPA, CIMA, ACCA) with a bachelor’s degree in commerce.\n 0–2 years of experience in GL reconciliation with strong technical accounting skills.\n Proficient in Excel (including basic Macros), Blackline, and Microsoft Office Suite (Excel, Word, PowerPoint).\n Working knowledge of US GAAP, IFRS, and sound understanding of SAP FICO.\n Strong analytical ability to summarize processes and information clearly and concisely.\n Excellent communication skills, both verbal and written, with clarity in thought process.\n Ability to share knowledge and collaborate professionally across teams.\n Demonstrates initiative and adaptability to work in a fast-paced environment during peak periods.\n Proactive in proposing ideas and solutions to improve processes and drive efficiency.\n \n How Would You Stand Out? \n Positive attitude with zeal to learn new things and ability to handle heavy or varied workload.\n Strong in accounting and analytical skills.\n Capable to challenge status quo for process improvement.\n \n Why Choose Us? \n Hybrid model(3 days/week).\n Two-way transportation.\n Learning and development programs.\n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
+      "skills": [
+        "compliance",
+        "documentation",
+        "SAP",
+        "Excel"
+      ],
+      "experience": "0–2 yrs",
       "salary": {
         "display": "Expected ₹9–16 LPA",
         "minLPA": 9,
@@ -1307,13 +3121,13 @@
         "actual": false,
         "note": "estimated from seniority + India market"
       },
-      "score": 41,
+      "score": 49,
       "tier": "below",
       "reasons": [
         "partial title match",
         "India"
       ],
-      "isNew": true,
+      "isNew": false,
       "firstSeen": "2026-12-29T08:45:36.091Z"
     },
     {
@@ -1327,9 +3141,14 @@
       "reqId": "R24604",
       "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst---Inventory-and-Cost-Accounting_R24604",
       "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst---Inventory-and-Cost-Accounting_R24604",
-      "description": null,
-      "skills": [],
-      "experience": "—",
+      "description": "Job Summary \nAre you passionate about service excellence? Would you love to work for a global organization that is doing more good for people and planet? \n \n IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products.\n  \n Global Business Services: Delivering streamlined, scalable support—enhancing efficiency, compliance and service excellence across the company.\n  \n The role is based in Hyderabad, India(hybrid role). Be part of a creative, solution-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration.\n Where You’ll Make a Difference \n Perform daily GR-IR account reconciliations using SAP and Blackline, ensuring timely resolution of open items.\n Monitor GR-IR balances, review aged items, and collaborate with Procurement, Accounts Payable, and Receiving teams to resolve mismatches.\n Prepare and maintain reconciliation documentation for audits, ensuring compliance with internal controls and accounting standards.\n Support internal and external audits by providing reports, explanations, and acting as the focal point for auditor communications.\n Review account reconciliations in Blackline, analyze trends, complete fluctuation analysis, and manage process metrics for transparency.\n Organize monthly briefings with GPOs, implement policy updates, and participate in process improvement initiatives to enhance efficiency.\n Identify and escalate reconciliation issues, perform root cause analysis, and assist in implementing corrective actions.\n Act as the focal point for external financial and statutory filings, ensuring compliance with US GAAP, local accounting principles, and legal requirements.\n Propose and implement practical solutions and new ideas to improve work processes, reduce complexity, and drive continuous improvement.\n  \n What Makes You the Right Fit \n Qualified Accountant (CA, CMA, CPA, CIMA, ACCA) with a bachelor’s degree in commerce.\n 3 years of experience in GL reconciliation with strong technical accounting skills.\n Proficient in Excel (including basic Macros), Blackline, and Microsoft Office Suite (Excel, Word, PowerPoint).\n Working knowledge of US GAAP, IFRS, and sound understanding of SAP FICO.\n Strong analytical ability to summarize processes and information clearly and concisely.\n Excellent communication skills, both verbal and written, with clarity in thought process.\n Ability to share knowledge and collaborate professionally across teams.\n Demonstrates initiative and adaptability to work in a fast-paced environment during peak periods.\n Proactive in proposing ideas and solutions to improve processes and drive efficiency.\n  \n How Would You Stand Out? \n Positive attitude with zeal to learn new things and ability to handle heavy or varied workload.\n Strong in accounting and analytical skills.\n Capable to challenge status quo for process improvement.\n  \n Why Choose Us? \n Hybrid model(3 days/week).\n Two-way transportation.\n Learning and development programs.\n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
+      "skills": [
+        "compliance",
+        "documentation",
+        "SAP",
+        "Excel"
+      ],
+      "experience": "3 yrs",
       "salary": {
         "display": "Expected ₹9–16 LPA",
         "minLPA": 9,
@@ -1337,44 +3156,14 @@
         "actual": false,
         "note": "estimated from seniority + India market"
       },
-      "score": 41,
+      "score": 49,
       "tier": "below",
       "reasons": [
         "partial title match",
         "India"
       ],
-      "isNew": true,
+      "isNew": false,
       "firstSeen": "2026-12-29T08:45:36.092Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Analyst II, READI",
-      "location": "Chennai (Guindy), India",
-      "postedText": "Posted 19 Days Ago",
-      "externalPath": "/job/Chennai-Guindy-India/Analyst-II--READI_R22517",
-      "reqId": "R22517",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Analyst-II--READI_R22517",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Chennai-Guindy-India/Analyst-II--READI_R22517",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 41,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-29T08:45:36.091Z"
     },
     {
       "source": "Workday",
@@ -1387,9 +3176,13 @@
       "reqId": "R23433",
       "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Financial-Cost-Analyst---Corporate-Functions--SG-A-_R23433",
       "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Financial-Cost-Analyst---Corporate-Functions--SG-A-_R23433",
-      "description": null,
-      "skills": [],
-      "experience": "—",
+      "description": "Job Summary \nAre you ready to turn financial data into meaningful insights while partnering with senior leaders to drive cost visibility and financial discipline across a global organization? \n \n IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences. We deliver sustainable innovations that elevate everyday products. \n \n Global Business Services: Delivering streamlined, scalable support, enhancing efficiency, compliance and service excellence across the company. \n \n The role is based in Hyderabad, India ( hybrid role ). Be part of a collaborative, analytical and results-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration. \n \n Where You ll Make a Difference \n Monitor and analyze Selling, General & Administrative (SG&A) costs across corporate functions, leveraging SAP, CFIN, and related financial systems to ensure accurate and reliable financial information.\n Reconcile actual results against budget and forecast, investigating key cost drivers, significant variances, and financial discrepancies.\n Support month-end close activities by reviewing spend, validating financial data, and ensuring costs are accurately recorded and classified.\n Support budgeting and forecasting cycles by incorporating actual results, business assumptions, and updated financial inputs.\n Partner with corporate functions to provide visibility into spending, address cost-related inquiries, and ensure alignment between financial records and business activities.\n Translate financial data into clear and actionable insights for senior stakeholders, highlighting trends, risks, and areas requiring attention.\n Support compliance with financial policies, internal controls, and approval processes, ensuring consistent and disciplined cost management practices.\n Proactively identify, investigate, and escalate issues or discrepancies while coordinating with stakeholders to drive timely resolution.\n Contribute to process improvement and reporting simplification initiatives, enhancing data quality, consistency, and operational efficiency across finance processes.\n \n What Makes You the Right Fit \n Qualified accounting professional with a recognized certification such as CA, CMA, CPA, CIMA, or ACCA.\n 5-7 years of experience in finance, accounting, financial planning, or related business functions.\n Strong understanding of accounting concepts including accruals, prepayments, expense management, and SG&A cost structures.\n Proficient in financial systems and tools such as SAP, CFIN, and advanced Microsoft Excel.\n Skilled in performing financial reconciliations and ensuring consistency of data across multiple reports and systems.\n Experienced in analyzing actual results against budgets and forecasts, identifying variances, and determining underlying business drivers.\n Ability to translate financial findings into clear, actionable insights for senior stakeholders and business leaders.\n Demonstrates a proactive approach to issue identification, risk escalation, and resolution tracking to support timely decision-making.\n Builds effective partnerships across functions, fostering collaboration and ensuring successful delivery of financial objectives.\n \n How Would You Stand Out? \n Previous experience supporting SG&A or corporate functions within a multinational organization. \n Experience working within Global Business Services (GBS), shared services or a corporate Finance environment. \n Experience with Central Finance (CFIN) or similar financial reporting and consolidation environments. \n \n Why Choose Us? \n Gain exposure to corporate Finance and senior leadership within a global organization. \n Build expertise across cost management, budgeting, forecasting and financial analysis. \n Partner with diverse corporate functions and develop strong Finance business partnering capabilities. \n Contribute to projects that improve financial visibility, reporting quality and operational efficiency. \n Access learning and development opportunities that can support future growth into FP&A, cost management or broader Finance roles. \n Join a collaborative and inclusive environment where your insights and ideas can make an impact. \n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
+      "skills": [
+        "compliance",
+        "SAP",
+        "Excel"
+      ],
+      "experience": "5–7 yrs",
       "salary": {
         "display": "Expected ₹9–16 LPA",
         "minLPA": 9,
@@ -1397,44 +3190,14 @@
         "actual": false,
         "note": "estimated from seniority + India market"
       },
-      "score": 41,
+      "score": 47,
       "tier": "below",
       "reasons": [
         "partial title match",
         "India"
       ],
-      "isNew": true,
+      "isNew": false,
       "firstSeen": "2026-12-29T08:45:36.092Z"
-    },
-    {
-      "source": "Workday",
-      "company": "IFF",
-      "domain": "flavors / fragrances / ingredients",
-      "title": "Governance Analyst - Procurement",
-      "location": "Hyderabad GBS, India",
-      "postedText": "Posted 25 Days Ago",
-      "externalPath": "/job/Hyderabad-GBS-India/Governance-Analyst---Procurement_R22011-1",
-      "reqId": "R22011",
-      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Governance-Analyst---Procurement_R22011-1",
-      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Governance-Analyst---Procurement_R22011-1",
-      "description": null,
-      "skills": [],
-      "experience": "—",
-      "salary": {
-        "display": "Expected ₹9–16 LPA",
-        "minLPA": 9,
-        "maxLPA": 16,
-        "actual": false,
-        "note": "estimated from seniority + India market"
-      },
-      "score": 41,
-      "tier": "below",
-      "reasons": [
-        "partial title match",
-        "India"
-      ],
-      "isNew": true,
-      "firstSeen": "2026-12-29T08:45:36.091Z"
     },
     {
       "source": "Workday",
@@ -1447,8 +3210,12 @@
       "reqId": "R21490",
       "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Process-Coordinator_R21490",
       "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Senior-Process-Coordinator_R21490",
-      "description": null,
-      "skills": [],
+      "description": "Job Summary \nAre you passionate about service excellence? Would you love to work for a global organization that is doing more good for people and planet? IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products. Global Business Services: Delivering streamlined, scalable support—enhancing efficiency, compliance and service excellence across the company. The role is based in Hyderabad, India(hybrid role). Be part of a creative, solution-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration. \n \n IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products.\n  \n Global Business Services: Delivering streamlined, scalable support—enhancing efficiency, compliance and service excellence across the company.\n  \n The role is based in Hyderabad, India(hybrid role). Be part of a creative, solution-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration.\n  \n Where You’ll Make a Difference \n Ensure end‑to‑end quality and compliance across operational processes\n Identify risks early and prevent repeat defects\n Strengthen controls through data‑driven insights\n Support audit readiness and process stability\n Drive continuous improvement and standardization\n What Makes You the Right Fit \n Strong experience in Quality Assurance, Audit, or Controls\n Hands‑on expertise in Quality Reviews, RCA & CAPA\n Solid understanding of SOPs, risk, compliance, and controls\n High attention to detail with analytical mindset\n Ability to collaborate and challenge constructively\n How Would You Stand Out? \n Proven success in reducing error and rework rates\n Experience managing quality dashboards and audit trackers\n Exposure to process transitions, SOP validations, or control testing\n Certifications like Six Sigma / Quality Frameworks\n Proactive mindset toward continuous improvement\n  \n Why Choose Us? \n Opportunity to work with a global, purpose‑driven organization\n Strong focus on quality, governance, and operational excellence\n Collaborative, inclusive, and growth‑oriented culture\n Exposure to cross‑functional stakeholders and global processes\n Platform to make a measurable impact\n   IFF is an Equal Opportunity Employer. \n   \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability. Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more \n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
+      "skills": [
+        "compliance",
+        "quality assurance",
+        "audit"
+      ],
       "experience": "—",
       "salary": {
         "display": "Expected ₹9–16 LPA",
@@ -1457,13 +3224,13 @@
         "actual": false,
         "note": "estimated from seniority + India market"
       },
-      "score": 41,
+      "score": 47,
       "tier": "below",
       "reasons": [
         "partial title match",
         "India"
       ],
-      "isNew": true,
+      "isNew": false,
       "firstSeen": "2026-12-29T08:45:36.091Z"
     }
   ]
