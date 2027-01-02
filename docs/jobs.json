@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2027-01-02T08:16:21.108Z",
+  "generatedAt": "2027-01-02T09:39:48.808Z",
   "profile": "Regulatory Analyst — chemical / pharma",
   "resumeLoaded": false,
   "candidate": null,
   "counts": {
-    "total": 33,
-    "goal": 20,
+    "total": 69,
+    "goal": 25,
     "target": 0,
-    "below": 13,
+    "below": 44,
     "overseas": 0,
-    "new": 2,
+    "new": 37,
     "strong": 0,
     "stretch": 0,
     "reach": 0
@@ -424,6 +424,112 @@
       ],
       "isNew": false,
       "firstSeen": "2026-12-18T07:02:21.159Z"
+    },
+    {
+      "source": "Workday",
+      "company": "GSK",
+      "domain": "pharma",
+      "title": "Senior Principal - Product Owner - EUC/MDM",
+      "location": "Hyderabad Wework Krishe Emerald",
+      "postedText": "Posted 10 Days Ago",
+      "externalPath": "/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---Product-Owner---EUC-MDM_449010-1",
+      "reqId": "449010",
+      "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---Product-Owner---EUC-MDM_449010-1",
+      "applyUrl": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---Product-Owner---EUC-MDM_449010-1",
+      "description": "Business Introduction GSK remains committed to achieving bold commercial ambitions for the future. By 2031, we aim to deliver £40 billion in annual sales, leveraging our existing strong performance momentum to significantly increase our positive impact on the health of billions of patients globally. Our Ahead Together strategy is centred on early intervention to prevent and alter the course of disease, thereby protecting people and supporting healthcare systems. Our diverse portfolio consists of vaccines, specialty medicines, and general medicines. Through continuous innovation and a dedicated focus on scientific and technical excellence, we strive to develop and launch new, groundbreaking treatments that address critical health challenges. Own the product for how 50,000 employees across [X] countries get, use and are supported on their devices — with particular depth on the mobile estate: iOS and Android, corporate-owned and BYOD, standard knowledge-worker devices and the field, clinical, lab and manufacturing devices that behave nothing like them.  \n This is a product role, not a project role. The Senior Product Owner owns the vision, the backlog and the outcomes — deciding what gets built and why, in what order, and being accountable for whether it actually improved anything. Success is measured in adoption, effort saved and experience improved, not in tickets closed or features shipped.  \n The role sits between three constituencies that rarely agree: employees who want their devices to just work, Security who want them locked down, and Finance who want them cheaper. Turning that tension into a prioritised, defensible backlog is the core of the job.  \n Key Responsibilities   \n Own and articulate the product vision for end user services and mobile device management — a clear statement of what the service will be in 18 months and why that matters to the business.  \n Maintain a rolling roadmap that balances new capability, technical debt, security and compliance obligations, and experience improvement; keep it honest about capacity.  \n Translate the EUC strategy and architecture direction into a sequenced, deliverable product backlog.  \n Own the business case and benefits realisation for product investment; be accountable for the value claimed, not just the spend approved.  \n Own, refine and prioritise the product backlog as the single source of truth for the squad; make prioritisation calls transparently and defend them.  \n Write clear user stories and acceptance criteria that engineers can build from and testers can verify — specific about the outcome, not prescriptive about the solution.  \n Lead sprint planning, refinement, review and retrospective alongside the Scrum Master; accept or reject work against acceptance criteria.  \n Manage dependencies across adjacent squads — identity, security, networking, service management — and escalate early when they threaten delivery.  \n Own the release and change approach for user-visible change, including pilot rings, communications and rollback triggers.  \n Be the voice of the employee in every prioritisation conversation, and hold the evidence to back it: research, telemetry, ticket analysis and direct observation.  \n Run continuous discovery — user interviews, shadowing in the field and on the shop floor, surveys, usability testing — with the populations who are least like head office.  \n Convert digital experience (DEX) telemetry and service desk data into prioritised, root-cause-addressing backlog items; treat every recurring ticket category as a product defect until proven otherwise.  \n Own adoption: define what good adoption looks like before launch, measure it after, and act when it does not materialise.  \n Own the product for the mobile estate: enrolment and provisioning experience, BYOD vs. corporate-owned models, app catalogue and distribution, and the employee-facing side of mobile security policy.  \n Own the BYOD proposition end to end — the privacy commitment, the employee terms, the enrolment journey and the trust that makes people willing to participate.  \n Manage the mobile OS release cycle as a recurring product event: annual iOS and Android major releases, beta assessment, compatibility validation and controlled rollout.  \n Own the product relationship with mobile carriers, MDM platform vendors and app suppliers.  \n Build and maintain relationships across business units, regions and functions; run a stakeholder forum or product council that makes trade-offs visible rather than fought in private.  \n Partner with Cyber Security to land control changes in ways employees will accept and comply with — security outcomes delivered through good product design rather than mandate.  \n Engage works councils, employee representatives and Privacy where mobile telemetry, BYOD or device monitoring is in scope.  \n Report on product performance to senior stakeholders in outcome terms.  \n Professional Qualifications   \n Bachelor s degree in a relevant discipline, or equivalent demonstrable professional experience.  \n Product ownership certifications desirable (e.g., Certified Scrum Product Owner (CSPO), SAFe POPM, Professional Scrum Product Owner (PSPO), ITIL v4 Foundation, Microsoft Endpoint Administrator Associate).  \n Area of Specialisation   \n Product ownership at scale for end user services and mobile device management, with direct working familiarity with an enterprise MDM/UEM platform (e.g., Microsoft Intune).  \n Mobile estate strategy across iOS and Android, corporate-owned and BYOD, standard knowledge-worker devices and specialised field, clinical, lab and manufacturing devices.  \n Digital employee experience (DEX) and service-desk-driven product improvement, using telemetry and ticket analysis to prioritise root-cause fixes.  \n Related Experience Required   \n Overall 15 years and 12 years in technology delivery, including 5 years as a Product Owner or Product Manager with genuine backlog authority (not a business analyst writing another team s requirements).  \n Product or service ownership serving 10,000 users across multiple countries.  \n Demonstrable hands-on product experience in end user computing, digital workplace or mobile device management — including direct familiarity with an enterprise MDM/UEM platform.  \n Sustained experience owning a backlog for a cross-functional agile squad, through multiple release cycles, in a scaled delivery environment.  \n Track record of using user research and quantitative telemetry to drive prioritisation, with a specific example of a decision the data changed.  \n A demonstrable product outcome delivered and measured — adoption, experience, effort or cost — not merely a feature shipped.  \n Proven ability to manage senior and conflicting stakeholders across business units and regions, and to hold a prioritisation decision under pressure.  \n Fluent English; credible with both engineers and executives in a global matrixed organisation.  \n Willingness to travel internationally, approximately [10–15]% of the time — including to sites, labs and field locations where the devices are actually used.  \n Desirable:  \n Experience in a regulated industry — pharmaceutical, life sciences, biotech, financial services or healthcare — including GxP-validated systems and the change control that comes with them.  \n Product ownership for specialised or frontline mobile devices: rugged handhelds, lab and clinical devices, field-force tablets, shared/kiosk devices, scanners and shop-floor endpoints.  \n Experience with deskless and frontline worker populations — employees without a corporate laptop, whose primary device is shared or personal.  \n Works council and employee-representation engagement, particularly on BYOD, mobile telemetry and device monitoring.  \n Mobile app product experience — internal app store curation, in-house mobile app lifecycle, MAM policy design.  \n Experience delivering a major platform migration or transition as a product owner — MDM platform change, MSP transition, or BYOD programme launch.  \n Service design or UX research background; journey mapping and service blueprinting.  \n Carrier and telecom management — mobile contracts, eSIM, international roaming, expense management.  \n AI-enabled workplace tooling product experience — Copilot, virtual agents, AI-assisted support deflection.  \n Accessibility and assistive technology as a designed-in part of the device proposition.  \n Sustainability — device longevity, refurbishment and circular IT built into the product roadmap.  \n Skills/Background \n Deep product craft across backlog ownership, outcome-based requirements, continuous discovery, and value definition and measurement.  \n Endpoint management platform fluency (Microsoft Intune or comparable MDM/UEM tooling) — enough to have credible conversations with engineers and challenge estimates.  \n Understanding of endpoint security fundamentals — conditional access, compliance policy, encryption — and the trade-offs each imposes on the user.  \n Fluency in agile delivery tooling (Azure DevOps, Jira, ServiceNow) — able to run a backlog others can actually read.  \n Influence without authority — landing decisions across engineering, security, service delivery, regions and vendors through evidence and relationship.  \n Communication — equally credible in a sprint refinement and in a steering committee; able to translate technical constraint into business consequence.  \n Comfort with conflict — the role exists at the intersection of security, cost and experience, and someone is always disappointed.  \n Bias to evidence — willing to change position when the data contradicts a strongly held view, including their own.  \n #AGTech\n Skills \nAgile Leadership, Agile Methodology, Backlogs, Cross-Functional Teamwork, Design Thinking, DevOps, GxPs, Mobile Device Management (MDM), Platform Development, Process Diagrams, Product Ownership, Product Strategies, Project Management, Requirements Gathering, Services Management, Software Development, User Experience (UX), User Research, User Story  \n  \n \n Why GSK? \n Uniting science, technology and talent to get ahead of disease together. \n \n GSK is a global biopharma company with a purpose to unite science, technology and talent to get ahead of disease together. We aim to positively impact the health of 2.5 billion people by the end of the decade, as a successful, growing company where people can thrive. We get ahead of disease by preventing and treating it with innovation in specialty medicines and vaccines. We focus on four therapeutic areas: respiratory, immunology and inflammation; oncology; HIV; and infectious diseases – to impact health at scale.\n \n People and patients around the world count on the medicines and vaccines we make, so we’re committed to creating an environment where our people can thrive and focus on what matters most. Our culture of being ambitious for patients, accountable for impact and doing the right thing is the foundation for how, together, we deliver for patients, shareholders and our people.\n \n Inclusion at GSK: \n As an employer committed to Inclusion, we encourage you to reach out if you need any adjustments during the recruitment process.\n \n Please contact our Recruitment Team at IN.recruitment-adjustments gsk.com to discuss your needs.\n \n Important notice to Employment businesses/ Agencies \n GSK does not accept referrals from employment businesses and/or employment agencies in respect of the vacancies posted on this site. All employment businesses/agencies are required to contact GSK s commercial and general procurement/human resources department to obtain prior written authorization before referring any candidates to GSK. The obtaining of prior written authorization is a condition precedent to any agreement (verbal or written) between the employment business/ agency and GSK. In the absence of such written authorization being obtained any actions undertaken by the employment business/agency shall be deemed to have been performed without the consent or contractual agreement of GSK. GSK shall therefore not be liable for any fees arising from such actions or any fees arising from any referrals by employment businesses/agencies in respect of the vacancies posted on this site.\n \n It has come to our attention that the names of GlaxoSmithKline or GSK or our group companies are being used in connection with bogus job advertisements or through unsolicited emails asking candidates to make some payments for recruitment opportunities and interview. Please be advised that such advertisements and emails are not connected with the GlaxoSmithKline group in any way.\n \n GlaxoSmithKline does not charge any fee whatsoever for recruitment process. Please do not make payments to any individuals / entities in connection with recruitment with any GlaxoSmithKline (or GSK) group company at any worldwide location. Even if they claim that the money is refundable. \n \n If you come across unsolicited email from email addresses not ending in gsk.com or job advertisements which state that you should contact an email address that does not end in “gsk.com”, you should disregard the same and inform us by emailing askus gsk.com , so that we can confirm to you if the job is genuine.",
+      "skills": [
+        "REACH",
+        "GxP",
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 91,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.797Z"
+    },
+    {
+      "source": "Workday",
+      "company": "GSK",
+      "domain": "pharma",
+      "title": "Senior Principal - Product Owner - EUC/MDM",
+      "location": "Hyderabad Wework Krishe Emerald",
+      "postedText": "Posted 10 Days Ago",
+      "externalPath": "/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---Product-Owner---EUC-MDM_449009",
+      "reqId": "449009",
+      "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---Product-Owner---EUC-MDM_449009",
+      "applyUrl": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---Product-Owner---EUC-MDM_449009",
+      "description": "Business Introduction GSK remains committed to achieving bold commercial ambitions for the future. By 2031, we aim to deliver £40 billion in annual sales, leveraging our existing strong performance momentum to significantly increase our positive impact on the health of billions of patients globally. Our Ahead Together strategy is centred on early intervention to prevent and alter the course of disease, thereby protecting people and supporting healthcare systems. Our diverse portfolio consists of vaccines, specialty medicines, and general medicines. Through continuous innovation and a dedicated focus on scientific and technical excellence, we strive to develop and launch new, groundbreaking treatments that address critical health challenges. Job Purpose     \n Own the product for how 50,000 employees across [X] countries get, use and are supported on their devices — with particular depth on the mobile estate: iOS and Android, corporate-owned and BYOD, standard knowledge-worker devices and the field, clinical, lab and manufacturing devices that behave nothing like them.  \n This is a product role, not a project role. The Senior Product Owner owns the vision, the backlog and the outcomes — deciding what gets built and why, in what order, and being accountable for whether it actually improved anything. Success is measured in adoption, effort saved and experience improved, not in tickets closed or features shipped.  \n The role sits between three constituencies that rarely agree: employees who want their devices to just work, Security who want them locked down, and Finance who want them cheaper. Turning that tension into a prioritised, defensible backlog is the core of the job.  \n Key Responsibilities   \n Own and articulate the product vision for end user services and mobile device management — a clear statement of what the service will be in 18 months and why that matters to the business.  \n Maintain a rolling roadmap that balances new capability, technical debt, security and compliance obligations, and experience improvement; keep it honest about capacity.  \n Translate the EUC strategy and architecture direction into a sequenced, deliverable product backlog.  \n Own the business case and benefits realisation for product investment; be accountable for the value claimed, not just the spend approved.  \n Own, refine and prioritise the product backlog as the single source of truth for the squad; make prioritisation calls transparently and defend them.  \n Write clear user stories and acceptance criteria that engineers can build from and testers can verify — specific about the outcome, not prescriptive about the solution.  \n Lead sprint planning, refinement, review and retrospective alongside the Scrum Master; accept or reject work against acceptance criteria.  \n Manage dependencies across adjacent squads — identity, security, networking, service management — and escalate early when they threaten delivery.  \n Own the release and change approach for user-visible change, including pilot rings, communications and rollback triggers.  \n Be the voice of the employee in every prioritisation conversation, and hold the evidence to back it: research, telemetry, ticket analysis and direct observation.  \n Run continuous discovery — user interviews, shadowing in the field and on the shop floor, surveys, usability testing — with the populations who are least like head office.  \n Convert digital experience (DEX) telemetry and service desk data into prioritised, root-cause-addressing backlog items; treat every recurring ticket category as a product defect until proven otherwise.  \n Own adoption: define what good adoption looks like before launch, measure it after, and act when it does not materialise.  \n Own the product for the mobile estate: enrolment and provisioning experience, BYOD vs. corporate-owned models, app catalogue and distribution, and the employee-facing side of mobile security policy.  \n Own the BYOD proposition end to end — the privacy commitment, the employee terms, the enrolment journey and the trust that makes people willing to participate.  \n Manage the mobile OS release cycle as a recurring product event: annual iOS and Android major releases, beta assessment, compatibility validation and controlled rollout.  \n Own the product relationship with mobile carriers, MDM platform vendors and app suppliers.  \n Build and maintain relationships across business units, regions and functions; run a stakeholder forum or product council that makes trade-offs visible rather than fought in private.  \n Partner with Cyber Security to land control changes in ways employees will accept and comply with — security outcomes delivered through good product design rather than mandate.  \n Engage works councils, employee representatives and Privacy where mobile telemetry, BYOD or device monitoring is in scope.  \n Report on product performance to senior stakeholders in outcome terms.  \n Professional Qualifications   \n Bachelor s degree in a relevant discipline, or equivalent demonstrable professional experience.  \n Product ownership certifications desirable (e.g., Certified Scrum Product Owner (CSPO), SAFe POPM, Professional Scrum Product Owner (PSPO), ITIL v4 Foundation, Microsoft Endpoint Administrator Associate).  \n Area of Specialisation   \n Product ownership at scale for end user services and mobile device management, with direct working familiarity with an enterprise MDM/UEM platform (e.g., Microsoft Intune).  \n Mobile estate strategy across iOS and Android, corporate-owned and BYOD, standard knowledge-worker devices and specialised field, clinical, lab and manufacturing devices.  \n Digital employee experience (DEX) and service-desk-driven product improvement, using telemetry and ticket analysis to prioritise root-cause fixes.  \n Related Experience Required   \n Overall 15 years and 12 years in technology delivery, including 5 years as a Product Owner or Product Manager with genuine backlog authority (not a business analyst writing another team s requirements).  \n Product or service ownership serving 10,000 users across multiple countries.  \n Demonstrable hands-on product experience in end user computing, digital workplace or mobile device management — including direct familiarity with an enterprise MDM/UEM platform.  \n Sustained experience owning a backlog for a cross-functional agile squad, through multiple release cycles, in a scaled delivery environment.  \n Track record of using user research and quantitative telemetry to drive prioritisation, with a specific example of a decision the data changed.  \n A demonstrable product outcome delivered and measured — adoption, experience, effort or cost — not merely a feature shipped.  \n Proven ability to manage senior and conflicting stakeholders across business units and regions, and to hold a prioritisation decision under pressure.  \n Fluent English; credible with both engineers and executives in a global matrixed organisation.  \n Willingness to travel internationally, approximately [10–15]% of the time — including to sites, labs and field locations where the devices are actually used.  \n Desirable:  \n Experience in a regulated industry — pharmaceutical, life sciences, biotech, financial services or healthcare — including GxP-validated systems and the change control that comes with them.  \n Product ownership for specialised or frontline mobile devices: rugged handhelds, lab and clinical devices, field-force tablets, shared/kiosk devices, scanners and shop-floor endpoints.  \n Experience with deskless and frontline worker populations — employees without a corporate laptop, whose primary device is shared or personal.  \n Works council and employee-representation engagement, particularly on BYOD, mobile telemetry and device monitoring.  \n Mobile app product experience — internal app store curation, in-house mobile app lifecycle, MAM policy design.  \n Experience delivering a major platform migration or transition as a product owner — MDM platform change, MSP transition, or BYOD programme launch.  \n Service design or UX research background; journey mapping and service blueprinting.  \n Carrier and telecom management — mobile contracts, eSIM, international roaming, expense management.  \n AI-enabled workplace tooling product experience — Copilot, virtual agents, AI-assisted support deflection.  \n Accessibility and assistive technology as a designed-in part of the device proposition.  \n Sustainability — device longevity, refurbishment and circular IT built into the product roadmap.  \n Skills/Background \n Deep product craft across backlog ownership, outcome-based requirements, continuous discovery, and value definition and measurement.  \n Endpoint management platform fluency (Microsoft Intune or comparable MDM/UEM tooling) — enough to have credible conversations with engineers and challenge estimates.  \n Understanding of endpoint security fundamentals — conditional access, compliance policy, encryption — and the trade-offs each imposes on the user.  \n Fluency in agile delivery tooling (Azure DevOps, Jira, ServiceNow) — able to run a backlog others can actually read.  \n Influence without authority — landing decisions across engineering, security, service delivery, regions and vendors through evidence and relationship.  \n Communication — equally credible in a sprint refinement and in a steering committee; able to translate technical constraint into business consequence.  \n Comfort with conflict — the role exists at the intersection of security, cost and experience, and someone is always disappointed.  \n Bias to evidence — willing to change position when the data contradicts a strongly held view, including their own.  \n #AGTech\n Skills \nAgile Leadership, Agile Management, Agile Methodology, Backlogs, Cross-Functional Teamwork, Design Thinking, DevOps, GxPs, Mobile Device Management (MDM), Process Diagrams, Product Ownership, Product Strategies, Project Management, Requirements Gathering, Services Management, Software Development, User Experience (UX), User Research, User Story  \n  \n \n Why GSK? \n Uniting science, technology and talent to get ahead of disease together. \n \n GSK is a global biopharma company with a purpose to unite science, technology and talent to get ahead of disease together. We aim to positively impact the health of 2.5 billion people by the end of the decade, as a successful, growing company where people can thrive. We get ahead of disease by preventing and treating it with innovation in specialty medicines and vaccines. We focus on four therapeutic areas: respiratory, immunology and inflammation; oncology; HIV; and infectious diseases – to impact health at scale.\n \n People and patients around the world count on the medicines and vaccines we make, so we’re committed to creating an environment where our people can thrive and focus on what matters most. Our culture of being ambitious for patients, accountable for impact and doing the right thing is the foundation for how, together, we deliver for patients, shareholders and our people.\n \n Inclusion at GSK: \n As an employer committed to Inclusion, we encourage you to reach out if you need any adjustments during the recruitment process.\n \n Please contact our Recruitment Team at IN.recruitment-adjustments gsk.com to discuss your needs.\n \n Important notice to Employment businesses/ Agencies \n GSK does not accept referrals from employment businesses and/or employment agencies in respect of the vacancies posted on this site. All employment businesses/agencies are required to contact GSK s commercial and general procurement/human resources department to obtain prior written authorization before referring any candidates to GSK. The obtaining of prior written authorization is a condition precedent to any agreement (verbal or written) between the employment business/ agency and GSK. In the absence of such written authorization being obtained any actions undertaken by the employment business/agency shall be deemed to have been performed without the consent or contractual agreement of GSK. GSK shall therefore not be liable for any fees arising from such actions or any fees arising from any referrals by employment businesses/agencies in respect of the vacancies posted on this site.\n \n It has come to our attention that the names of GlaxoSmithKline or GSK or our group companies are being used in connection with bogus job advertisements or through unsolicited emails asking candidates to make some payments for recruitment opportunities and interview. Please be advised that such advertisements and emails are not connected with the GlaxoSmithKline group in any way.\n \n GlaxoSmithKline does not charge any fee whatsoever for recruitment process. Please do not make payments to any individuals / entities in connection with recruitment with any GlaxoSmithKline (or GSK) group company at any worldwide location. Even if they claim that the money is refundable. \n \n If you come across unsolicited email from email addresses not ending in gsk.com or job advertisements which state that you should contact an email address that does not end in “gsk.com”, you should disregard the same and inform us by emailing askus gsk.com , so that we can confirm to you if the job is genuine.",
+      "skills": [
+        "REACH",
+        "GxP",
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 91,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.798Z"
+    },
+    {
+      "source": "Workday",
+      "company": "GSK",
+      "domain": "pharma",
+      "title": "Senior Analyst/Lead/Senior Lead -Quality Regulatory Intelligence",
+      "location": "Bengaluru Luxor North Tower",
+      "postedText": "Posted 12 Days Ago",
+      "externalPath": "/job/Bengaluru-Luxor-North-Tower/Senior-Analyst-Lead-Senior-Lead--Quality-Regulatory-Intelligence_452742",
+      "reqId": "452742",
+      "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Senior-Analyst-Lead-Senior-Lead--Quality-Regulatory-Intelligence_452742",
+      "applyUrl": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Senior-Analyst-Lead-Senior-Lead--Quality-Regulatory-Intelligence_452742",
+      "description": null,
+      "skills": [
+        "regulatory intelligence"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹20–38 LPA",
+        "minLPA": 20,
+        "maxLPA": 38,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 87,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "domain fit",
+        "India",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.798Z"
     },
     {
       "source": "Workday",
@@ -1181,15 +1287,79 @@
     },
     {
       "source": "Workday",
-      "company": "BMS",
-      "domain": "pharma",
-      "title": "As-Built Model Management Analyst",
-      "location": "Hyderabad - TS - IN",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Clinical Data Svs Analyst",
+      "location": "Bengaluru, BDC9A",
+      "postedText": "Posted 4 Days Ago",
+      "externalPath": "/job/Bengaluru-BDC9A/Clinical-Data-Svs-Specialist_AIOC-S01628462-1",
+      "reqId": "AIOC-S01628462",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Specialist_AIOC-S01628462-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Specialist_AIOC-S01628462-1",
+      "description": "Skill required: Clinical Data Services - Clinical EDC Build Designation: Clinical Data Svs Analyst Qualifications: Any Graduation Years of Experience: 3 - 5 yrs What would you do? You will be part of our Life Sciences R&D division, which offers a comprehensive range of services across the life sciences sector. This includes Clinical Data Management, regulatory services, pharmacovigilance, and patient services solutions. Employees within this clinical capability will join one of our sub-offerings, such as Clinical Database build and Clinical Reporting. In these roles, you will support leading biopharma companies in realizing their vision, enhancing outcomes by focusing on the patient and integrating scientific expertise with unique insights into the patient experience.Clinical Data Services involve the management and processing of data collected during clinical trials. This includes data collection, validation, storage, and analysis to ensure the data is accurate and reliable. The goal is to support clinical research by providing high-quality data that can be used to evaluate the safety and efficacy of medical treatments. These services are essential for regulatory compliance and successful trial outcomes. They often utilize specialized software and systems to manage the data efficiently.Develop clinical study databases by building electronic case report forms and program edit checks as per specifications. Support any updates or changes to the study database (e.g. Protocol amendments) through the change control process. What are we looking for? Adaptable and flexible•Ability to perform under pressure•Problem-solving skills•Ability to establish strong client relationship•Agility for quick learning•Experience working in Rave EDC•Experience in database design, edit check programming, custom function programming.•C#, Java, Javascript, PL/SQL skills Roles and Responsibilities: In this role you are required to do analysis and solving of moderately complex problems• May create new solutions, leveraging and, where needed, adapting existing methods and procedures• The person would require understanding of the strategic direction set by senior management as it relates to team goals• Primary upward interaction is with direct supervisor• May interact with peers and/or management levels at a client and/or within Accenture• Guidance would be provided when determining methods and procedures on new assignments• Decisions made by you will often impact the team in which they reside• Individual would manage small teams and/or work efforts (if in an individual contributor role) at a client or within Accenture• Please note that this role may require you to work in rotational shifts \n \n \nAny Graduation \n \n \n About Accenture \nAccenture is a business reinvention and technology company. Our ambition is to be the reinvention partner of choice for our clients and lead in the safe, widespread adoption of AI, and to be the most client-focused, AI-enabled, great place to work in the world. Our approximately 814,000 people bring deep insights across industries and functions, with capabilities spanning strategy, process, operating model, change management, talent, data, technology and AI. We deliver this expertise through consulting, managed services, proprietary assets and platforms, and increasingly, software. We bring innovation and new solutions informed by our experience across industries, enabling us to apply relevant insights, capabilities and leading practices from adjacent sectors to address emerging business challenges and opportunities. We serve more than 9,000 clients and generated revenues of approximately $74 billion in fiscal year 2026. Visit us at   www.accenture.com   \n \n \n Equal Employment Opportunity Statement \n We believe that no one should be discriminated against because of their differences. All employment decisions shall be made without regard to age, race, creed, color, religion, sex, national origin, ancestry, disability status, military veteran status, sexual orientation, gender identity or expression, genetic information, marital status, citizenship status or any other basis as protected by applicable law. Our rich diversity makes us more innovative, more competitive, and more creative, which helps us better serve our clients and our communities.",
+      "skills": [
+        "pharmacovigilance",
+        "compliance"
+      ],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 60,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "domain fit",
+        "India"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.784Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "AI & Data - Data Analyst/Tester Consultant",
+      "location": "",
+      "postedText": "Posted 12 Days Ago",
+      "externalPath": "/job/Mississauga-1-City-Centre-DCN/AI---Data---Data-Analyst-Tester-Consultant_R00381276",
+      "reqId": "R00381276",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mississauga-1-City-Centre-DCN/AI---Data---Data-Analyst-Tester-Consultant_R00381276",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mississauga-1-City-Centre-DCN/AI---Data---Data-Analyst-Tester-Consultant_R00381276",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 55,
+      "tier": "goal",
+      "reasons": [
+        "title match",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.783Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "AI & Data Databricks (Azure) Data Analyst",
+      "location": "",
       "postedText": "Posted 16 Days Ago",
-      "externalPath": "/job/Hyderabad---TS---IN/As-Built-Model-Management-Analyst_R1609608-1",
-      "reqId": "R1609608",
-      "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Hyderabad---TS---IN/As-Built-Model-Management-Analyst_R1609608-1",
-      "applyUrl": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Hyderabad---TS---IN/As-Built-Model-Management-Analyst_R1609608-1",
+      "externalPath": "/job/Mississauga-1-City-Centre-DCN/AI---Data-Databricks--Azure--Data-Modeler_R00381806",
+      "reqId": "R00381806",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mississauga-1-City-Centre-DCN/AI---Data-Databricks--Azure--Data-Modeler_R00381806",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mississauga-1-City-Centre-DCN/AI---Data-Databricks--Azure--Data-Modeler_R00381806",
       "description": null,
       "skills": [],
       "experience": "—",
@@ -1200,15 +1370,130 @@
         "actual": false,
         "note": "estimated from seniority + India market"
       },
-      "score": 56,
+      "score": 44,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.783Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Alfahealth - Functional & Business Analysis Specialist - Data Analyst",
+      "location": "",
+      "postedText": "Posted 11 Days Ago",
+      "externalPath": "/job/Roma/Alfahealth---Functional---Business-Analysis-Specialist---Data-Analyst_15037800",
+      "reqId": "15037800",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Roma/Alfahealth---Functional---Business-Analysis-Specialist---Data-Analyst_15037800",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Roma/Alfahealth---Functional---Business-Analysis-Specialist---Data-Analyst_15037800",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 44,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.783Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Data Analyst",
+      "location": "",
+      "postedText": "Posted 22 Days Ago",
+      "externalPath": "/job/Ebene/Data-Analyst_R00327660",
+      "reqId": "R00327660",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Ebene/Data-Analyst_R00327660",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Ebene/Data-Analyst_R00327660",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 44,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.783Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Data Analyst – BI & Analytics Platform Support",
+      "location": "",
+      "postedText": "Posted 10 Days Ago",
+      "externalPath": "/job/Heredia-Plaza-Bratsi/Data-Analyst---BI---Analytics-Platform-Support_R00377885",
+      "reqId": "R00377885",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Heredia-Plaza-Bratsi/Data-Analyst---BI---Analytics-Platform-Support_R00377885",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Heredia-Plaza-Bratsi/Data-Analyst---BI---Analytics-Platform-Support_R00377885",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 44,
+      "tier": "below",
+      "reasons": [
+        "title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.783Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "#ACN GN Banking Data Transformation Analyst",
+      "location": "Bengaluru",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Bengaluru/XMLNAME--ACN-GN-Banking-Data-Transformation-Analyst_R00288083-1",
+      "reqId": "R00288083",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/XMLNAME--ACN-GN-Banking-Data-Transformation-Analyst_R00288083-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/XMLNAME--ACN-GN-Banking-Data-Transformation-Analyst_R00288083-1",
+      "description": "tbd\n \n \n \n tbd\n \n \n \n About Accenture \nAccenture is a leading global professional services company that helps the world’s leading businesses, governments and other organizations build their digital core, optimize their operations, accelerate revenue growth and enhance citizen services—creating tangible value at speed and scale. We are a talent- and innovation-led company with approximately 791,000 people serving clients in more than 120 countries. Technology is at the core of change today, and we are one of the world’s leaders in helping drive that change, with strong ecosystem relationships. We combine our strength in technology and leadership in cloud, data and AI with unmatched industry experience, functional expertise and global delivery capability. Our broad range of services, solutions and assets across Strategy & Consulting, Technology, Operations, Industry X and Song, together with our culture of shared success and commitment to creating 360° value, enable us to help our clients reinvent and build trusted, lasting relationships. We measure our success by the 360° value we create for our clients, each other, our shareholders, partners and communities. Visit us at   www.accenture.com   \n \n \n Equal Employment Opportunity Statement \n We believe that no one should be discriminated against because of their differences. All employment decisions shall be made without regard to age, race, creed, color, religion, sex, national origin, ancestry, disability status, military veteran status, sexual orientation, gender identity or expression, genetic information, marital status, citizenship status or any other basis as protected by applicable law. Our rich diversity makes us more innovative, more competitive, and more creative, which helps us better serve our clients and our communities.",
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 41,
       "tier": "below",
       "reasons": [
         "partial title match",
-        "domain fit",
         "India"
       ],
-      "isNew": false,
-      "firstSeen": "2027-01-01T08:50:34.385Z"
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.784Z"
     },
     {
       "source": "Workday",
@@ -1221,14 +1506,9 @@
       "reqId": "R12063",
       "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst_R12063",
       "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst_R12063",
-      "description": "Job Summary \nAre you passionate about service excellence? Would you love to work for a global organization that is doing more good for people and planet? \n \n IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products.\n \n Global Business Services: Delivering streamlined, scalable support—enhancing efficiency, compliance and service excellence across the company.\n \n The role is based in Hyderabad, India(hybrid role). Be part of a creative, solution-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration.\n \n Where You’ll Make a Difference \n Perform daily GR-IR account reconciliations using SAP and Blackline, ensuring timely resolution of open items.\n Monitor GR-IR balances, review aged items, and collaborate with Procurement, Accounts Payable, and Receiving teams to resolve mismatches.\n Prepare and maintain reconciliation documentation for audits, ensuring compliance with internal controls and accounting standards.\n Support internal and external audits by providing reports, explanations, and acting as the focal point for auditor communications.\n Review account reconciliations in Blackline, analyze trends, complete fluctuation analysis, and manage process metrics for transparency.\n Organize monthly briefings with GPOs, implement policy updates, and participate in process improvement initiatives to enhance efficiency.\n Identify and escalate reconciliation issues, perform root cause analysis, and assist in implementing corrective actions.\n Act as the focal point for external financial and statutory filings, ensuring compliance with US GAAP, local accounting principles, and legal requirements.\n Propose and implement practical solutions and new ideas to improve work processes, reduce complexity, and drive continuous improvement.\n \n What Makes You the Right Fit \n Qualified Accountant (CA, CMA, CPA, CIMA, ACCA) with a bachelor’s degree in commerce.\n 0–2 years of experience in GL reconciliation with strong technical accounting skills.\n Proficient in Excel (including basic Macros), Blackline, and Microsoft Office Suite (Excel, Word, PowerPoint).\n Working knowledge of US GAAP, IFRS, and sound understanding of SAP FICO.\n Strong analytical ability to summarize processes and information clearly and concisely.\n Excellent communication skills, both verbal and written, with clarity in thought process.\n Ability to share knowledge and collaborate professionally across teams.\n Demonstrates initiative and adaptability to work in a fast-paced environment during peak periods.\n Proactive in proposing ideas and solutions to improve processes and drive efficiency.\n \n How Would You Stand Out? \n Positive attitude with zeal to learn new things and ability to handle heavy or varied workload.\n Strong in accounting and analytical skills.\n Capable to challenge status quo for process improvement.\n \n Why Choose Us? \n Hybrid model(3 days/week).\n Two-way transportation.\n Learning and development programs.\n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
-      "skills": [
-        "compliance",
-        "documentation",
-        "SAP",
-        "Excel"
-      ],
-      "experience": "0–2 yrs",
+      "description": null,
+      "skills": [],
+      "experience": "—",
       "salary": {
         "display": "Expected ₹9–16 LPA",
         "minLPA": 9,
@@ -1236,13 +1516,13 @@
         "actual": false,
         "note": "estimated from seniority + India market"
       },
-      "score": 49,
+      "score": 41,
       "tier": "below",
       "reasons": [
         "partial title match",
         "India"
       ],
-      "isNew": true,
+      "isNew": false,
       "firstSeen": "2027-01-02T08:16:21.068Z"
     },
     {
@@ -1256,14 +1536,9 @@
       "reqId": "R24604",
       "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst---Inventory-and-Cost-Accounting_R24604",
       "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Analyst---Inventory-and-Cost-Accounting_R24604",
-      "description": "Job Summary \nAre you passionate about service excellence? Would you love to work for a global organization that is doing more good for people and planet? \n \n IFF is a global leader in flavors, fragrances, food ingredients and health & biosciences, we deliver sustainable innovations that elevate everyday products.\n  \n Global Business Services: Delivering streamlined, scalable support—enhancing efficiency, compliance and service excellence across the company.\n  \n The role is based in Hyderabad, India(hybrid role). Be part of a creative, solution-oriented team where together we can achieve greatness and make a real impact. Your potential is our inspiration.\n Where You’ll Make a Difference \n Perform daily GR-IR account reconciliations using SAP and Blackline, ensuring timely resolution of open items.\n Monitor GR-IR balances, review aged items, and collaborate with Procurement, Accounts Payable, and Receiving teams to resolve mismatches.\n Prepare and maintain reconciliation documentation for audits, ensuring compliance with internal controls and accounting standards.\n Support internal and external audits by providing reports, explanations, and acting as the focal point for auditor communications.\n Review account reconciliations in Blackline, analyze trends, complete fluctuation analysis, and manage process metrics for transparency.\n Organize monthly briefings with GPOs, implement policy updates, and participate in process improvement initiatives to enhance efficiency.\n Identify and escalate reconciliation issues, perform root cause analysis, and assist in implementing corrective actions.\n Act as the focal point for external financial and statutory filings, ensuring compliance with US GAAP, local accounting principles, and legal requirements.\n Propose and implement practical solutions and new ideas to improve work processes, reduce complexity, and drive continuous improvement.\n  \n What Makes You the Right Fit \n Qualified Accountant (CA, CMA, CPA, CIMA, ACCA) with a bachelor’s degree in commerce.\n 3 years of experience in GL reconciliation with strong technical accounting skills.\n Proficient in Excel (including basic Macros), Blackline, and Microsoft Office Suite (Excel, Word, PowerPoint).\n Working knowledge of US GAAP, IFRS, and sound understanding of SAP FICO.\n Strong analytical ability to summarize processes and information clearly and concisely.\n Excellent communication skills, both verbal and written, with clarity in thought process.\n Ability to share knowledge and collaborate professionally across teams.\n Demonstrates initiative and adaptability to work in a fast-paced environment during peak periods.\n Proactive in proposing ideas and solutions to improve processes and drive efficiency.\n  \n How Would You Stand Out? \n Positive attitude with zeal to learn new things and ability to handle heavy or varied workload.\n Strong in accounting and analytical skills.\n Capable to challenge status quo for process improvement.\n  \n Why Choose Us? \n Hybrid model(3 days/week).\n Two-way transportation.\n Learning and development programs.\n \n \n \n \n We are a global leader in taste, scent, and nutrition, offering our customers a broader range of natural solutions and accelerating our growth strategy. At IFF, we believe that your uniqueness unleashes our potential. We value the diverse mosaic of the ethnicity, national origin, race, age, sex, or veteran status. We strive for an inclusive workplace that allows each of our colleagues to bring their authentic self to work regardless of their religion, gender identity & expression, sexual orientation, or disability.\n \n Visit IFF.com/careers/workplace-diversity-and-inclusion to learn more",
-      "skills": [
-        "compliance",
-        "documentation",
-        "SAP",
-        "Excel"
-      ],
-      "experience": "3 yrs",
+      "description": null,
+      "skills": [],
+      "experience": "—",
       "salary": {
         "display": "Expected ₹9–16 LPA",
         "minLPA": 9,
@@ -1271,14 +1546,799 @@
         "actual": false,
         "note": "estimated from seniority + India market"
       },
-      "score": 49,
+      "score": 41,
+      "tier": "below",
+      "reasons": [
+        "partial title match",
+        "India"
+      ],
+      "isNew": false,
+      "firstSeen": "2027-01-02T08:16:21.069Z"
+    },
+    {
+      "source": "Workday",
+      "company": "IFF",
+      "domain": "flavors / fragrances / ingredients",
+      "title": "Financial Cost Analyst – Corporate Functions (SG&A)",
+      "location": "Hyderabad GBS, India",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Hyderabad-GBS-India/Financial-Cost-Analyst---Corporate-Functions--SG-A-_R23433",
+      "reqId": "R23433",
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Financial-Cost-Analyst---Corporate-Functions--SG-A-_R23433",
+      "applyUrl": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Financial-Cost-Analyst---Corporate-Functions--SG-A-_R23433",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 41,
       "tier": "below",
       "reasons": [
         "partial title match",
         "India"
       ],
       "isNew": true,
-      "firstSeen": "2027-01-02T08:16:21.069Z"
+      "firstSeen": "2027-01-02T09:39:48.783Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Life Science Data Consultant / Analyst (She/He/They)",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Warsaw-Sienna-39/Life-Science-Data-Consultant---Analyst--She-He-They----ICH-Europe_R00309238-1",
+      "reqId": "R00309238",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Warsaw-Sienna-39/Life-Science-Data-Consultant---Analyst--She-He-They----ICH-Europe_R00309238-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Warsaw-Sienna-39/Life-Science-Data-Consultant---Analyst--She-He-They----ICH-Europe_R00309238-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹15–26 LPA",
+        "minLPA": 15,
+        "maxLPA": 26,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 37,
+      "tier": "goal",
+      "reasons": [
+        "partial title match",
+        "≥15 LPA"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.785Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "AADC-Industry & Function-AI & Data-CDI-Analyst",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Bengaluru/AADC-Industry---Function-AI---Data-CDI-Analyst_R00375498",
+      "reqId": "R00375498",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/AADC-Industry---Function-AI---Data-CDI-Analyst_R00375498",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/AADC-Industry---Function-AI---Data-CDI-Analyst_R00375498",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.784Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "AADC-Industry & Function-AI & Data-CDI-Analyst",
+      "location": "",
+      "postedText": "Posted 29 Days Ago",
+      "externalPath": "/job/Bengaluru/AADC-Industry---Function-AI---Data-CDI-Analyst_R00377962",
+      "reqId": "R00377962",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/AADC-Industry---Function-AI---Data-CDI-Analyst_R00377962",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/AADC-Industry---Function-AI---Data-CDI-Analyst_R00377962",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.784Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "AADC-Industry & Function-AI & Data-CDI-Analyst 2",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Bengaluru/AADC-Industry---Function-AI---Data-CDI-Analyst-2_R00375502",
+      "reqId": "R00375502",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/AADC-Industry---Function-AI---Data-CDI-Analyst-2_R00375502",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/AADC-Industry---Function-AI---Data-CDI-Analyst-2_R00375502",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.784Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "AADC-Industry & Function-AI & Data-CDI-Analyst 2",
+      "location": "",
+      "postedText": "Posted 26 Days Ago",
+      "externalPath": "/job/Bengaluru/AADC-Industry---Function-AI---Data-CDI-Analyst-2_R00377973",
+      "reqId": "R00377973",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/AADC-Industry---Function-AI---Data-CDI-Analyst-2_R00377973",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/AADC-Industry---Function-AI---Data-CDI-Analyst-2_R00377973",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.785Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "AI & Data Science Analyst (all genders)",
+      "location": "",
+      "postedText": "Posted 24 Days Ago",
+      "externalPath": "/job/Berlin-Hallesches-Ufer-40/AI---Data-Science-Analyst--all-genders-_R00314449",
+      "reqId": "R00314449",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Berlin-Hallesches-Ufer-40/AI---Data-Science-Analyst--all-genders-_R00314449",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Berlin-Hallesches-Ufer-40/AI---Data-Science-Analyst--all-genders-_R00314449",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.784Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Clinical Data Svs Analyst",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01668845-1",
+      "reqId": "AIOC-S01668845",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01668845-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01668845-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.783Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Clinical Data Svs Analyst",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01676108-1",
+      "reqId": "AIOC-S01676108",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01676108-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01676108-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.783Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Clinical Data Svs Analyst",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01676109-1",
+      "reqId": "AIOC-S01676109",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01676109-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01676109-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.783Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Clinical Data Svs Analyst",
+      "location": "",
+      "postedText": "Posted 10 Days Ago",
+      "externalPath": "/job/Bengaluru-BDC9A/Clinical-Data-Svs-Sr-Analyst_AIOC-S01676485-1",
+      "reqId": "AIOC-S01676485",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Sr-Analyst_AIOC-S01676485-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Sr-Analyst_AIOC-S01676485-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.783Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Clinical Data Svs Analyst",
+      "location": "",
+      "postedText": "Posted 15 Days Ago",
+      "externalPath": "/job/Bengaluru-BDC9A/Clinical-Data-Svs-Sr-Analyst_AIOC-S01676486-1",
+      "reqId": "AIOC-S01676486",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Sr-Analyst_AIOC-S01676486-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Sr-Analyst_AIOC-S01676486-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.783Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Clinical Data Svs Analyst",
+      "location": "",
+      "postedText": "Posted 9 Days Ago",
+      "externalPath": "/job/Mumbai/Clinical-Data-Svs-Analyst_AIOC-S01677070-1",
+      "reqId": "AIOC-S01677070",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/Clinical-Data-Svs-Analyst_AIOC-S01677070-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/Clinical-Data-Svs-Analyst_AIOC-S01677070-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.783Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Clinical Data Svs Analyst",
+      "location": "",
+      "postedText": "Posted 26 Days Ago",
+      "externalPath": "/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01677207-1",
+      "reqId": "AIOC-S01677207",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01677207-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01677207-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.783Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Clinical Data Svs Analyst",
+      "location": "",
+      "postedText": "Posted 26 Days Ago",
+      "externalPath": "/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01677208-1",
+      "reqId": "AIOC-S01677208",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01677208-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01677208-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.783Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Clinical Data Svs Analyst",
+      "location": "",
+      "postedText": "Posted 26 Days Ago",
+      "externalPath": "/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01677210-1",
+      "reqId": "AIOC-S01677210",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01677210-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01677210-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.783Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Clinical Data Svs Analyst",
+      "location": "",
+      "postedText": "Posted 26 Days Ago",
+      "externalPath": "/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01677206-1",
+      "reqId": "AIOC-S01677206",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01677206-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01677206-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.783Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Clinical Data Svs Analyst",
+      "location": "",
+      "postedText": "Posted 26 Days Ago",
+      "externalPath": "/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01677209-1",
+      "reqId": "AIOC-S01677209",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01677209-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01677209-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.784Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Clinical Data Svs Analyst",
+      "location": "",
+      "postedText": "Posted 22 Days Ago",
+      "externalPath": "/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01678359-1",
+      "reqId": "AIOC-S01678359",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01678359-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01678359-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.784Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Clinical Data Svs Analyst",
+      "location": "",
+      "postedText": "Posted 22 Days Ago",
+      "externalPath": "/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01678361-1",
+      "reqId": "AIOC-S01678361",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01678361-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01678361-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.784Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Clinical Data Svs Analyst",
+      "location": "",
+      "postedText": "Posted 22 Days Ago",
+      "externalPath": "/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01678360-1",
+      "reqId": "AIOC-S01678360",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01678360-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01678360-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.784Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "GN-I&E-Utilities- Data Architect-Analyst",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Bengaluru/GN-I-E-Utilities--Data-Architect-Analyst_R00346449",
+      "reqId": "R00346449",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/GN-I-E-Utilities--Data-Architect-Analyst_R00346449",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/GN-I-E-Utilities--Data-Architect-Analyst_R00346449",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.784Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "I&P GN-I&E-Banking-Data AI-Analyst",
+      "location": "",
+      "postedText": "Posted 15 Days Ago",
+      "externalPath": "/job/Bengaluru/I-P-GN-I-E-Banking-Data-AI-Analyst_R00377985",
+      "reqId": "R00377985",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/I-P-GN-I-E-Banking-Data-AI-Analyst_R00377985",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/I-P-GN-I-E-Banking-Data-AI-Analyst_R00377985",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.785Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "I&P GN-I&E-Banking-Data AI-Analyst",
+      "location": "",
+      "postedText": "Posted 15 Days Ago",
+      "externalPath": "/job/Bengaluru/I-P-GN-I-E-Banking-Data-AI-Analyst_R00377965",
+      "reqId": "R00377965",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/I-P-GN-I-E-Banking-Data-AI-Analyst_R00377965",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/I-P-GN-I-E-Banking-Data-AI-Analyst_R00377965",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.785Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "Media Data & Technology Analyst",
+      "location": "",
+      "postedText": "Posted 16 Days Ago",
+      "externalPath": "/job/Sydney-International-House-3-Sussex-St/Media-Data---Technology-Analyst_15025792",
+      "reqId": "15025792",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Sydney-International-House-3-Sussex-St/Media-Data---Technology-Analyst_15025792",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Sydney-International-House-3-Sussex-St/Media-Data---Technology-Analyst_15025792",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.784Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "S&C Global Network - AI - Data Strategy – Analyst",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Kolkata-KDC1A/S-C-Global-Network---AI---Data-Strategy---Analyst_R00293950-1",
+      "reqId": "R00293950",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kolkata-KDC1A/S-C-Global-Network---AI---Data-Strategy---Analyst_R00293950-1",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kolkata-KDC1A/S-C-Global-Network---AI---Data-Strategy---Analyst_R00293950-1",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.784Z"
+    },
+    {
+      "source": "Workday",
+      "company": "Accenture",
+      "domain": "consulting / MDM / analytics",
+      "title": "S&C Global Network - AI - Hi Tech - Data Science Analyst",
+      "location": "",
+      "postedText": "Posted 30+ Days Ago",
+      "externalPath": "/job/Bengaluru/S-C-Global-Network---AI---Hi-Tech---Data-Science-Analyst_R00359653",
+      "reqId": "R00359653",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/S-C-Global-Network---AI---Hi-Tech---Data-Science-Analyst_R00359653",
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/S-C-Global-Network---AI---Hi-Tech---Data-Science-Analyst_R00359653",
+      "description": null,
+      "skills": [],
+      "experience": "—",
+      "salary": {
+        "display": "Expected ₹9–16 LPA",
+        "minLPA": 9,
+        "maxLPA": 16,
+        "actual": false,
+        "note": "estimated from seniority + India market"
+      },
+      "score": 26,
+      "tier": "below",
+      "reasons": [
+        "partial title match"
+      ],
+      "isNew": true,
+      "firstSeen": "2027-01-02T09:39:48.785Z"
     }
   ]
 }
